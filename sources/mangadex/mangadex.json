@@ -1,0 +1,12 @@
+{
+  "id": "mangadex",
+  "name": "MangaDex",
+  "author": "RE:OTAKU",
+  "description": "Manga and manhwa chapters from MangaDex's official public API (api.mangadex.org). English first, then Spanish and other languages.",
+  "version": "1.0.1",
+  "type": "manga-provider",
+  "language": "javascript",
+  "lang": "multi",
+  "payloadURI": "mangadex.js",
+  "permissions": { "hosts": ["api.mangadex.org", "uploads.mangadex.org", "*.mangadex.network"] }
+}

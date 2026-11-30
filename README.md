@@ -14,7 +14,7 @@ A free anime app for Android phones and Android TV: discovery, your own library,
   <a href="https://reotaku.com/">Website</a> &nbsp;·&nbsp;
   <a href="https://reotaku.com/download/">Download</a> &nbsp;·&nbsp;
   <a href="https://reotaku.com/reviews/">Reviews</a> &nbsp;·&nbsp;
-  <a href="https://reotaku.com/ios/">iOS waitlist</a> &nbsp;·&nbsp;
+  <a href="https://reotaku.com/ios/">iOS</a> &nbsp;·&nbsp;
   <a href="https://discord.gg/khRHZhKzeU">Discord</a> &nbsp;·&nbsp;
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
 </p>
@@ -37,7 +37,7 @@ Sizes refer to the versions linked above. [reotaku.com](https://reotaku.com/down
 
 On a phone, download the APK and open it. Android may ask you to allow installs from your browser or file manager. On TV, open [reotaku.com](https://reotaku.com/tv/) in Downloader and pick the TV build. Install updates over the same package to keep your local app data.
 
-> **On iPhone or iPad?** iOS is in development. Join the [iOS waitlist](https://reotaku.com/ios/) to get the TestFlight invite and the launch date first.
+> **On iPhone or iPad?** iOS is in development. TestFlight and launch news are posted in the [Discord server](https://discord.gg/khRHZhKzeU).
 
 ## A closer look
 

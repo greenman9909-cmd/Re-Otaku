@@ -1,68 +1,97 @@
-<p align="center"><img src="website/mark.svg" width="130" alt="RE:OTAKU" /></p>
-<h1 align="center">Your anime. Your way.</h1>
-<p align="center">An anime app made for Android phones and Android TV.<br>Discover your next favourite, make it yours, and pick up where you left off.</p>
-<p align="center"><a href="https://reotaku-descargar.vercel.app/"><strong>Get RE:OTAKU</strong></a> · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/latest">Latest release</a> · <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report an issue</a></p>
+<p align="center"><img src="website/mark.svg" width="118" alt="RE:OTAKU" /></p>
+<h1 align="center">RE:OTAKU</h1>
+<p align="center"><strong>Your anime. Your way.</strong><br>
+A free anime app for Android phones and Android TV: discovery, your own library, optional AniList tracking, and a player that keeps your place.</p>
 
-![RE:OTAKU on Android and Android TV](screenshots/2026-11-27/overview.jpg)
+<p align="center">
+  <a href="https://reotaku.com/download/"><img alt="Download" src="https://img.shields.io/badge/get%20the%20app-reotaku.com-111114?style=flat-square"></a>
+  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/greenman9909-cmd/Re-Otaku?style=flat-square&label=release&color=111114"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/Android%207%2B%20%C2%B7%20Android%20TV-3ddc84?style=flat-square">
+  <a href="https://discord.gg/khRHZhKzeU"><img alt="Discord" src="https://img.shields.io/discord/1576373275821604946?style=flat-square&label=Discord&color=5865f2"></a>
+</p>
 
-**Current public beta: [2.4.7](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v2.4.7)** · Android 7 or later · No account required to explore.
+<p align="center">
+  <a href="https://reotaku.com/">Website</a> &nbsp;·&nbsp;
+  <a href="https://reotaku.com/download/">Download</a> &nbsp;·&nbsp;
+  <a href="https://reotaku.com/reviews/">Reviews</a> &nbsp;·&nbsp;
+  <a href="https://reotaku.com/ios/">iOS waitlist</a> &nbsp;·&nbsp;
+  <a href="https://discord.gg/khRHZhKzeU">Discord</a> &nbsp;·&nbsp;
+  <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
+</p>
 
-RE:OTAKU brings anime discovery, personal profiles, a library, an integrated player and optional AniList tracking into one experience. Android TV has its own layout and remote navigation, so the app feels at home on a larger screen.
+![RE:OTAKU on Android TV](screenshots/2026-11-30/tv-home.webp)
+
+**Current public beta: 2.5.3** · Android 7 or later · Free · No account required to explore.
+
+RE:OTAKU brings anime discovery, profiles, a library, an integrated player and optional AniList tracking into one app. Android TV gets its own layout and remote-first navigation, so it feels at home on a big screen.
 
 ## Get the app
 
 | Your screen | Download | Size |
 | --- | --- | --- |
-| Android phone | [Android APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest/download/reotaku-android.apk) | 26.6 MiB |
-| Android TV | [TV APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest/download/reotaku-tv.apk) | 2.2 MiB |
-| Other compatible Android devices | [Universal APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest/download/reotaku-universal.apk) | 70.8 MiB |
+| Android phone | [Android APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v2.5.3/reotaku-android.apk) | 24.0 MiB |
+| Android TV | [TV APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v2.5.2/reotaku-tv.apk) | 2.2 MiB |
+| Other compatible Android devices | [Universal APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v2.5.3/reotaku-universal.apk) | 68.1 MiB |
 
-Sizes refer to version 2.4.7. The [download website](https://reotaku-descargar.vercel.app/) includes installation steps, screenshots, FAQs and community reviews.
+Sizes refer to the versions linked above. [reotaku.com](https://reotaku.com/download/) has installation steps, FAQs, TV instructions and community reviews; every release is also listed in [Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases).
 
-On your phone, download the APK and open it. Android may ask you to allow installation from your browser or file manager. On Android TV, open the download website in Downloader and choose the TV APK. Install updates over the same package to preserve local app data.
+On a phone, download the APK and open it. Android may ask you to allow installs from your browser or file manager. On TV, open [reotaku.com](https://reotaku.com/tv/) in Downloader and pick the TV build. Install updates over the same package to keep your local app data.
+
+> **On iPhone or iPad?** iOS is in development. Join the [iOS waitlist](https://reotaku.com/ios/) to get the TestFlight invite and the launch date first.
 
 ## A closer look
 
-Real app captures, refreshed on 27 November 2026. Home, Browse and TV captures were taken from the installed 2.4.2 builds; title and AniList captures are from the same day's app session. No concept screens are presented as released features.
+Real app captures from the 2.5.x beta, refreshed on 30 November 2026. No concept screens are presented as released features.
 
 <p align="center">
-<img src="screenshots/2026-11-27/phone-home.webp" width="210" alt="Android home with continue watching" />
-<img src="screenshots/2026-11-27/phone-browse.webp" width="210" alt="Android anime discovery" />
-<img src="screenshots/2026-11-27/phone-title.webp" width="210" alt="Title details, cast and episodes" />
-<img src="screenshots/2026-11-27/phone-anilist.webp" width="210" alt="Optional AniList connection" />
+<img src="screenshots/2026-11-30/phone-home.webp" width="200" alt="Android home with continue watching" />
+<img src="screenshots/2026-11-30/phone-browse.webp" width="200" alt="Browse and discover anime" />
+<img src="screenshots/2026-11-30/phone-quick-access.webp" width="200" alt="Quick access to library and lists" />
+<img src="screenshots/2026-11-30/phone-manga.webp" width="200" alt="Manga and manhwa in the same app" />
 </p>
 
 ### Made for the living room
 
-![Android TV home](screenshots/2026-11-27/tv-home.webp)
-
 <p align="center">
-<img src="screenshots/2026-11-27/tv-browse.webp" width="440" alt="Browse anime with a TV remote" />
-<img src="screenshots/2026-11-27/tv-detail.webp" width="440" alt="TV title details and episode selection" />
+<img src="screenshots/2026-11-30/tv-browse.webp" width="424" alt="Browse anime with a TV remote" />
+<img src="screenshots/2026-11-30/tv-detail.webp" width="424" alt="TV title details and episode selection" />
 </p>
 
 ## What you can do
 
-- **Discover:** explore new releases, genres, recommendations and title details.
-- **Personalise:** choose a profile, avatar and preferences.
-- **Keep your place:** organise a library and return to your episodes.
-- **Connect AniList:** sign in optionally to connect anime tracking.
-- **Watch:** use the integrated player, episode controls, audio selection and subtitle tools.
-- **Use your language:** choose among seven interface languages. Audio and subtitle availability depend on the title, episode and source; translations require an available service.
-- **Use a remote:** navigate Android TV with directional buttons, OK and Back, with visible focus.
-- **Adjust performance:** reduce visual effects on devices with fewer resources.
+- **Discover:** new releases, genres, recommendations and full title details.
+- **Make it yours:** profiles, avatars and preferences.
+- **Keep your place:** organise a library and jump back into your episodes.
+- **Connect AniList:** optional sign-in that syncs your watch tracking.
+- **Watch:** integrated player with episode controls, audio selection and subtitle tools.
+- **Read:** manga and manhwa alongside anime in the same app.
+- **Use your language:** seven interface languages. Audio and subtitle availability depend on the title, episode and source.
+- **Use a remote:** directional navigation, OK and Back on Android TV, with visible focus.
+- **Tune performance:** reduce visual effects on devices with fewer resources.
 
-The small TV package is a dedicated build. Package size alone is not a performance benchmark; playback and browsing also depend on the device, Android WebView, network and source.
+The small TV package is a dedicated build. Package size is not a performance benchmark; playback and browsing also depend on the device, Android WebView, network and source.
+
+## Community
+
+<p align="center">
+  <a href="https://discord.gg/khRHZhKzeU"><img src="https://img.shields.io/badge/Join%20the%20Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the RE:OTAKU Discord" /></a>
+</p>
+
+The [Discord server](https://discord.gg/khRHZhKzeU) is where releases land first: beta builds, 1.0 news, the iOS TestFlight invite and answers from other users. The app is free, and there is no paywall or account gate.
+
+- **Need help?** Ask in Discord or [open an issue](https://github.com/greenman9909-cmd/Re-Otaku/issues) with your device model, Android version, app version and steps to reproduce.
+- **Tried the beta?** Leave a [review](https://reotaku.com/reviews/) and tell the next person how it runs.
+- **Security:** please follow [SECURITY.md](SECURITY.md) instead of posting details publicly.
+
+Keep passwords, tokens and private account details out of issues, reviews and Discord messages.
 
 ## Latest changes
 
-Version 2.4.2 includes mobile player, AniList, library and update improvements. TV title logos follow the selected language. See the [release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v2.4.2) and [changelog](CHANGELOG.md).
-
-The app checks for updates and offers compatible APKs. Android controls installation permissions and confirmations. Compatible interface patches may also arrive through the app's update feed.
+Version 2.5.3 focuses on player reliability, faster browsing and update delivery. See the [release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v2.5.3) and [changelog](CHANGELOG.md). The app checks for updates and offers compatible APKs; Android controls installation permissions and confirmations.
 
 ## Verify a download
 
-Compare your APK with the corresponding entry in [checksums.txt](checksums.txt), or the SHA-256 file attached to its release.
+Compare your APK with the matching entry in [checksums.txt](checksums.txt), or the SHA-256 file attached to its release.
 
 ```powershell
 Get-FileHash .\reotaku-android.apk -Algorithm SHA256
@@ -72,18 +101,16 @@ Get-FileHash .\reotaku-android.apk -Algorithm SHA256
 sha256sum reotaku-android.apk
 ```
 
-Only compare against checksums for the version you downloaded. The project's [verification guide](docs/VERIFY.md) provides more detail.
+Only compare checksums for the version you downloaded. The [verification guide](docs/VERIFY.md) has the details.
 
 ## About this repository
 
-This is the public release and transparency repository. It contains APK releases, checksums, screenshots, documentation, verification tools and the download website's source in [website/](website/).
+This is the public release and transparency repository: APK releases, checksums, screenshots, documentation, verification tools, and the download website's source in [website/](website/).
 
 The application engine, source resolver and player implementation remain proprietary. Cloning this repository does not build the Android app. Public availability does not grant rights to reuse proprietary app content; see [LICENSE](LICENSE).
 
-RE:OTAKU does not host video files. Playback sources are third-party services, and availability can change. Titles and artwork belong to their respective owners. This product uses the TMDB API but is not endorsed or certified by TMDB.
+RE:OTAKU does not host video. Playback sources are third-party services and availability can change. Titles and artwork belong to their respective owners. This product uses the TMDB API but is not endorsed or certified by TMDB.
 
-## Feedback
+Website privacy, including the aggregate download counter and public reviews, is described at [reotaku.com/privacy.html](https://reotaku.com/privacy.html).
 
-For a bug, [open an issue](https://github.com/greenman9909-cmd/Re-Otaku/issues) with your device model, Android version, app version and steps to reproduce it. Keep passwords, tokens and private account details out of reports. Security reports follow [SECURITY.md](SECURITY.md).
-
-The download website has its own [privacy information](https://reotaku-descargar.vercel.app/privacy.html), including its aggregate download counter and public reviews.
+<p align="center"><sub>Made for people who love anime.</sub></p>

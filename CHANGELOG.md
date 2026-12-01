@@ -1,5 +1,16 @@
 # Cambios
 
+## 3.0.0 — fuera de beta
+
+- Reproductor nuevo: controles más limpios, toques inmediatos, lista de episodios dentro del reproductor (horizontal o vertical) y botones de episodio anterior y siguiente.
+- El vídeo ya no se reinicia solo: si el enlace caduca, se renueva sin cortar la reproducción.
+- Subtítulos en español e inglés siempre disponibles, opción de subtítulos incrustados (hardsub) y disponibilidad de sub y doblaje en cada serie.
+- Manga listo para leer: MangaDex incluido, «Seguir leyendo» y pestaña Manga en la biblioteca.
+- Portadas con el logotipo de cada serie, valoraciones doradas, arte vertical en las fichas y banner que se mueve al inclinar el teléfono (se puede desactivar).
+- «Parecidos» más acertados, opción de ocultar lo que ya tienes, búsqueda más rápida y GIF en los comentarios.
+- APK de teléfono de 20 MB (antes 71 MB). La nueva app de TV llegará pronto.
+
+
 ## 2.4.7 — calidad y legibilidad de las fichas de TV
 
 - Fondos originales, imágenes de episodios de 780 px y logotipos más legibles.

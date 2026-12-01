@@ -19,9 +19,9 @@ A free anime app for Android phones and Android TV: discovery, your own library,
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
 </p>
 
-![RE:OTAKU on Android TV](screenshots/2026-11-30/tv-home.webp)
+<p align="center"><img src="screenshots/2026-12-01/phone-home.webp" width="260" alt="RE:OTAKU 3.0 home" /></p>
 
-**Current public beta: 2.5.3** · Android 7 or later · Free · No account required to explore.
+**Current version: 3.0.0** — out of beta · Android 7 or later · Free · No account required to explore.
 
 RE:OTAKU brings anime discovery, profiles, a library, an integrated player and optional AniList tracking into one app. Android TV gets its own layout and remote-first navigation, so it feels at home on a big screen.
 
@@ -29,9 +29,9 @@ RE:OTAKU brings anime discovery, profiles, a library, an integrated player and o
 
 | Your screen | Download | Size |
 | --- | --- | --- |
-| Android phone | [Android APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v2.5.3/reotaku-android.apk) | 24.0 MiB |
-| Android TV | [TV APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v2.5.2/reotaku-tv.apk) | 2.2 MiB |
-| Other compatible Android devices | [Universal APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v2.5.3/reotaku-universal.apk) | 68.1 MiB |
+| Android phone | [Android APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.0/reotaku-android.apk) | 20.6 MiB |
+| Android TV | New TV app coming soon · the [2.5.2 TV build](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v2.5.2/reotaku-tv.apk) still works | 2.2 MiB |
+| Other compatible Android devices | [Universal APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.0/reotaku-universal.apk) | 68.1 MiB |
 
 Sizes refer to the versions linked above. [reotaku.com](https://reotaku.com/download/) has installation steps, FAQs, TV instructions and community reviews; every release is also listed in [Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases).
 
@@ -41,16 +41,18 @@ On a phone, download the APK and open it. Android may ask you to allow installs 
 
 ## A closer look
 
-Real app captures from the 2.5.x beta, refreshed on 30 November 2026. No concept screens are presented as released features.
+Real captures from RE:OTAKU 3.0, taken on 1 December 2026. No concept screens are presented as released features.
 
 <p align="center">
-<img src="screenshots/2026-11-30/phone-home.webp" width="200" alt="Android home with continue watching" />
-<img src="screenshots/2026-11-30/phone-browse.webp" width="200" alt="Browse and discover anime" />
-<img src="screenshots/2026-11-30/phone-quick-access.webp" width="200" alt="Quick access to library and lists" />
-<img src="screenshots/2026-11-30/phone-manga.webp" width="200" alt="Manga and manhwa in the same app" />
+<img src="screenshots/2026-12-01/phone-title.webp" width="200" alt="Title page with key art, sub and dub availability" />
+<img src="screenshots/2026-12-01/phone-player.webp" width="200" alt="The player with episode, chapter and audio controls" />
+<img src="screenshots/2026-12-01/phone-browse.webp" width="200" alt="Browse with ratings and dub badges" />
+<img src="screenshots/2026-12-01/phone-manga.webp" width="200" alt="Manga with MangaDex built in" />
 </p>
 
-### Made for the living room
+### Android TV — new app coming soon
+
+Captures below are from the 2.5.x TV build, which still works while the new one is finished.
 
 <p align="center">
 <img src="screenshots/2026-11-30/tv-browse.webp" width="424" alt="Browse anime with a TV remote" />
@@ -64,7 +66,7 @@ Real app captures from the 2.5.x beta, refreshed on 30 November 2026. No concept
 - **Keep your place:** organise a library and jump back into your episodes.
 - **Connect AniList:** optional sign-in that syncs your watch tracking.
 - **Watch:** integrated player with episode controls, audio selection and subtitle tools.
-- **Read:** manga and manhwa alongside anime in the same app.
+- **Read:** manga and manhwa with MangaDex built in, plus any source you add.
 - **Use your language:** seven interface languages. Audio and subtitle availability depend on the title, episode and source.
 - **Use a remote:** directional navigation, OK and Back on Android TV, with visible focus.
 - **Tune performance:** reduce visual effects on devices with fewer resources.

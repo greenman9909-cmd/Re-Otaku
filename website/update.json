@@ -1,22 +1,17 @@
 {
-  "version": "3.0.2",
-  "phone_version": "3.0.2",
-  "tv_version": "3.0.2",
-  "phone": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-android.apk",
-  "universal": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-universal.apk",
-  "phone_size": 22334544,
-  "universal_size": 72193793,
-  "size": 22334544,
-  "notes": "RE:OTAKU 3.0 sale de la beta. Añade fuentes desde Ajustes y lee manga y manhwa en la app. Los subtítulos se leen bien con los controles abiertos. Importa tu lista de MyAnimeList, elige el idioma del doblaje y las imágenes que ya has visto cargan al instante. El calendario, la reproducción y las traducciones reciben muchas correcciones.",
+  "version": "3.0.4",
+  "phone_version": "3.0.4",
+  "tv_version": "3.0.4",
+  "phone": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.4/reotaku-android.apk",
+  "universal": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.4/reotaku-universal.apk",
+  "tv": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.4/reotaku-tv.apk",
+  "phone_size": 22339896,
+  "universal_size": 72198989,
+  "tv_size": 2429703,
+  "size": 22339896,
+  "notes": "Zoom en el lector de manga. Los filtros de Explorar se desplazan con la página.",
   "notes_i18n": {
-    "en": "RE:OTAKU 3.0 is out of beta. Add sources from Settings and read manga and manhwa in the app. Subtitles stay readable with the controls open. Import your MyAnimeList list, choose a dub language, and artwork you have seen loads instantly. Schedule, playback and translations received many fixes.",
-    "es": "RE:OTAKU 3.0 sale de la beta. Añade fuentes desde Ajustes y lee manga y manhwa en la app. Los subtítulos se leen bien con los controles abiertos. Importa tu lista de MyAnimeList, elige el idioma del doblaje y las imágenes que ya has visto cargan al instante. El calendario, la reproducción y las traducciones reciben muchas correcciones.",
-    "ja": "RE:OTAKU 3.0 で正式版になりました。設定からソースを追加して、アプリ内でマンガやマンファを読めます。操作パネルを開いても字幕が読みやすくなりました。MyAnimeList のリストを取り込み、吹き替えの言語を選べます。一度見た画像はすぐに表示されます。カレンダー、再生、翻訳も多数修正しました。",
-    "pt": "O RE:OTAKU 3.0 saiu da beta. Adicione fontes nas Configurações e leia mangá e manhwa no app. As legendas ficam legíveis com os controles abertos. Importe sua lista do MyAnimeList, escolha o idioma da dublagem, e as imagens que você já viu carregam na hora. Calendário, reprodução e traduções receberam muitas correções.",
-    "fr": "RE:OTAKU 3.0 sort de la bêta. Ajoutez des sources depuis les Réglages et lisez manga et manhwa dans l’app. Les sous-titres restent lisibles quand les commandes sont ouvertes. Importez votre liste MyAnimeList, choisissez la langue du doublage, et les images déjà vues s’affichent immédiatement. Le calendrier, la lecture et les traductions reçoivent de nombreuses corrections.",
-    "it": "RE:OTAKU 3.0 esce dalla beta. Aggiungi fonti dalle Impostazioni e leggi manga e manhwa nell’app. I sottotitoli restano leggibili con i controlli aperti. Importa la tua lista di MyAnimeList, scegli la lingua del doppiaggio e le immagini già viste si caricano subito. Calendario, riproduzione e traduzioni ricevono molte correzioni.",
-    "de": "RE:OTAKU 3.0 ist keine Beta mehr. Füge Quellen in den Einstellungen hinzu und lies Manga und Manhwa in der App. Untertitel bleiben lesbar, auch wenn die Steuerung offen ist. Importiere deine MyAnimeList-Liste, wähle die Synchronsprache, und bereits gesehene Bilder laden sofort. Kalender, Wiedergabe und Übersetzungen erhalten viele Korrekturen."
-  },
-  "tv": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-tv.apk",
-  "tv_size": 2429707
+    "en": "Zoom in the manga reader. Browse filters scroll with the page.",
+    "es": "Zoom en el lector de manga. Los filtros de Explorar se desplazan con la página."
+  }
 }

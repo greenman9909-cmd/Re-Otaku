@@ -1,5 +1,11 @@
 # Cambios
 
+## 3.0.4
+
+- Zoom en el lector de manga con botones, doble toque y gesto de pellizco.
+- Los filtros de Explorar se desplazan con la página.
+- APKs para Android, Android TV y Universal.
+
 ## 3.0.2 — fuera de beta, versión estable (lanzamiento oficial)
 
 - Fuentes desde Ajustes › Complementos con un enlace; MangaDex listo para añadir. Lector de manga y manhwa con lectura vertical.

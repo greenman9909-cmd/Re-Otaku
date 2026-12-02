@@ -4,9 +4,9 @@
   "tv_version": "2.5.1",
   "phone": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-android.apk",
   "universal": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-universal.apk",
-  "phone_size": 22345644,
-  "universal_size": 72205129,
-  "size": 22345644,
+  "phone_size": 22334544,
+  "universal_size": 72193793,
+  "size": 22334544,
   "notes": "RE:OTAKU 3.0 sale de la beta. Añade fuentes desde Ajustes y lee manga y manhwa en la app. Los subtítulos se leen bien con los controles abiertos. Importa tu lista de MyAnimeList, elige el idioma del doblaje y las imágenes que ya has visto cargan al instante. El calendario, la reproducción y las traducciones reciben muchas correcciones.",
   "notes_i18n": {
     "en": "RE:OTAKU 3.0 is out of beta. Add sources from Settings and read manga and manhwa in the app. Subtitles stay readable with the controls open. Import your MyAnimeList list, choose a dub language, and artwork you have seen loads instantly. Schedule, playback and translations received many fixes.",

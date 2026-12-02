@@ -1,65 +1,92 @@
 // MangaDex source for RE:OTAKU. Official public REST API only (https://api.mangadex.org/docs/); no HTML scraping.
 const API = "https://api.mangadex.org";
-// One entry per chapter number, in this order of preference; RE:OTAKU's reader has no language filter.
+// Languages asked for; the app chooses per chapter number by its own language.
 const LANGS = ["en", "es-la", "es", "pt-br", "fr", "it", "de", "ja"];
 // MangaDex sends browser-like user agents to an anti-bot page; its API rules ask apps to identify themselves.
 const UA = { "User-Agent": "RE-OTAKU/1.0 (+https://reotaku.com)" };
-const RATING = "&contentRating[]=safe&contentRating[]=suggestive&contentRating[]=erotica";
+// "suggestive" is where MangaDex files most action manga (Akame ga Kill, Chainsaw Man…); erotica and pornographic stay out (owner, 2 Dec 2026)
+const RATING = "&contentRating[]=safe&contentRating[]=suggestive";
 
 async function get(path) {
   const r = await fetch(API + path, { headers: { Accept: "application/json", ...UA } });
   if (!r.ok) throw new Error("MangaDex " + r.status);
   return r.json();
 }
+const normalize = (value) => String(value || "").normalize("NFKD").toLowerCase().replace(/\p{Mark}/gu, "").replace(/[^\p{Letter}\p{Number}]/gu, "");
 const titleOf = (a) => a.title.en || Object.values(a.title)[0] || (a.altTitles || []).map((t) => Object.values(t)[0])[0] || "";
 
 class Provider {
   getSettings() { return { supportsMultiLanguage: true, supportsMultiScanlator: false }; }
 
-  async search({ query, year }) {
-    const j = await get(`/manga?title=${encodeURIComponent(query)}&limit=10&includes[]=cover_art&order[relevance]=desc${RATING}`);
+  // Safe titles only. Source metadata also stands on its own when a title lacks an AniList link.
+  async search({ query, year, readable, langs, id }) {
+    const only = readable ? "&hasAvailableChapters=true" + (langs || ["en"]).map((l) => "&availableTranslatedLanguage[]=" + encodeURIComponent(l)).join("") : "";
+    const j = id
+      ? await get(`/manga?ids[]=${encodeURIComponent(id)}&limit=1&includes[]=cover_art${RATING}`)
+      : await get(`/manga?title=${encodeURIComponent(query)}&limit=${readable ? 30 : 10}&includes[]=cover_art&order[relevance]=desc${only}${RATING}`);
     const out = j.data.map((m) => {
-      const cover = (m.relationships || []).find((x) => x.type === "cover_art");
+      const a = m.attributes, cover = (m.relationships || []).find((x) => x.type === "cover_art");
       return {
         id: m.id,
-        title: titleOf(m.attributes),
-        year: m.attributes.year || undefined,
-        image: cover && cover.attributes ? `https://uploads.mangadex.org/covers/${m.id}/${cover.attributes.fileName}.512.jpg` : undefined,
-        names: [...Object.values(m.attributes.title), ...(m.attributes.altTitles || []).flatMap((t) => Object.values(t))].map((n) => String(n).trim().toLowerCase()),
+        title: titleOf(a),
+        year: a.year || undefined,
+        image: cover?.attributes ? `https://uploads.mangadex.org/covers/${m.id}/${cover.attributes.fileName}.512.jpg` : undefined,
+        al: +(a.links?.al || 0),
+        origin: a.originalLanguage,
+        description: id ? a.description?.en || "" : undefined,
+        names: [...Object.values(a.title), ...(a.altTitles || []).flatMap((t) => Object.values(t))],
       };
     });
-    // the app uses the first result: an exact title match wins, then a same-year one (side editions such as "Official Colored" sink)
-    const q = String(query).trim().toLowerCase(), score = (m) => (m.names.includes(q) ? 4 : 0) + (/\(.*\)/.test(m.title) ? 0 : 2) + (year && m.year === +year ? 1 : 0);
-    out.sort((a, b) => score(b) - score(a));
-    return out.map(({ names, ...m }) => m);
+    const q = normalize(query);
+    const score = (m) => (m.names.some(n => normalize(n) === q) ? 4 : 0) +
+      (/\(.*\)/.test(m.title) ? 0 : 2) + (year && m.year === +year ? 1 : 0);
+    return out.sort((a, b) => score(b) - score(a));
   }
 
-  async findChapters(id) {
-    const langs = LANGS.map((l) => "&translatedLanguage[]=" + l).join("");
-    const all = [];
-    for (let offset = 0; offset < 5000; offset += 500) {
-      const j = await get(`/manga/${id}/feed?limit=500&offset=${offset}&order[chapter]=asc&includes[]=scanlation_group${langs}${RATING}`);
-      all.push(...j.data);
-      if (offset + 500 >= j.total) break;
-    }
-    const best = new Map();
-    for (const c of all) {
-      const a = c.attributes;
-      if (a.externalUrl || !a.pages) continue; // hosted elsewhere: no pages here
-      const no = a.chapter || "0";
-      const rank = LANGS.indexOf(a.translatedLanguage);
-      const cur = best.get(no);
-      if (!cur || rank < cur.rank) best.set(no, { c, rank });
-    }
-    return [...best.values()]
-      .sort((x, y) => parseFloat(x.c.attributes.chapter || 0) - parseFloat(y.c.attributes.chapter || 0))
-      .map(({ c }, index) => {
+  // the app's Manga rows: series with readable chapters, ordered by MangaDex (followedCount, latestUploadedChapter, rating…)
+  async browse({ order = "followedCount", origin, tag, langs, limit = 24 } = {}) {
+    let q = `/manga?limit=${limit}&order[${order}]=desc&hasAvailableChapters=true&includes[]=cover_art${RATING}` + (langs || ["en"]).map((l) => "&availableTranslatedLanguage[]=" + l).join("");
+    if (origin) q += "&originalLanguage[]=" + origin;
+    if (tag) q += "&includedTags[]=" + tag;
+    const j = await get(q);
+    return j.data.map((m) => ({ id: m.id, al: m.attributes.links && m.attributes.links.al ? +m.attributes.links.al : 0, title: titleOf(m.attributes), year: m.attributes.year || undefined }));
+  }
+
+  async findChapters(request) {
+    const id = typeof request === "string" ? request : request.id;
+    const languages = typeof request === "string" ? LANGS : request.langs.filter(l => LANGS.includes(l));
+    if (!languages.length) return [];
+    const size = 500, maxOffset = 10000;
+    const readFeed = async (codes) => {
+      const langs = codes.map((l) => "&translatedLanguage[]=" + l).join("");
+      const page = (offset) => get(`/manga/${encodeURIComponent(id)}/feed?limit=${size}&offset=${offset}&order[chapter]=asc&includes[]=scanlation_group${langs}${RATING}`);
+      const first = await page(0);
+      if (first.total > maxOffset) {
+        if (codes.length === 1) throw new Error("MangaDex feed exceeds the pagination limit");
+        const rows = [];
+        for (const code of codes) rows.push(...await readFeed([code]));
+        return rows;
+      }
+      const pages = [first.data];
+      for (let offset = size; offset < first.total; offset += size * 2) {
+        const batch = [page(offset)];
+        if (offset + size < first.total) batch.push(page(offset + size));
+        for (const result of await Promise.all(batch)) pages.push(result.data);
+      }
+      return pages.flat();
+    };
+    const all = [...new Map((await readFeed(languages)).map(c => [c.id, c])).values()];
+    return all
+      .filter((c) => c.attributes.externalUrl || c.attributes.pages)
+      .sort((x, y) => parseFloat(x.attributes.chapter || 0) - parseFloat(y.attributes.chapter || 0))
+      .map((c, index) => {
         const a = c.attributes, g = (c.relationships || []).find((x) => x.type === "scanlation_group");
         return {
           id: c.id,
-          url: "https://mangadex.org/chapter/" + c.id,
+          url: a.externalUrl || "https://mangadex.org/chapter/" + c.id,
+          external: a.externalUrl || undefined,
           title: a.title || "",
-          chapter: a.chapter || String(index + 1),
+          chapter: a.chapter ?? "",
           index,
           scanlator: g && g.attributes ? g.attributes.name : undefined,
           language: a.translatedLanguage,

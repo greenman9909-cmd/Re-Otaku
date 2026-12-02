@@ -12,7 +12,7 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 - Category: EntertainmentApplication / anime streaming and reading
 - Platforms: Android 7+, Android TV, web; iOS in development
 - Price: free; no account required
-- Current version: 3.0.2 (phone/universal), 2.5.1 (TV)
+- Current version: 3.0.2 (phone, universal and TV)
 - Status: out of beta since 3.0
 - Download page: https://reotaku.com/download/ (Spanish: https://reotaku.com/es/download/)
 - Android TV page: https://reotaku.com/tv/ (Spanish: https://reotaku.com/es/tv/)
@@ -55,7 +55,7 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 - Fixes across playback, Schedule, artwork, translations and the library
 - Artwork saved on the phone, so pages already seen load instantly
 - MyAnimeList import (plain or compressed XML) and a dub-language setting
-- 3.0 is for Android phones; the Android TV app stays on 2.5.1 for now
+- Android TV app updated to 3.0.2 as well
 
 ## Common questions
 

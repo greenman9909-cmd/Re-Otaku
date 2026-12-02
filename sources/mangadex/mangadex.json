@@ -3,7 +3,7 @@
   "name": "MangaDex",
   "author": "RE:OTAKU",
   "description": "Manga and manhwa chapters from MangaDex's official public API (api.mangadex.org). English first, then Spanish and other languages.",
-  "version": "1.0.1",
+  "version": "1.0.6",
   "type": "manga-provider",
   "language": "javascript",
   "lang": "multi",

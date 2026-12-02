@@ -42,6 +42,29 @@ if(typeof promo.showModal==='function'){
 }
 
 let reviewRows=[];
+function initCountdowns(){
+  const nodes=$$('[data-countdown]');
+  if(!nodes.length)return;
+  const pad=n=>String(n).padStart(2,'0');
+  const tick=()=>{
+    const now=Date.now();
+    nodes.forEach(el=>{
+      const target=Date.parse(el.dataset.countdown);
+      const out=$('[data-countdown-time]',el);
+      if(!out||Number.isNaN(target))return;
+      const diff=target-now;
+      if(diff<=0){out.textContent=L('Out now','Ya disponible');return;}
+      const totalSec=Math.floor(diff/1000);
+      const h=Math.floor(totalSec/3600);
+      const m=Math.floor((totalSec%3600)/60);
+      const s=totalSec%60;
+      out.textContent=`${pad(h)}h ${pad(m)}m ${pad(s)}s`;
+    });
+  };
+  tick();
+  setInterval(tick,1000);
+}
+initCountdowns();
 language();const langButton=$('[data-lang]');if(langButton)langButton.addEventListener('click',()=>{es=!es;try{localStorage.setItem('reotaku_site_language',es?'es':'en')}catch{}language();if(stats)paintStats(stats)});
 const rel = "https://github.com/" + C.repo + "/releases/download/";
 const phoneRelease = "v" + C.version;

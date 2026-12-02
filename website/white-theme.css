@@ -73,6 +73,9 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,t
 .next-status { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 34px; }
 .next-status > span { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 8px 14px; font-size: 13px; color: var(--muted); }
 .next-status b { color: var(--text); font-weight: 650; margin-right: 5px; }
+.launch-countdown { display: inline-flex; align-items: center; gap: 9px; margin-top: 12px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.launch-countdown .dot { width: 7px; height: 7px; border-radius: 50%; background: #111114; box-shadow: 0 0 0 4px #11111414; flex: none; }
+.launch-countdown .countdown-time { color: var(--text); font-weight: 650; letter-spacing: .01em; }
 .next-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .next-card { border: 1px solid var(--line); border-radius: 20px; background: var(--surface); padding: 22px; }
 .next-n { font-size: 12px; letter-spacing: .12em; color: var(--muted); }

@@ -1,16 +1,20 @@
 # Cambios
 
-## 3.0.2 — fuera de beta, versión estable
+## 3.0.2 — fuera de beta, versión estable (lanzamiento oficial)
 
 - Fuentes desde Ajustes › Complementos con un enlace; MangaDex listo para añadir. Lector de manga y manhwa con lectura vertical.
-- Subtítulos legibles con los controles abiertos y en pantalla completa; tamaño, color y posición se recuerdan.
-- Importación de la lista de MyAnimeList (XML normal o comprimido) y ajuste de idioma del doblaje.
-- Las imágenes se guardan en el teléfono: las pantallas ya vistas cargan al instante, también tras reiniciar.
+- Subtítulos legibles con los controles abiertos y en pantalla completa; tamaño, color, grosor y posición se recuerdan.
+- Reproductor mejorado: se elimina el desenfoque forzado de spoilers y el botón de audio inactivo del menú; la pausa se mantiene pausada con efecto de alejamiento y blanco y negro.
+- Importación de la lista de MyAnimeList (XML normal o comprimido hasta 12 MiB, con selector de `.xml` corregido) y ajuste de idioma del doblaje.
+- Caché de imágenes en disco (carga en 0,5–1 s al reabrir) y arranque en frío más rápido con carátulas `w780`; corregidos los carteles en blanco y la doble carga de portada.
+- Sinopsis y títulos de episodios restaurados (corrección de resúmenes en otros idiomas como *Dark Machine* y detección real de texto japonés frente a mayúsculas latinas).
+- Tabletas en horizontal (`TABLET-FIT` para pantallas `>1023 px`, barra fija y cambio de portada por diapositiva) y compatibilidad CSS para WebViews antiguas (mínimo Android System WebView 105+).
 - Avisos, favoritos y valoraciones muestran claramente cuándo están activos, sin animaciones de más.
 - Calendario: tocar un día de la semana siguiente ya no bloquea la app y carga ese día.
-- El nombre de invitado y los textos fijos ya no aparecen en español con la app en inglés.
+- El nombre de invitado (`Invitado`), el diálogo de importación, el aviso sin conexión y más de 50 textos fijos ya no aparecen en español con la app en otros idiomas; 48 avatares incluidos en el primer inicio.
 - Corrección respecto a 3.0.0: se retiró el banner que se movía al inclinar el teléfono.
-- Requiere Android 7 o posterior. La app de Android TV sigue en 2.5.1.
+- Próximamente: pulido completo de filas y historial de Manga, reintentos automáticos ante `503`, Android TV `3.0.2` (enfoque en Perfil y subtítulos en español) e iOS (TestFlight en Discord).
+- Requiere Android 7 o posterior (WebView 105+). La app de Android TV sigue temporalmente en 2.5.1.
 
 ## 3.0.0 — fuera de beta
 

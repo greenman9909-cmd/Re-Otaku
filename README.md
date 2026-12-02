@@ -13,6 +13,7 @@ A free anime app for Android phones and Android TV: discovery, your own library,
 <p align="center">
   <a href="https://reotaku.com/">Website</a> &nbsp;·&nbsp;
   <a href="https://reotaku.com/download/">Download</a> &nbsp;·&nbsp;
+  <a href="https://reotaku.com/changelog/">Change Logs</a> &nbsp;·&nbsp;
   <a href="https://reotaku.com/reviews/">Reviews</a> &nbsp;·&nbsp;
   <a href="https://reotaku.com/ios/">iOS</a> &nbsp;·&nbsp;
   <a href="https://discord.gg/khRHZhKzeU">Discord</a> &nbsp;·&nbsp;

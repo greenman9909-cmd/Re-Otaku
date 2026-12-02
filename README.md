@@ -21,7 +21,7 @@ A free anime app for Android phones and Android TV: discovery, your own library,
 
 <p align="center"><img src="screenshots/2026-12-01/phone-home.webp" width="260" alt="RE:OTAKU 3.0 home" /></p>
 
-**Current version: 3.0.0** — out of beta · Android 7 or later · Free · No account required to explore.
+**Current version: 3.0.2** — out of beta · Android 7 or later · Free · No account required to explore.
 
 RE:OTAKU brings anime discovery, profiles, a library, an integrated player and optional AniList tracking into one app. Android TV gets its own layout and remote-first navigation, so it feels at home on a big screen.
 
@@ -29,9 +29,9 @@ RE:OTAKU brings anime discovery, profiles, a library, an integrated player and o
 
 | Your screen | Download | Size |
 | --- | --- | --- |
-| Android phone | [Android APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.0/reotaku-android.apk) | 20.6 MiB |
+| Android phone | [Android APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-android.apk) | 21.3 MiB |
 | Android TV | New TV app coming soon · the [2.5.2 TV build](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v2.5.2/reotaku-tv.apk) still works | 2.2 MiB |
-| Other compatible Android devices | [Universal APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.0/reotaku-universal.apk) | 68.1 MiB |
+| Other compatible Android devices | [Universal APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-universal.apk) | 68.9 MiB |
 
 Sizes refer to the versions linked above. [reotaku.com](https://reotaku.com/download/) has installation steps, FAQs, TV instructions and community reviews; every release is also listed in [Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases).
 
@@ -79,17 +79,17 @@ The small TV package is a dedicated build. Package size is not a performance ben
   <a href="https://discord.gg/khRHZhKzeU"><img src="https://img.shields.io/badge/Join%20the%20Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the RE:OTAKU Discord" /></a>
 </p>
 
-The [Discord server](https://discord.gg/khRHZhKzeU) is where releases land first: beta builds, 1.0 news, the iOS TestFlight invite and answers from other users. The app is free, and there is no paywall or account gate.
+The [Discord server](https://discord.gg/khRHZhKzeU) is where releases land first: release notes, the iOS TestFlight invite and answers from other users. The app is free, and there is no paywall or account gate.
 
 - **Need help?** Ask in Discord or [open an issue](https://github.com/greenman9909-cmd/Re-Otaku/issues) with your device model, Android version, app version and steps to reproduce.
-- **Tried the beta?** Leave a [review](https://reotaku.com/reviews/) and tell the next person how it runs.
+- **Tried RE:OTAKU?** Leave a [review](https://reotaku.com/reviews/) and tell the next person how it runs.
 - **Security:** please follow [SECURITY.md](SECURITY.md) instead of posting details publicly.
 
 Keep passwords, tokens and private account details out of issues, reviews and Discord messages.
 
 ## Latest changes
 
-Version 2.5.3 focuses on player reliability, faster browsing and update delivery. See the [release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v2.5.3) and [changelog](CHANGELOG.md). The app checks for updates and offers compatible APKs; Android controls installation permissions and confirmations.
+Version 3.0.2 is the out-of-beta release for Android phones: add-ons, readable subtitles, manga and manhwa, artwork saved on the phone, and fixes across playback, Schedule and translations. See the [release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v3.0.2) and [changelog](CHANGELOG.md). The app checks for updates and offers compatible APKs; Android controls installation permissions and confirmations.
 
 ## Verify a download
 

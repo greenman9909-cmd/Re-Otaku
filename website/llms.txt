@@ -1,0 +1,84 @@
+# RE:OTAKU
+
+> RE:OTAKU is a free anime app for Android phones and Android TV, with optional AniList sync, downloads, subtitles, add-ons, and a manga & manhwa reader. Current release: 3.0, the first official release (out of beta).
+
+Last updated: 2026-12-02
+Canonical website: https://reotaku.com/
+Language: English and Spanish, with separate indexable pages (/ and /es/)
+
+## Quick facts
+
+- Name: RE:OTAKU
+- Category: EntertainmentApplication / anime streaming and reading
+- Platforms: Android 7+, Android TV, web; iOS in development
+- Price: free; no account required
+- Current version: 3.0.2 (phone/universal), 2.5.1 (TV)
+- Status: out of beta since 3.0
+- Download page: https://reotaku.com/download/ (Spanish: https://reotaku.com/es/download/)
+- Android TV page: https://reotaku.com/tv/ (Spanish: https://reotaku.com/es/tv/)
+- Reviews: 4 published user reviews, 5.0/5 average: https://reotaku.com/reviews/
+- 3.0 release page: https://reotaku.com/3.0/
+- iOS: https://reotaku.com/ios/ (in development; TestFlight and launch news in Discord)
+- GitHub releases: https://github.com/greenman9909-cmd/Re-Otaku/releases
+- Discord: https://discord.gg/khRHZhKzeU
+- Privacy: https://reotaku.com/privacy.html
+
+## Site pages
+
+- Home (English): https://reotaku.com/
+- Home (Spanish): https://reotaku.com/es/
+- Download and install help (English): https://reotaku.com/download/
+- Download and install help (Spanish): https://reotaku.com/es/download/
+- Android TV (English): https://reotaku.com/tv/
+- Android TV (Spanish): https://reotaku.com/es/tv/
+- Reviews: https://reotaku.com/reviews/
+- 3.0 release page: https://reotaku.com/3.0/
+- iOS: https://reotaku.com/ios/
+- Privacy: https://reotaku.com/privacy.html
+
+## What the app does
+
+- Browse and discover anime, with title pages, cast and episode lists.
+- Continue watching, save titles to a list, and optionally sync tracking with AniList.
+- Play episodes in the built-in player with subtitle controls and audio selection.
+- Download episodes for offline viewing.
+- Use a TV-specific interface with remote navigation, focus states and performance settings.
+- Read manga and manhwa in the same app (browsing arrived in 2.5.1; the reader and MangaDex add-on ship in 3.0).
+- Extend the app with add-ons installed from Settings.
+- Interface available in seven languages; audio and subtitle availability depends on the source.
+
+## What's in 3.0 (first official release, out of beta)
+
+- Add-ons: add sources from Settings with one link; MangaDex is ready to add
+- Subtitles: size, colour and position that stay readable with the controls open and in full screen
+- Manga & manhwa: catalogue, chapter lists and a vertical reader in the same app
+- Fixes across playback, Schedule, artwork, translations and the library
+- Artwork saved on the phone, so pages already seen load instantly
+- MyAnimeList import (plain or compressed XML) and a dub-language setting
+- 3.0 is for Android phones; the Android TV app stays on 2.5.1 for now
+
+## Common questions
+
+Q: Is RE:OTAKU free?
+A: RE:OTAKU is free to download. You can explore the app without creating an account.
+
+Q: Which devices are supported?
+A: Android phones and Android TV running Android 7 or later. A larger universal APK is available if the phone build is incompatible with a device.
+
+Q: How do I install it?
+A: Download the matching APK, open it and follow Android's install prompt. On TV, open https://reotaku.com/ in Downloader and choose Android TV.
+
+Q: Can I connect AniList?
+A: Yes. AniList sign-in is optional and connects your tracking; it is not required to explore the app.
+
+Q: Why can audio or subtitles differ between episodes?
+A: Streams, dubs and subtitle tracks come from third-party sources. Availability varies by title, season, episode and selected source.
+
+Q: Where do I report a problem?
+A: Open a GitHub issue with device model, Android version, app version and reproduction steps. Do not include passwords or private information.
+
+## Important notes
+
+- RE:OTAKU does not host video. Content comes from third-party services and may vary.
+- Titles and artwork belong to their respective owners.
+- The site uses the TMDB API but is not endorsed or certified by TMDB.

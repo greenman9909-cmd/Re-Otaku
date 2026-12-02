@@ -9,7 +9,7 @@
   const spanish = (window.REOTAKU_LOCALE?.language() || navigator.language).startsWith("es");
   title.textContent = spanish ? "RE:OTAKU 2.4.7 disponible" : "RE:OTAKU 2.4.7 is available";
   const download = document.createElement("a");
-  download.href = "https://reotaku-descargar.vercel.app/";
+  download.href = "https://reotaku.com/";
   download.target = "_blank";
   download.rel = "noopener";
   download.textContent = spanish ? "Abrir página de descarga" : "Open download page";

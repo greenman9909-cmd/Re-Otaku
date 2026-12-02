@@ -1,5 +1,17 @@
 # Cambios
 
+## 3.0.2 — fuera de beta, versión estable
+
+- Fuentes desde Ajustes › Complementos con un enlace; MangaDex listo para añadir. Lector de manga y manhwa con lectura vertical.
+- Subtítulos legibles con los controles abiertos y en pantalla completa; tamaño, color y posición se recuerdan.
+- Importación de la lista de MyAnimeList (XML normal o comprimido) y ajuste de idioma del doblaje.
+- Las imágenes se guardan en el teléfono: las pantallas ya vistas cargan al instante, también tras reiniciar.
+- Avisos, favoritos y valoraciones muestran claramente cuándo están activos, sin animaciones de más.
+- Calendario: tocar un día de la semana siguiente ya no bloquea la app y carga ese día.
+- El nombre de invitado y los textos fijos ya no aparecen en español con la app en inglés.
+- Corrección respecto a 3.0.0: se retiró el banner que se movía al inclinar el teléfono.
+- Requiere Android 7 o posterior. La app de Android TV sigue en 2.5.1.
+
 ## 3.0.0 — fuera de beta
 
 - Reproductor nuevo: controles más limpios, toques inmediatos, lista de episodios dentro del reproductor (horizontal o vertical) y botones de episodio anterior y siguiente.

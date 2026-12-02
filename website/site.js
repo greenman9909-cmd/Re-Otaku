@@ -1,23 +1,56 @@
 (() => {
 'use strict';
 const C=window.SITE||{},$=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const fixedLang=document.documentElement.dataset.fixedLang;
 let stored;try{stored=localStorage.getItem('reotaku_site_language')}catch{}
-let es=(stored||navigator.language).startsWith('es');
+let es=fixedLang?fixedLang==='es':(stored||navigator.language).startsWith('es');
 const originals=new Map($$('[data-es]').map(e=>[e,e.innerHTML]));
+const translatedAttributes=['alt','aria-label'].flatMap(attr=>{
+  const key=attr==='alt'?'data-alt-es':'data-aria-es';
+  return $$('['+key+']').map(element=>({element,attr,en:element.getAttribute(attr),sp:element.getAttribute(key)}));
+});
 const L=(en,sp)=>es?sp:en;
-function language(){document.documentElement.lang=es?'es':'en';originals.forEach((en,e)=>e.innerHTML=es?e.dataset.es:en);const b=$('[data-lang]');b.textContent=es?'EN':'ES';b.setAttribute('aria-label',L('Switch language to Spanish','Cambiar idioma a inglés'));document.title=L('RE:OTAKU — Your anime, your way. Android & Android TV.','RE:OTAKU — Tu anime, a tu manera. Android y Android TV.');renderGallery(platform);if(reviewRows.length)paintReviews(reviewRows);}
+function language(){if(!fixedLang){document.documentElement.lang=es?'es':'en';originals.forEach((en,e)=>e.innerHTML=es?e.dataset.es:en);translatedAttributes.forEach(({element,attr,en,sp})=>element.setAttribute(attr,L(en,sp)));const b=$('[data-lang]');if(b){b.textContent=es?'EN':'ES';b.setAttribute('aria-label',L('Switch language to Spanish','Cambiar idioma a inglés'));document.title=L('RE:OTAKU for Android and Android TV','RE:OTAKU para Android y Android TV');}}renderGallery(platform);if(reviewRows.length)paintReviews(reviewRows);}
 let platform='phone',lastTrigger;
-const shots={phone:[['phone-home','Home','Inicio'],['phone-browse','Explore','Explorar'],['phone-title','Title details','Ficha de la serie'],['phone-anilist','Connect AniList','Conecta AniList']],tv:[['tv-home','Continue watching','Seguir viendo'],['tv-browse','Browse on TV','Explora en TV'],['tv-detail','Details & episodes','Ficha y episodios']]};
-function renderGallery(p){const box=$('[data-gallery-list]');box.classList.toggle('is-tv',p==='tv');box.replaceChildren(...shots[p].map(([file,en,sp])=>{const b=document.createElement('button'),im=document.createElement('img'),caption=document.createElement('span');b.type='button';im.src=`media/${file}.webp`;im.alt=`RE:OTAKU — ${L(en,sp)}`;im.loading='lazy';im.width=p==='tv'?1600:702;im.height=p==='tv'?900:1560;caption.textContent=L(en,sp);b.append(im,caption);b.addEventListener('click',()=>openImage(im.src,im.alt,b));return b}));}
+const shots={phone:[['phone-home-251','Home','Inicio'],['phone-browse-251','Explore','Explorar'],['phone-quick-access-251','Quick access','Acceso rápido'],['phone-manga-251','Manga','Manga']],tv:[['tv-home-251','Home on TV','Inicio en TV'],['tv-browse-251','Browse on TV','Explora en TV'],['tv-detail-251','Details & episodes','Ficha y episodios']]};
+function renderGallery(p){const box=$('[data-gallery-list]');box.classList.toggle('is-tv',p==='tv');box.replaceChildren(...shots[p].map(([file,en,sp])=>{const b=document.createElement('button'),im=document.createElement('img'),caption=document.createElement('span');b.type='button';im.src=`/media/${file}.webp`;im.alt=`RE:OTAKU — ${L(en,sp)}`;im.loading='lazy';im.width=p==='tv'?1600:702;im.height=p==='tv'?900:1560;caption.textContent=L(en,sp);b.append(im,caption);b.addEventListener('click',()=>openImage(im.src,im.alt,b));return b}));}
 const dialog=$('.lightbox');
 function openImage(src,alt,trigger){lastTrigger=trigger;$('img',dialog).src=src;$('img',dialog).alt=alt;$('p',dialog).textContent=alt;dialog.showModal();document.body.style.overflow='hidden';}
-$$('[data-full]').forEach(b=>b.addEventListener('click',()=>openImage(b.dataset.full,$('img',b).alt,b)));
+$$('[data-full]').forEach(b=>b.addEventListener('click',()=>openImage(b.dataset.full,b.dataset.imageAlt?L(b.dataset.imageAlt,b.dataset.imageAltEs):$('img',b).alt,b)));
 $('.close',dialog).addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});dialog.addEventListener('close',()=>{document.body.style.overflow='';lastTrigger?.focus({preventScroll:true})});
 $$('[data-gallery]').forEach(b=>b.addEventListener('click',()=>{platform=b.dataset.gallery;$$('[data-gallery]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderGallery(platform)}));
+
+const promo=$('.promo-dialog'),video=$('video',promo),closePromo=$('[data-close-promo]',promo);
+let promoTrigger;
+if(typeof promo.showModal==='function'){
+  $$('[data-play]').forEach(link=>link.addEventListener('click',event=>{
+    if(event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+    event.preventDefault();
+    promoTrigger=link;
+    promo.showModal();
+    if(es && video.textTracks[1].mode==='disabled' && video.textTracks[0].mode==='disabled')video.textTracks[1].mode='showing';
+    document.body.style.overflow='hidden';
+    video.play().catch(()=>{});
+  }));
+  closePromo.addEventListener('click',()=>promo.close());
+  promo.addEventListener('click',event=>{if(event.target===promo)promo.close()});
+  promo.addEventListener('close',()=>{
+    video.pause();
+    document.body.style.overflow='';
+    promoTrigger?.focus({preventScroll:true});
+  });
+}
+
 let reviewRows=[];
-language();$('[data-lang]').addEventListener('click',()=>{es=!es;try{localStorage.setItem('reotaku_site_language',es?'es':'en')}catch{}language();if(stats)paintStats(stats)});
-const rel=`https://github.com/${C.repo}/releases/latest/download/`;
-$$('[data-download]').forEach(a=>{const universal=a.href.includes('universal');a.href=rel+(universal?'reotaku-universal.apk':a.dataset.download==='tv'?'reotaku-tv.apk':'reotaku-android.apk');a.addEventListener('click',()=>recordDownload(a.dataset.download))});
+language();const langButton=$('[data-lang]');if(langButton)langButton.addEventListener('click',()=>{es=!es;try{localStorage.setItem('reotaku_site_language',es?'es':'en')}catch{}language();if(stats)paintStats(stats)});
+const rel = "https://github.com/" + C.repo + "/releases/download/";
+const phoneRelease = "v" + C.version;
+$$('[data-download]').forEach(a => {
+  const isTv = a.dataset.download === 'tv';
+  const file = isTv ? 'reotaku-tv.apk' : a.href.includes('universal') ? 'reotaku-universal.apk' : 'reotaku-android.apk';
+  a.href = rel + (isTv ? C.tvAssetTag : phoneRelease) + '/' + file;
+  a.addEventListener('click', () => recordDownload(a.dataset.download));
+});
 const api=(path,init={})=>fetch(`${C.supabaseUrl}/rest/v1/${path}`,{...init,signal:AbortSignal.timeout(12000),headers:{apikey:C.supabaseKey,'Content-Type':'application/json',...(init.headers||{})}});
 function visitor(){try{let id=localStorage.getItem('reotaku_download_visitor');if(!id){id=crypto.randomUUID();localStorage.setItem('reotaku_download_visitor',id)}return id}catch{return crypto.randomUUID()}}
 function recordDownload(platform){if(location.hostname==='127.0.0.1'||location.hostname==='localhost')return;fetch(`${C.supabaseUrl}/rest/v1/site_download_events`,{method:'POST',keepalive:true,headers:{apikey:C.supabaseKey,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({visitor_id:visitor(),platform})}).catch(()=>{})}
@@ -26,7 +59,7 @@ function paintStats({phone,tv,today}){const f=n=>new Intl.NumberFormat(es?'es-ES
 async function loadStats(){try{const day=new Date().toISOString().slice(0,10);const rs=await Promise.all([api('site_download_totals?select=platform,downloads'),api('site_download_daily_stats?select=platform,downloads&event_day=eq.'+day)]);if(rs.some(r=>!r.ok))throw Error();const[a,b]=await Promise.all(rs.map(r=>r.json()));const num=p=>Number(a.find(x=>x.platform===p)?.downloads||0);stats={phone:num('phone'),tv:num('tv'),today:b.reduce((s,x)=>s+Number(x.downloads||0),0)};paintStats(stats)}catch{$('[data-tracker-status]').textContent=L('Currently unavailable','No disponible')}}
 loadStats();document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadStats()});
 const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function paintReviews(xs){reviewRows=xs;$('[data-none]').hidden=!!xs.length;$('[data-list]').innerHTML=xs.slice(0,12).map(x=>`<article class="r"><span class="s" aria-label="${+x.stars} / 5">${'★'.repeat(Math.max(1,Math.min(5,+x.stars||1)))}</span><p>${E(x.body)}</p><small>${E(x.name)} · ${new Date(x.created_at).toLocaleDateString(es?'es-ES':'en-US',{month:'short',day:'numeric',year:'numeric'})}</small></article>`).join('');if(xs.length){const s=$('[data-sum]');s.hidden=false;s.textContent=`${(xs.reduce((a,x)=>a+Number(x.stars),0)/xs.length).toFixed(1)} / 5 · ${xs.length} ${L('reviews','reseñas')}`}}
+function paintReviews(xs){reviewRows=xs;$('[data-none]').hidden=!!xs.length;$('[data-list]').innerHTML=xs.slice(0,12).map(x=>`<article class="r"><span class="s" aria-label="${+x.stars} / 5">${'★'.repeat(Math.max(1,Math.min(5,+x.stars||1)))}</span><p>${E(x.body)}</p><small>${E(x.name)} · ${new Date(x.created_at).toLocaleDateString(es?'es-ES':'en-US',{month:'short',day:'numeric',year:'numeric'})}</small></article>`).join('');if(xs.length){const s=$('[data-sum]');s.hidden=false;s.textContent=`${(xs.reduce((a,x)=>a+Number(x.stars),0)/xs.length).toFixed(1).replace('.',es?',':'.')} / 5 · ${xs.length} ${L('reviews','reseñas')}`}}
 async function loadReviews(){const r=await api('site_reviews_public?select=name,stars,body,created_at&order=created_at.desc&limit=60');if(!r.ok)throw Error();paintReviews(await r.json())}
 if(C.reviews)loadReviews().catch(()=>{$('[data-none]').textContent=L('Reviews are currently unavailable. Please try again later.','Las reseñas no están disponibles. Inténtalo más tarde.')});
 $('[data-stars]').innerHTML=[5,4,3,2,1].map(n=>`<input type="radio" name="stars" id="s${n}" value="${n}"><label for="s${n}" aria-label="${n} / 5">★</label>`).join('');

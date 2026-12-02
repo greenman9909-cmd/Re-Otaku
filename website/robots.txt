@@ -1,3 +1,41 @@
+# RE:OTAKU — https://reotaku.com/
+# Everything public is allowed to search engines and AI answer engines.
+
 User-agent: *
 Allow: /
-Sitemap: https://reotaku-descargar.vercel.app/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://reotaku.com/sitemap.xml
+# LLM-friendly summary: https://reotaku.com/llms.txt

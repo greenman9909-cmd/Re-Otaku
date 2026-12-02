@@ -20,9 +20,9 @@ A free anime app for Android phones and Android TV: discovery, your own library,
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
 </p>
 
-<p align="center"><img src="screenshots/2026-12-02/phone-home.webp" width="260" alt="RE:OTAKU 3.0.4 home" /></p>
+<p align="center"><img src="screenshots/2026-12-01/phone-home.webp" width="260" alt="RE:OTAKU 3.0 home" /></p>
 
-**Current version: 3.0.4** — out of beta · Android 7 or later · Free · No account required to explore.
+**Current version: 3.0.2** — out of beta · Android 7 or later · Free · No account required to explore.
 
 RE:OTAKU brings anime discovery, profiles, a library, an integrated player and optional AniList tracking into one app. Android TV gets its own layout and remote-first navigation, so it feels at home on a big screen.
 
@@ -30,9 +30,9 @@ RE:OTAKU brings anime discovery, profiles, a library, an integrated player and o
 
 | Your screen | Download | Size |
 | --- | --- | --- |
-| Android phone | [Android APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.4/reotaku-android.apk) | 21.3 MiB |
-| Android TV | [TV APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.4/reotaku-tv.apk) | 2.3 MiB |
-| Other compatible Android devices | [Universal APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.4/reotaku-universal.apk) | 68.9 MiB |
+| Android phone | [Android APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-android.apk) | 21.3 MiB |
+| Android TV | New TV app coming soon · the [2.5.2 TV build](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v2.5.2/reotaku-tv.apk) still works | 2.2 MiB |
+| Other compatible Android devices | [Universal APK](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-universal.apk) | 68.9 MiB |
 
 Sizes refer to the versions linked above. [reotaku.com](https://reotaku.com/download/) has installation steps, FAQs, TV instructions and community reviews; every release is also listed in [Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases).
 
@@ -42,16 +42,23 @@ On a phone, download the APK and open it. Android may ask you to allow installs 
 
 ## A closer look
 
-Android phone and TV screenshots from the 3.0.4 release cycle.
+Real captures from RE:OTAKU 3.0, taken on 1 December 2026. No concept screens are presented as released features.
 
 <p align="center">
-<img src="screenshots/2026-12-02/phone-browse.webp" width="260" alt="Browse with ratings and dub badges" />
-<img src="screenshots/2026-12-02/phone-manga.webp" width="260" alt="Manga title details in RE:OTAKU" />
+<img src="screenshots/2026-12-01/phone-title.webp" width="200" alt="Title page with key art, sub and dub availability" />
+<img src="screenshots/2026-12-01/phone-player.webp" width="200" alt="The player with episode, chapter and audio controls" />
+<img src="screenshots/2026-12-01/phone-browse.webp" width="200" alt="Browse with ratings and dub badges" />
+<img src="screenshots/2026-12-01/phone-manga.webp" width="200" alt="Manga with MangaDex built in" />
 </p>
 
-### Android TV
+### Android TV — new app coming soon
 
-<p align="center"><img src="screenshots/2026-12-02/tv-home.webp" width="820" alt="Android TV home screen with remote navigation" /></p>
+Captures below are from the 2.5.x TV build, which still works while the new one is finished.
+
+<p align="center">
+<img src="screenshots/2026-11-30/tv-browse.webp" width="424" alt="Browse anime with a TV remote" />
+<img src="screenshots/2026-11-30/tv-detail.webp" width="424" alt="TV title details and episode selection" />
+</p>
 
 ## What you can do
 
@@ -83,7 +90,7 @@ Keep passwords, tokens and private account details out of issues, reviews and Di
 
 ## Latest changes
 
-Version 3.0.4 adds zoom controls and gestures to the manga reader, and Browse filters scroll with the page. Android, Android TV, and Universal APKs are available. See the [release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v3.0.4) and [changelog](CHANGELOG.md).
+Version 3.0.2 is the out-of-beta release for Android phones: add-ons, readable subtitles, manga and manhwa, artwork saved on the phone, and fixes across playback, Schedule and translations. See the [release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v3.0.2) and [changelog](CHANGELOG.md). The app checks for updates and offers compatible APKs; Android controls installation permissions and confirmations.
 
 ## Verify a download
 

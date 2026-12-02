@@ -12,7 +12,7 @@ const translatedAttributes=['alt','aria-label'].flatMap(attr=>{
 const L=(en,sp)=>es?sp:en;
 function language(){if(!fixedLang){document.documentElement.lang=es?'es':'en';originals.forEach((en,e)=>e.innerHTML=es?e.dataset.es:en);translatedAttributes.forEach(({element,attr,en,sp})=>element.setAttribute(attr,L(en,sp)));const b=$('[data-lang]');if(b){b.textContent=es?'EN':'ES';b.setAttribute('aria-label',L('Switch language to Spanish','Cambiar idioma a inglés'));document.title=L('RE:OTAKU for Android and Android TV','RE:OTAKU para Android y Android TV');}}renderGallery(platform);if(reviewRows.length)paintReviews(reviewRows);}
 let platform='phone',lastTrigger;
-const shots={phone:[['phone-home-304','Home','Inicio'],['phone-browse-304','Explore','Explorar'],['phone-quick-access-251','Quick access','Acceso rápido'],['phone-manga-304','Manga','Manga']],tv:[['tv-home-304','Home on TV','Inicio en TV'],['tv-browse-251','Browse on TV','Explora en TV'],['tv-detail-251','Details & episodes','Ficha y episodios']]};
+const shots={phone:[['phone-home-251','Home','Inicio'],['phone-browse-251','Explore','Explorar'],['phone-quick-access-251','Quick access','Acceso rápido'],['phone-manga-251','Manga','Manga']],tv:[['tv-home-251','Home on TV','Inicio en TV'],['tv-browse-251','Browse on TV','Explora en TV'],['tv-detail-251','Details & episodes','Ficha y episodios']]};
 function renderGallery(p){const box=$('[data-gallery-list]');box.classList.toggle('is-tv',p==='tv');box.replaceChildren(...shots[p].map(([file,en,sp])=>{const b=document.createElement('button'),im=document.createElement('img'),caption=document.createElement('span');b.type='button';im.src=`/media/${file}.webp`;im.alt=`RE:OTAKU — ${L(en,sp)}`;im.loading='lazy';im.width=p==='tv'?1600:702;im.height=p==='tv'?900:1560;caption.textContent=L(en,sp);b.append(im,caption);b.addEventListener('click',()=>openImage(im.src,im.alt,b));return b}));}
 const dialog=$('.lightbox');
 function openImage(src,alt,trigger){lastTrigger=trigger;$('img',dialog).src=src;$('img',dialog).alt=alt;$('p',dialog).textContent=alt;dialog.showModal();document.body.style.overflow='hidden';}
@@ -42,6 +42,29 @@ if(typeof promo.showModal==='function'){
 }
 
 let reviewRows=[];
+function initCountdowns(){
+  const nodes=$$('[data-countdown]');
+  if(!nodes.length)return;
+  const pad=n=>String(n).padStart(2,'0');
+  const tick=()=>{
+    const now=Date.now();
+    nodes.forEach(el=>{
+      const target=Date.parse(el.dataset.countdown);
+      const out=$('[data-countdown-time]',el);
+      if(!out||Number.isNaN(target))return;
+      const diff=target-now;
+      if(diff<=0){out.textContent=L('Out now','Ya disponible');return;}
+      const totalSec=Math.floor(diff/1000);
+      const h=Math.floor(totalSec/3600);
+      const m=Math.floor((totalSec%3600)/60);
+      const s=totalSec%60;
+      out.textContent=`${pad(h)}h ${pad(m)}m ${pad(s)}s`;
+    });
+  };
+  tick();
+  setInterval(tick,1000);
+}
+initCountdowns();
 language();const langButton=$('[data-lang]');if(langButton)langButton.addEventListener('click',()=>{es=!es;try{localStorage.setItem('reotaku_site_language',es?'es':'en')}catch{}language();if(stats)paintStats(stats)});
 const rel = "https://github.com/" + C.repo + "/releases/download/";
 const phoneRelease = "v" + C.version;

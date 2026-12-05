@@ -9,20 +9,55 @@
 <main id="main">
 <section class="wrap page-section">
   <div class="cl-hero-card">
-    <span class="cl-sheen"><span class="dot" aria-hidden="true"></span>Out of Beta · Version 3.0.2</span>
+    <span class="cl-sheen"><span class="dot" aria-hidden="true"></span>Official release · Version 3.1.0 — Big Ass Update</span>
     <h1 style="margin-top:16px;font-size:clamp(42px,5.8vw,74px);line-height:.98;letter-spacing:-.05em;">Change Logs.</h1>
-    <p class="page-lead">The official RE:OTAKU 3.0 release is dropping today. Here is every bug squashed, tablet and older-Android compatibility fix, speed and UI overhaul, and what is landing next.</p>
+    <p class="page-lead">3.1.0 (Big Ass Update) brings RE:OTAKU TV Movies, TV Shows & verified 4K, built-in anti-block DNS (xdp.es), Batch Downloads with audio & subtitle pickers, 5-tab mixed Search, and full 7-language UI.</p>
     <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px;">
-      <div class="launch-countdown" style="margin-top:0;" data-countdown="2026-12-03T06:30:00+01:00" aria-live="polite"><span class="dot" aria-hidden="true"></span><span class="countdown-label">Official release dropping in</span><strong class="countdown-time" data-countdown-time>14h 28m 00s</strong></div>
-      <a class="button compact" href="/download/">Get 3.0</a>
+      <a class="button compact" href="/download/">Get 3.1.0</a>
       <a class="text-link" href="https://discord.gg/khRHZhKzeU" target="_blank" rel="noopener">Join Discord <span aria-hidden="true">→</span></a>
     </div>
     <div class="cl-metrics">
-      <div class="cl-metric"><strong>3.0.2</strong><span>Official out-of-beta build</span></div>
+      <div class="cl-metric"><strong>3.1.0</strong><span>Movies, TV, 4K &amp; Anti-Block DNS</span></div>
       <div class="cl-metric"><strong>0.5–1 s</strong><span>Relaunch artwork settle (disk cache)</span></div>
       <div class="cl-metric"><strong>7</strong><span>Full UI languages + dub selector</span></div>
       <div class="cl-metric"><strong>Manga</strong><span>Manhwa &amp; MangaDex add-on ready</span></div>
     </div>
+  </div>
+</section>
+
+<section class="wrap page-section" id="release-310" aria-labelledby="release-310-title">
+  <div class="page-section-head"><h2 id="release-310-title">What’s in 3.1.0 — Big Ass Update</h2></div>
+  <div class="feature-grid">
+    <article class="feature-card">
+      <h3>Movies, TV Shows &amp; Real 4K</h3>
+      <p>RE:OTAKU TV adds 22 verified 4K (3840px / 2160p) films, popularity-ranked Movies &amp; TV series, 20+ WebVTT subtitles with OpenSubtitles fallback, and a Home Hero playability gate.</p>
+    </article>
+    <article class="feature-card">
+      <h3>Built-in Anti-Block DNS (xdp.es)</h3>
+      <p>In-app DNS-over-HTTPS bypasses ISP/LaLiga Cloudflare blocks without a VPN, with real TLS SNI verification, live Settings test, and zero-impact fallback to system DNS.</p>
+    </article>
+    <article class="feature-card">
+      <h3>Batch Downloads &amp; Full 7-Language UI</h3>
+      <p>Download single episodes, +5, or full seasons with Quality, Audio &amp; Subtitle pickers, 2x faster parallel downloads, 5-tab mixed Search, mixed Browse, and pure OLED full-bleed playback.</p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap page-section" id="release-306" aria-labelledby="release-306-title">
+  <div class="page-section-head"><h2 id="release-306-title">What’s in 3.0.6</h2></div>
+  <div class="feature-grid">
+    <article class="feature-card">
+      <h3>Minor launch fixes</h3>
+      <p>On Android 12, Home artwork stays visible in older WebViews and content clears the status bar. Both fixes were checked on the Android 12 phone emulator.</p>
+    </article>
+    <article class="feature-card">
+      <h3>Tablet layout and spacing</h3>
+      <p>The Android APK adapts the welcome posters, Home artwork and Browse cards to tablet width. Featured cards align with the search field, title details stay within the screen, and artwork can extend behind the gesture handle. Checked in both orientations on an Android 12 tablet emulator. Physical tablet testing is still pending.</p>
+    </article>
+    <article class="feature-card">
+      <h3>TV navigation and artwork</h3>
+      <p>Cards stay in place as titles load, and the Home backdrop and logo appear together. <a href="/tv/#benchmarks">See the low-memory emulator benchmarks.</a></p>
+    </article>
   </div>
 </section>
 
@@ -43,6 +78,118 @@
   </div>
 
   <div class="cl-grid" data-cl-grid>
+    <article class="cl-card" data-cat="fixed speed">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">TV-POP-01 · 3.0.6</span></div>
+      <h3>No more cards popping out and back in on TV</h3>
+      <p>When Spanish titles arrived, Home, Explore, Movies, New and Search rebuilt every visible card, so artwork and logos flashed. Titles now update in place and the cards stay put.</p>
+    </article>
+
+    <article class="cl-card" data-cat="fixed speed">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">TV-PERF-02 · 3.0.6</span></div>
+      <h3>TV feels smooth again on 1–2 GB boxes</h3>
+      <p>The automatic light mode now really is light: hero backdrops load at 1280 px instead of 4K originals, logo checks are cached instead of re-read on every card, and rows are built ahead of the focus so holding a direction does not stall.</p>
+    </article>
+
+    <article class="cl-card" data-cat="speed">
+      <div class="cl-card-top"><span class="cl-badge speed">Speed &amp; UI</span><span class="cl-id">TV-ART-03 · 3.0.6</span></div>
+      <h3>Sharp artwork, sized to your screen</h3>
+      <p>Every card now downloads the smallest image that still covers each physical pixel it shows: crisp on 1080p and 4K, without decoding oversized pictures on small boxes.</p>
+    </article>
+
+    <article class="cl-card" data-cat="speed">
+      <div class="cl-card-top"><span class="cl-badge speed">Speed &amp; UI</span><span class="cl-id">TV-MOTION-04 · 3.0.6</span></div>
+      <h3>Card focus animation on every TV</h3>
+      <p>Light mode used to snap from card to card. It now keeps a short, GPU-only focus animation, so moving around feels fluid even on 1 GB sets.</p>
+    </article>
+
+    <article class="cl-card" data-cat="fixed speed">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">TV-WATCHDOG-05 · 3.0.6</span></div>
+      <h3>Automatic smoothness guard on TV</h3>
+      <p>If a TV starts dropping frames while you use the remote, the app turns off the most expensive glass effects for that set by itself. Settings › Performance › Full still keeps every effect on.</p>
+    </article>
+
+    <article class="cl-card" data-cat="tablet">
+      <div class="cl-card-top"><span class="cl-badge tablet">Tablet &amp; WebView</span><span class="cl-id">TV-DETECT-06 · 3.0.6</span></div>
+      <h3>TV boxes that install the phone APK get the TV app</h3>
+      <p>Boxes that report no touchscreen or a Leanback feature now open the remote-first TV interface automatically, even if the phone APK was installed.</p>
+    </article>
+
+    <article class="cl-card" data-cat="fixed">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">PH-SCHED-07 · 3.0.6</span></div>
+      <h3>Sharper, steadier Schedule on phones</h3>
+      <p>Schedule cards fetch their wide artwork well before they scroll into view and at the size your screen needs, so cards no longer show a stretched, blurry poster first.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">SUB-OLD-08 · 3.0.6</span></div>
+      <h3>Subtitles work again on Android 12 phones and tablets</h3>
+      <p>On devices with an older built-in WebView, every subtitle file failed before it was even requested, so episodes like Bleach played with no subtitles in any language. Subtitles now load and turn on by themselves, and switching between English, Spanish and other tracks works.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed tablet">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">OLD-WEBVIEW-09 · 3.0.6</span></div>
+      <h3>Android 12 shows the app the way it was designed</h3>
+      <p>Older WebViews skipped newer styling, which left the Home banner collapsed to nothing, missing shades and an "Audio and subtitles" panel stuck open inside the watch page. The app now ships fallbacks for those engines.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">HOME-HEAL-10 · 3.0.6</span></div>
+      <h3>Home recovers on its own after a bad connection</h3>
+      <p>If the first requests failed right after an install, an update or a Wi-Fi drop, the Home banner stayed empty until you restarted. The banner and every section now retry by themselves and fill in as soon as the connection returns.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed tv">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">TV-SEASONS-11 · 3.0.6</span></div>
+      <h3>Every season looks like itself on TV</h3>
+      <p>Shows split into parts, like Bleach: Thousand-Year Blood War, showed the same poster, the name "Bleach" and the first series' story for every part. Each part now has its own artwork, its full name and its own synopsis.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed tablet">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">TAB-BANNER-12 · 3.0.6</span></div>
+      <h3>A cleaner banner on landscape tablets</h3>
+      <p>The Home banner art stopped in a straight line above the title. It now runs behind the title, details and Play button and fades softly into the page.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">LANG-13 · 3.0.6</span></div>
+      <h3>No more Spanish labels in the English app</h3>
+      <p>The age rating on title pages and the subtitle confirmation message appeared in Spanish for every language. Both now follow your app language.</p>
+    </article>
+
+    <article class="cl-card" data-cat="speed">
+      <div class="cl-card-top"><span class="cl-badge speed">Speed &amp; UI</span><span class="cl-id">3.0.6</span></div>
+      <h3>Loading placeholders on TV and Android</h3>
+      <p>TV grids, search results and episode rows show their layout while content loads. The Android title page starts with a more visible loading shimmer in the right position.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed speed">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">3.0.6</span></div>
+      <h3>TV hero artwork arrives together</h3>
+      <p>The backdrop and title logo appear together, and the next slide starts loading ahead of time.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">3.0.6</span></div>
+      <h3>Consistent TV button labels</h3>
+      <p>TV actions use the same upright type as the rest of the interface.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">3.0.6</span></div>
+      <h3>Blank Continue Watching card removed</h3>
+      <p>TV filters out history entries that have no valid title ID.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed tablet">
+      <div class="cl-card-top"><span class="cl-badge tablet">Tablet &amp; WebView</span><span class="cl-id">3.0.6</span></div>
+      <h3>Android 12 status-bar spacing</h3>
+      <p>Screen content accounts for the native status-bar inset on Android 12.</p>
+    </article>
+    <article class="cl-card" data-cat="speed">
+      <div class="cl-card-top"><span class="cl-badge speed">Speed &amp; UI</span><span class="cl-id">3.0.6</span></div>
+      <h3>Subtler TV artwork placeholders</h3>
+      <p>Muted placeholders keep unfinished rows readable while card artwork loads.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed tablet">
+      <div class="cl-card-top"><span class="cl-badge tablet">Tablet &amp; WebView</span><span class="cl-id">3.0.6</span></div>
+      <h3>Home hero on older Android WebViews</h3>
+      <p>Compatible viewport units and color values keep the hero visible on older Android 12 WebViews.</p>
+    </article>
+    <article class="cl-card" data-cat="fixed">
+      <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">3.0.6</span></div>
+      <h3>Episode descriptions follow the app language</h3>
+      <p>Episode pages use the selected language when available, with English and the original language as fallbacks.</p>
+    </article>
     <article class="cl-card" data-cat="fixed speed">
       <div class="cl-card-top"><span class="cl-badge fixed">Fixed</span><span class="cl-id">SCHED-HANG-01 · P-02</span></div>
       <h3>Schedule freeze &amp; unloaded week</h3>
@@ -192,6 +339,10 @@
   </div>
   <div class="cl-timeline">
     <article class="cl-release featured">
+      <div class="cl-release-head"><h3>3.0.6 — Android and TV polish</h3><span>Candidate</span></div>
+      <p>Launch fixes for older Android WebViews, responsive tablet layouts checked in both orientations on an emulator, steadier TV cards, and sharper Schedule artwork. <a href="#release-306">Read the update summary.</a></p>
+    </article>
+    <article class="cl-release">
       <div class="cl-release-head"><h3>3.0.2 — Official Release (Out of Beta)</h3><span>Dropping today</span></div>
       <p>Add-ons support (MangaDex ready), Manga &amp; Manhwa reader, instant disk-cached artwork, readable subtitles, MyAnimeList XML import, 7 languages + dub selector, tablet landscape &amp; WebView fixes, and dozens of stability patches.</p>
     </article>

@@ -1,22 +1,32 @@
 {
-  "version": "3.0.2",
-  "phone_version": "3.0.2",
-  "tv_version": "3.0.2",
-  "phone": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-android.apk",
-  "universal": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-universal.apk",
-  "phone_size": 22334544,
-  "universal_size": 72193793,
-  "size": 22334544,
-  "notes": "RE:OTAKU 3.0 sale de la beta. Añade fuentes desde Ajustes y lee manga y manhwa en la app. Los subtítulos se leen bien con los controles abiertos. Importa tu lista de MyAnimeList, elige el idioma del doblaje y las imágenes que ya has visto cargan al instante. El calendario, la reproducción y las traducciones reciben muchas correcciones.",
+  "version": "3.1.0",
+  "phone_version": "3.1.0",
+  "tv_version": "3.0.12",
+  "phone": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.1.0/reotaku-android.apk",
+  "universal": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.1.0/reotaku-android.apk",
+  "phone_size": 22515882,
+  "universal_size": 22515882,
+  "size": 22515882,
+  "notes": "Big Ass Update: RE:OTAKU TV Movies, TV Shows & real 4K, built-in anti-block DNS (xdp.es), Batch Downloads with audio/subtitle picker, 5-tab Search, mixed Browse, and full 7-language UI.",
   "notes_i18n": {
-    "en": "RE:OTAKU 3.0 is out of beta. Add sources from Settings and read manga and manhwa in the app. Subtitles stay readable with the controls open. Import your MyAnimeList list, choose a dub language, and artwork you have seen loads instantly. Schedule, playback and translations received many fixes.",
-    "es": "RE:OTAKU 3.0 sale de la beta. Añade fuentes desde Ajustes y lee manga y manhwa en la app. Los subtítulos se leen bien con los controles abiertos. Importa tu lista de MyAnimeList, elige el idioma del doblaje y las imágenes que ya has visto cargan al instante. El calendario, la reproducción y las traducciones reciben muchas correcciones.",
-    "ja": "RE:OTAKU 3.0 で正式版になりました。設定からソースを追加して、アプリ内でマンガやマンファを読めます。操作パネルを開いても字幕が読みやすくなりました。MyAnimeList のリストを取り込み、吹き替えの言語を選べます。一度見た画像はすぐに表示されます。カレンダー、再生、翻訳も多数修正しました。",
-    "pt": "O RE:OTAKU 3.0 saiu da beta. Adicione fontes nas Configurações e leia mangá e manhwa no app. As legendas ficam legíveis com os controles abertos. Importe sua lista do MyAnimeList, escolha o idioma da dublagem, e as imagens que você já viu carregam na hora. Calendário, reprodução e traduções receberam muitas correções.",
-    "fr": "RE:OTAKU 3.0 sort de la bêta. Ajoutez des sources depuis les Réglages et lisez manga et manhwa dans l’app. Les sous-titres restent lisibles quand les commandes sont ouvertes. Importez votre liste MyAnimeList, choisissez la langue du doublage, et les images déjà vues s’affichent immédiatement. Le calendrier, la lecture et les traductions reçoivent de nombreuses corrections.",
-    "it": "RE:OTAKU 3.0 esce dalla beta. Aggiungi fonti dalle Impostazioni e leggi manga e manhwa nell’app. I sottotitoli restano leggibili con i controlli aperti. Importa la tua lista di MyAnimeList, scegli la lingua del doppiaggio e le immagini già viste si caricano subito. Calendario, riproduzione e traduzioni ricevono molte correzioni.",
-    "de": "RE:OTAKU 3.0 ist keine Beta mehr. Füge Quellen in den Einstellungen hinzu und lies Manga und Manhwa in der App. Untertitel bleiben lesbar, auch wenn die Steuerung offen ist. Importiere deine MyAnimeList-Liste, wähle die Synchronsprache, und bereits gesehene Bilder laden sofort. Kalender, Wiedergabe und Übersetzungen erhalten viele Korrekturen."
+    "es": "Big Ass Actualización: Películas, Series y 4K real en RE:OTAKU TV, DNS anti-bloqueo integrado (xdp.es), descargas por lotes con selector de audio y subtítulos, búsqueda en 5 pestañas, Explorar mixto y 7 idiomas completos.",
+    "en": "Big Ass Update: RE:OTAKU TV Movies, TV Shows & real 4K, built-in anti-block DNS (xdp.es), Batch Downloads with audio/subtitle picker, 5-tab Search, mixed Browse, and full 7-language UI.",
+    "pt": "Big Ass Update: Filmes, Séries e 4K real no RE:OTAKU TV, DNS antibloqueio integrado (xdp.es), downloads em lote com seletor de áudio e legendas, busca em 5 abas e 7 idiomas completos.",
+    "fr": "Big Ass Update : Films, Séries et vraie 4K sur RE:OTAKU TV, DNS anti-blocage intégré (xdp.es), téléchargements par lot avec choix audio/sous-titres, recherche 5 onglets et 7 langues complètes.",
+    "it": "Big Ass Update: Film, Serie e vero 4K su RE:OTAKU TV, DNS anti-blocco integrato (xdp.es), download in blocco con scelta audio/sottotitoli, ricerca a 5 schede e 7 lingue complete.",
+    "de": "Big Ass Update: Filme, Serien & echtes 4K in RE:OTAKU TV, integriertes Anti-Sperre-DNS (xdp.es), Batch-Downloads mit Audio-/Untertitelwahl, 5-Tab-Suche und alle 7 Sprachen.",
+    "ja": "Big Ass Update：RE:OTAKU TVで映画・ドラマ・本物の4K対応、ブロック回避DNS（xdp.es）内蔵、音声・字幕選択付き一括ダウンロード、5タブ検索、7言語完全対応。"
   },
-  "tv": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.2/reotaku-tv.apk",
-  "tv_size": 2429707
+  "tv": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-tv.apk",
+  "tv_size": 2438131,
+  "tv_notes": "English prefers burned-in subtitles; other languages use their normal caption and translation options.",
+  "tv_notes_i18n": {
+    "es": "Inglés prioriza los subtítulos integrados. Los demás idiomas usan subtítulos seleccionables y traducción.",
+    "en": "English prefers burned-in subtitles. Other languages use selectable captions and translation.",
+    "pt": "Inglês prioriza legendas integradas. Outros idiomas usam legendas selecionáveis e tradução.",
+    "fr": "L’anglais privilégie les sous-titres incrustés. Les autres langues utilisent les pistes et la traduction.",
+    "it": "L’inglese preferisce i sottotitoli impressi. Le altre lingue usano tracce selezionabili e traduzione.",
+    "de": "Englisch bevorzugt eingebrannte Untertitel. Andere Sprachen verwenden wählbare Untertitel und Übersetzung.",
+    "ja": "英語は焼き付け字幕を優先します。他の言語では選択式字幕と翻訳を使用します。"
+  }
 }

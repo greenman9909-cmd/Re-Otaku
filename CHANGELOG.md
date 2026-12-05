@@ -1,5 +1,15 @@
 # Cambios
 
+## 3.1.0 — Big Ass Update (Android móvil y tablet)
+
+- **RE:OTAKU TV — Películas, Series y 4K real:** 22 películas 4K reales verificadas (`3840px` / `2160p`), catálogo ordenado por popularidad y verificación de reproducción en el banner principal.
+- **DNS anti-bloqueo integrado (`xdp.es`):** DNS-over-HTTPS integrado para saltarse bloqueos de IP de Cloudflare (LaLiga/España) sin VPN, con verificación TLS SNI real, botón de prueba en Ajustes y respaldo automático al DNS del sistema sin afectar a otras apps.
+- **Descargas por lotes con selector de audio y subtítulos:** descarga un episodio, `+5` o temporadas completas eligiendo calidad (`1080p/720p/480p`), idioma de audio y subtítulos, con audio multiplexado offline y el doble de velocidad.
+- **Subtítulos de Películas y Series + OpenSubtitles:** corregida la carga de VTT largos (20+ idiomas) y búsqueda en OpenSubtitles por IMDb + traducción automática.
+- **Búsqueda en 5 pestañas y Explorar mixto:** `Todo · Anime · Películas · Series · Manga` y tendencias mixtas; los 7 idiomas (`es, en, ja, pt, fr, it, de`) cubren toda la interfaz incluida la barra inferior.
+- **Pulido visual y rendimiento:** reproductor OLED a pantalla completa sin márgenes, modo Ambiente corregido, cápsula flotante del mini-reproductor, bandeja compacta de idiomas `+N`, esqueletos de carga en GPU y APK ARM de `21,5 MB`.
+- Android TV se mantiene en `3.0.12`.
+
 ## 3.0.2 — fuera de beta, versión estable (lanzamiento oficial)
 
 - Fuentes desde Ajustes › Complementos con un enlace; MangaDex listo para añadir. Lector de manga y manhwa con lectura vertical.

@@ -1,5 +1,9 @@
 # Cambios
 
+## 3.1.1 — Ajuste de red por defecto (Android móvil y tablet)
+
+- **DNS Anti-bloqueo (`xdp.es`) desactivado por defecto:** pasa a ser opcional desde Ajustes › Red y DNS (Anti-bloqueo) en lugar de venir activado al instalar.
+
 ## 3.1.0 — Big Ass Update (Android móvil y tablet)
 
 - **RE:OTAKU TV — Películas, Series y 4K real:** 22 películas 4K reales verificadas (`3840px` / `2160p`), catálogo ordenado por popularidad y verificación de reproducción en el banner principal.

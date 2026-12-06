@@ -1,32 +1,29 @@
 {
-  "version": "3.1.0",
-  "phone_version": "3.1.0",
+  "version": "3.1.1",
+  "phone_version": "3.1.1",
   "tv_version": "3.0.12",
-  "phone": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.1.0/reotaku-android.apk",
-  "universal": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.1.0/reotaku-android.apk",
-  "phone_size": 22515882,
-  "universal_size": 22515882,
-  "size": 22515882,
-  "notes": "Big Ass Update: RE:OTAKU TV Movies, TV Shows & real 4K, built-in anti-block DNS (xdp.es), Batch Downloads with audio/subtitle picker, 5-tab Search, mixed Browse, and full 7-language UI.",
+  "phone": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.1.1/reotaku-android.apk",
+  "universal": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.1.1/reotaku-android.apk",
+  "phone_size": 22515934,
+  "universal_size": 22515934,
+  "size": 22515934,
+  "notes": "Anti-block DNS (xdp.es) is now off by default (optional in Settings -> Network & DNS). Includes all 3.1.0 Big Ass Update features: Movies, TV Shows & 4K, Batch Downloads, 5-tab Search, and full 7-language UI.",
   "notes_i18n": {
-    "es": "Big Ass Actualización: Películas, Series y 4K real en RE:OTAKU TV, DNS anti-bloqueo integrado (xdp.es), descargas por lotes con selector de audio y subtítulos, búsqueda en 5 pestañas, Explorar mixto y 7 idiomas completos.",
-    "en": "Big Ass Update: RE:OTAKU TV Movies, TV Shows & real 4K, built-in anti-block DNS (xdp.es), Batch Downloads with audio/subtitle picker, 5-tab Search, mixed Browse, and full 7-language UI.",
-    "pt": "Big Ass Update: Filmes, Séries e 4K real no RE:OTAKU TV, DNS antibloqueio integrado (xdp.es), downloads em lote com seletor de áudio e legendas, busca em 5 abas e 7 idiomas completos.",
-    "fr": "Big Ass Update : Films, Séries et vraie 4K sur RE:OTAKU TV, DNS anti-blocage intégré (xdp.es), téléchargements par lot avec choix audio/sous-titres, recherche 5 onglets et 7 langues complètes.",
-    "it": "Big Ass Update: Film, Serie e vero 4K su RE:OTAKU TV, DNS anti-blocco integrato (xdp.es), download in blocco con scelta audio/sottotitoli, ricerca a 5 schede e 7 lingue complete.",
-    "de": "Big Ass Update: Filme, Serien & echtes 4K in RE:OTAKU TV, integriertes Anti-Sperre-DNS (xdp.es), Batch-Downloads mit Audio-/Untertitelwahl, 5-Tab-Suche und alle 7 Sprachen.",
-    "ja": "Big Ass Update：RE:OTAKU TVで映画・ドラマ・本物の4K対応、ブロック回避DNS（xdp.es）内蔵、音声・字幕選択付き一括ダウンロード、5タブ検索、7言語完全対応。"
+    "es": "El DNS anti-bloqueo (xdp.es) ahora viene desactivado por defecto (opcional en Ajustes › Red y DNS). Incluye todas las novedades de 3.1.0: Películas, Series y 4K real, descargas por lotes, búsqueda en 5 pestañas y 7 idiomas completos.",
+    "en": "Anti-block DNS (xdp.es) is now off by default (optional in Settings -> Network & DNS). Includes all 3.1.0 Big Ass Update features: Movies, TV Shows & 4K, Batch Downloads, 5-tab Search, and full 7-language UI.",
+    "pt": "O DNS antibloqueio (xdp.es) agora vem desativado por padrão (opcional em Configurações -> Rede e DNS). Inclui todas as novidades da 3.1.0: Filmes, Séries e 4K real, downloads em lote, busca em 5 abas e 7 idiomas completos.",
+    "fr": "Le DNS anti-blocage (xdp.es) est désormais désactivé par défaut (optionnel dans Paramètres -> Réseau et DNS). Inclut toutes les nouveautés 3.1.0 : Films, Séries & 4K, téléchargements par lot, recherche 5 onglets et 7 langues.",
+    "it": "Il DNS anti-blocco (xdp.es) ora è disattivato per impostazione predefinita (opzionale in Impostazioni -> Rete e DNS). Include tutte le novità 3.1.0: Film, Serie e 4K, download in blocco, ricerca a 5 schede e 7 lingue.",
+    "de": "Anti-Sperre-DNS (xdp.es) ist jetzt standardmäßig deaktiviert (optional unter Einstellungen -> Netzwerk & DNS). Enthält alle 3.1.0-Funktionen: Filme, Serien & 4K, Batch-Downloads, 5-Tab-Suche und alle 7 Sprachen.",
+    "ja": "ブロック回避DNS（xdp.es）は初期設定でオフになりました（設定から任意で有効化可能）。3.1.0の映画・ドラマ・4K、一括ダウンロード、5タブ検索、7言語完全対応を包含。"
   },
   "tv": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-tv.apk",
   "tv_size": 2438131,
-  "tv_notes": "English prefers burned-in subtitles; other languages use their normal caption and translation options.",
+  "tv_notes": "Smoother TV scrolling with preloaded artwork, clearlogo enrichment on cards, mixed Movies & TV rows, and Spanish subtitle matching.",
   "tv_notes_i18n": {
-    "es": "Inglés prioriza los subtítulos integrados. Los demás idiomas usan subtítulos seleccionables y traducción.",
-    "en": "English prefers burned-in subtitles. Other languages use selectable captions and translation.",
-    "pt": "Inglês prioriza legendas integradas. Outros idiomas usam legendas selecionáveis e tradução.",
-    "fr": "L’anglais privilégie les sous-titres incrustés. Les autres langues utilisent les pistes et la traduction.",
-    "it": "L’inglese preferisce i sottotitoli impressi. Le altre lingue usano tracce selezionabili e traduzione.",
-    "de": "Englisch bevorzugt eingebrannte Untertitel. Andere Sprachen verwenden wählbare Untertitel und Übersetzung.",
-    "ja": "英語は焼き付け字幕を優先します。他の言語では選択式字幕と翻訳を使用します。"
-  }
+    "es": "Navegación en TV más fluida con carátulas precargadas, logotipos claros en tarjetas, filas mixtas de Películas y Series y ajuste de subtítulos en español.",
+    "en": "Smoother TV scrolling with preloaded artwork, clearlogo enrichment on cards, mixed Movies & TV rows, and Spanish subtitle matching."
+  },
+  "date": "2026-12-06",
+  "channel": "official"
 }

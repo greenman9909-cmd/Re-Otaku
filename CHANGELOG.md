@@ -1,5 +1,16 @@
 # Cambios
 
+## 3.1.4 — Subtítulos incrustados, Enviar a TV, háptica y grandes correcciones (Android móvil y tablet)
+
+- **Subtítulos incrustados (hardsub) activos por defecto:** subtítulos quemados sobre canvas con contorno nítido en anime, películas y series (desactivable desde Ajustes › Subtítulos), junto con detección directa de hasta 40 idiomas con banderas reales, traducción automática a 42 idiomas y corrección de subtítulos en español en el panel de descargas.
+- **Enviar a TV (Cast to TV):** botón nativo en el reproductor con **Receptor TV por Wi-Fi local (LAN)** (funciona en cualquier navegador de Smart TV), descubrimiento **SSDP/DLNA**, **Cast inalámbrico del sistema** y **apps externas de Cast** (opción para ocultar o activar en Ajustes › Reproducción).
+- **Háptica y vibraciones nativas:** respuesta táctil con selector de intensidad (**Suave / Normal / Fuerte**) y activación general desde Ajustes › General.
+- **Búsqueda en «Todo» arreglada y ampliada:** busca en paralelo en Películas, Series, Anime y Manga/Manhwa con ordenación por relevancia unificada.
+- **Doblaje en hindi corregido:** selección real de la pista de audio en hindi en el reproductor y verificación previa por episodio.
+- **Sección Manhwa y Manga ampliada:** pestañas de origen (`Todo · Manhwa · Manga · Manhua · Novelas ligeras`), 16 filtros de género, ordenación y cuadrícula con carga infinita.
+- **Más mejoras desde 3.1.1:** página **4K** rediseñada con respaldo automático de mirrors, filtros contextuales y «¿Qué ver?» (25 géneros), carátulas en máxima resolución en todos los catálogos (incluida sección +18 aislada con control de edad), botones de **Reintentar / Cambiar fuente** ante errores del reproductor y recuperación rápida de pantalla.
+- Android TV se mantiene en `3.0.12`.
+
 ## 3.1.1 — Ajuste de red por defecto (Android móvil y tablet)
 
 - **DNS Anti-bloqueo (`xdp.es`) desactivado por defecto:** pasa a ser opcional desde Ajustes › Red y DNS (Anti-bloqueo) en lugar de venir activado al instalar.

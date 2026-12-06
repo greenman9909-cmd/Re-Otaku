@@ -1,6 +1,6 @@
 # RE:OTAKU
 
-> RE:OTAKU is a free anime app for Android phones and Android TV, with optional AniList sync, downloads, subtitles, add-ons, and a manga & manhwa reader. Current release: 3.0, the first official release (out of beta).
+> RE:OTAKU is a free anime, movies, TV shows, and manga/manhwa app for Android phones and Android TV, with burned-in hardsubs, TV casting, native haptics, 4K movies, batch offline downloads, optional AniList sync, and add-ons. Current release: 3.1.4 (phone & tablet) and 3.0.12 (Android TV).
 
 Last updated: 2026-12-06
 Canonical website: https://reotaku.com/
@@ -9,13 +9,14 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 ## Quick facts
 
 - Name: RE:OTAKU
-- Category: EntertainmentApplication / anime streaming and reading
+- Category: EntertainmentApplication / anime, movies, TV & manga streaming and reading
 - Platforms: Android 7+, Android TV, web; iOS in development
 - Price: free; no account required
-- Current version: 3.1.1 (phone), 3.0.12 (TV & universal)
+- Current version: 3.1.4 (phone & tablet), 3.0.12 (TV & universal)
 - Status: out of beta since 3.0
 - Download page: https://reotaku.com/download/ (Spanish: https://reotaku.com/es/download/)
 - Android TV page: https://reotaku.com/tv/ (Spanish: https://reotaku.com/es/tv/)
+- Change Logs: https://reotaku.com/changelog/
 - Reviews: 4 published user reviews, 5.0/5 average: https://reotaku.com/reviews/
 - 3.0 release page: https://reotaku.com/3.0/
 - iOS: https://reotaku.com/ios/ (in development; TestFlight and launch news in Discord)
@@ -31,6 +32,7 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 - Download and install help (Spanish): https://reotaku.com/es/download/
 - Android TV (English): https://reotaku.com/tv/
 - Android TV (Spanish): https://reotaku.com/es/tv/
+- Change Logs: https://reotaku.com/changelog/
 - Reviews: https://reotaku.com/reviews/
 - 3.0 release page: https://reotaku.com/3.0/
 - iOS: https://reotaku.com/ios/
@@ -38,24 +40,26 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 
 ## What the app does
 
-- Browse and discover anime, with title pages, cast and episode lists.
-- Continue watching, save titles to a list, and optionally sync tracking with AniList.
-- Play episodes in the built-in player with subtitle controls and audio selection.
-- Download episodes for offline viewing.
-- Use a TV-specific interface with remote navigation, focus states and performance settings.
-- Read manga and manhwa in the same app (browsing arrived in 2.5.1; the reader and MangaDex add-on ship in 3.0).
-- Extend the app with add-ons installed from Settings.
-- Interface available in seven languages; audio and subtitle availability depends on the source.
+- Stream anime, movies, TV shows, and verified 4K (2160p) films in one built-in OLED player.
+- Burned-in canvas hardsubs enabled by default across all media (toggleable in Settings), 40-language direct subtitle probing, and 42-language auto-translate.
+- Cast to TV directly from the player via built-in LAN Wi-Fi TV Receiver, SSDP/DLNA Smart TV discovery, Wireless Display / Chromecast, or External Cast apps.
+- Native Android haptic feedback & vibrations with Soft / Normal / Strong intensity settings.
+- Unified 5-tab Search (All, Anime, Movies, TV Shows, Manga) with instant cross-catalog relevance ranking.
+- Expanded Manhwa & Manga hub with Origin tabs (All, Manhwa, Manga, Manhua, Light novels), 16 genre chips, sort controls, and infinite-scroll vertical reading.
+- Batch offline downloads (1 episode, +5, or full season) with Quality, Audio, and Subtitle pickers.
+- Optional Anti-Block DNS-over-HTTPS (off by default in Settings), optional AniList tracking sync, MyAnimeList XML import, and add-ons.
+- Full 7-language UI (ES, EN, JA, PT, FR, IT, DE) plus multi-language audio/dubs including fixed Hindi dub.
 
-## What's in 3.0 (first official release, out of beta)
+## What's new in 3.1.4 (Android phone & tablet)
 
-- Add-ons: add sources from Settings with one link; MangaDex is ready to add
-- Subtitles: size, colour and position that stay readable with the controls open and in full screen
-- Manga & manhwa: catalogue, chapter lists and a vertical reader in the same app
-- Fixes across playback, Schedule, artwork, translations and the library
-- Artwork saved on the phone, so pages already seen load instantly
-- MyAnimeList import (plain or compressed XML) and a dub-language setting
-- Android TV app updated to 3.0.2 as well
+- Burned-in canvas hardsubs ON by default across Anime, Movies, TV Shows, and Series (toggleable in Settings -> Subtitles)
+- Cast to TV in the player: LAN Wi-Fi TV Receiver, SSDP/DLNA Smart TV discovery, Wireless Display, and External Cast Apps (toggleable in Settings -> Playback)
+- Native Android Haptics & Vibrations with Soft / Normal / Strong intensity and master toggle in Settings -> General
+- Fixed All-tab Search across Movies, TV Shows, Anime, and Manga/Manhwa with unified relevance ranking
+- Fixed Hindi dub audio track playback and per-episode availability verification
+- Expanded Manhwa & Manga hub with Origin filter pills, 16 genre chips, sort tabs, deeper Manhwa rows, and infinite-scroll browsing
+- 40-language direct VTT probing with country flags, 42-language auto-translate, redesigned 4K page with mirror failover, context-aware Filters (25 genres), full-res artwork across catalogs, and inline Retry / Switch Source on player errors
+- Android TV remains on 3.0.12
 
 ## Common questions
 

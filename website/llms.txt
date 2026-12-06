@@ -1,6 +1,6 @@
 # RE:OTAKU
 
-> RE:OTAKU is a free anime, movies, TV shows, and manga/manhwa app for Android phones and Android TV, with burned-in hardsubs, TV casting, native haptics, 4K movies, batch offline downloads, optional AniList sync, and add-ons. Current release: 3.1.4 (phone & tablet) and 3.0.12 (Android TV).
+> RE:OTAKU is a free anime, movies, TV shows, Turkish dramas, and manga/manhwa app for Android phones and Android TV, with native Spanish & Hindi dubs, Stremio add-ons, burned-in hardsubs, TV casting, native haptics, 62 verified 4K Movies & TV Shows, batch offline downloads, optional AniList sync, and 12 UI languages. Current release: 3.1.5 (phone & tablet) and 3.0.12 (Android TV).
 
 Last updated: 2026-12-06
 Canonical website: https://reotaku.com/
@@ -12,7 +12,7 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 - Category: EntertainmentApplication / anime, movies, TV & manga streaming and reading
 - Platforms: Android 7+, Android TV, web; iOS in development
 - Price: free; no account required
-- Current version: 3.1.4 (phone & tablet), 3.0.12 (TV & universal)
+- Current version: 3.1.5 (phone & tablet), 3.0.12 (TV & universal)
 - Status: out of beta since 3.0
 - Download page: https://reotaku.com/download/ (Spanish: https://reotaku.com/es/download/)
 - Android TV page: https://reotaku.com/tv/ (Spanish: https://reotaku.com/es/tv/)
@@ -49,6 +49,17 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 - Batch offline downloads (1 episode, +5, or full season) with Quality, Audio, and Subtitle pickers.
 - Optional Anti-Block DNS-over-HTTPS (off by default in Settings), optional AniList tracking sync, MyAnimeList XML import, and add-ons.
 - Full 7-language UI (ES, EN, JA, PT, FR, IT, DE) plus multi-language audio/dubs including fixed Hindi dub.
+
+## What's new in 3.1.5 (Android phone & tablet)
+
+- Native Spanish Latino & Castilian anime dub source with parallel highest-bitrate probing directly in the player Audio menu
+- Stremio Add-on (`manifest.json`) importer in Sources & Add-ons with 4K priority across Anime, Movies, and TV Shows (built-in sources marked Private · App only)
+- Instantaneous player Play/Pause on touch (~1 ms), duplicate gesture cleanup, and fixed Next-Episode countdown overlay pill
+- Zero-lag Home hero title + artwork first-frame caching, removed detail title delay, and crisp GPU skeletons
+- Expanded 4K rail with 62 verified 4K Movies & TV Shows (38 films + 24 top TV series) visible on Home and in the 4K hub
+- Turkish Series unified natively into Browse (filter pill + Top-5 spotlight + 390 series) and Global Search, with complete episode descriptions
+- Crisp 1080p widescreen banners & real synopses on isolated 18+ detail/watch pages, Library auto-healing covers & AniList status banner, Schedule & Manga chrome clearance, cached-first Community feed, and 12 UI languages (+Vietnamese & Chinese)
+- Android TV remains on 3.0.12
 
 ## What's new in 3.1.4 (Android phone & tablet)
 

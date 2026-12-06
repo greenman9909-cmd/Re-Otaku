@@ -1,5 +1,16 @@
 # Cambios
 
+## 3.1.5 — Doblaje Español nativo, Add-ons Stremio, 4K ampliado, Series turcas unificadas y pulido total (Android móvil y tablet)
+
+- **Doblaje en español nativo (Latino y Castellano):** nueva fuente integrada (`Español Dub`, privada solo en la app) con sondeo paralelo de calidades y selección automática del mejor bitrate (`1080p`/`720p`) directamente desde el menú de Audio del reproductor.
+- **Importador de Add-ons de Stremio (`manifest.json`):** sustituye la caja manual de HLS en **Fuentes y complementos**, compatible con Anime, Películas y Series con prioridad 4K y fuentes integradas marcadas como privadas.
+- **Reproductor instantáneo y corrección de «Siguiente episodio»:** Play/Pausa responde al instante en el toque (`pointerdown`, `~1 ms`), eliminados gestos duplicados y corregido el fallo del anillo blanco gigante en el aviso de siguiente episodio.
+- **Portada principal sin retrasos y esqueletos GPU nítidos:** título, logotipo y arte de portada se muestran juntos desde el primer fotograma, sin esperas ni retrasos en títulos de fichas.
+- **Fila 4K ampliada (Películas + Series):** 62 títulos 4K reales verificados (38 películas + 24 series top como *Interstellar*, *Game of Thrones*, *Inception*, *Breaking Bad*, *Stranger Things*) visibles juntos en Inicio y en la página 4K.
+- **Series turcas unificadas en Explorar y Búsqueda:** nueva píldora nativa `Series turcas` dentro de **Explorar** con carrusel destacado + catálogo completo, y resultados turcos integrados en la búsqueda global.
+- **Metadatos, banners 1080p y correcciones clave:** títulos y descripciones completas en episodios turcos y 18+, banners 1080p nítidos sin desenfoque en fichas 18+, auto-recuperación de carátulas en Biblioteca con aviso de conexión de AniList, margen superior limpio en Calendario, botón «Ver detalles» despejado en Manga, Comunidad con carga instantánea en caché y **12 idiomas** (añadidos vietnamita `vi` y chino `zh`).
+- Android TV se mantiene en `3.0.12`.
+
 ## 3.1.4 — Subtítulos incrustados, Enviar a TV, háptica y grandes correcciones (Android móvil y tablet)
 
 - **Subtítulos incrustados (hardsub) activos por defecto:** subtítulos quemados sobre canvas con contorno nítido en anime, películas y series (desactivable desde Ajustes › Subtítulos), junto con detección directa de hasta 40 idiomas con banderas reales, traducción automática a 42 idiomas y corrección de subtítulos en español en el panel de descargas.

@@ -1,9 +1,9 @@
 /* Public values only. Keep this folder linked to the production Vercel project. */
 const SITE = {
-  version: "3.1.4",
+  version: "3.1.5",
   tvAssetTag: "v3.0.12",
   repo: "greenman9909-cmd/Re-Otaku",
-  sizes: { phone: "21.5 MB", tv: "2.3 MB" },
+  sizes: { phone: "18.5 MB", tv: "2.3 MB" },
   supabaseUrl: "https://iwagahftjwyfjesoumrx.supabase.co",
   supabaseKey: "sb_publishable_4zIO5zhXIdUzoexboiybqQ_iAexl1kG",
   reviews: true,

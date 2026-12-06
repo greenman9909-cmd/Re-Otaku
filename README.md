@@ -20,17 +20,17 @@ A free app for Android phones, tablets, and Android TV: anime, movies, TV shows 
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
 </p>
 
-<p align="center"><img src="screenshots/2026-12-06/phone-home-314.webp" width="260" alt="RE:OTAKU 3.1.4 home on Android" /></p>
+<p align="center"><img src="screenshots/2026-12-06/phone-home-315.webp" width="260" alt="RE:OTAKU 3.1.5 home on Android" /></p>
 
-**Current version: 3.1.4** (Android phone &amp; tablet) · **3.0.12** (Android TV) · Android 7 or later · Free · No account required.
+**Current version: 3.1.5** (Android phone &amp; tablet) · **3.0.12** (Android TV) · Android 7 or later · Free · No account required.
 
-RE:OTAKU brings Anime, Movies, TV Shows, verified 4K films, and an expanded Manhwa &amp; Manga reader into one clean OLED-first app. Version `3.1.4` turns on burned-in canvas hardsubs by default, adds Cast to TV (LAN Wi-Fi TV Receiver, DLNA, Wireless Cast &amp; External Cast apps), adds native Android haptics with adjustable intensity, fixes Hindi dub playback and All-tab Search, and expands Manhwa &amp; Manga browsing with origin and genre filters.
+RE:OTAKU brings Anime, Movies, TV Shows, Turkish Dramas, verified 4K films &amp; series, and an expanded Manhwa &amp; Manga reader into one clean OLED-first app. Version `3.1.5` adds native Spanish Latino &amp; Castilian anime dubs, direct Stremio (`manifest.json`) add-on import with 4K priority, instantaneous `~1 ms` Play/Pause &amp; fixed Next-Episode overlay, zero-lag hero titles, 62 verified 4K Movies &amp; TV Shows, unified Turkish Series in Browse &amp; Search with full episode descriptions, auto-healing Library covers, cached-first Community, and 12 UI languages (+Vietnamese &amp; Chinese).
 
 ## Get the app
 
 | Your screen | Download | Size |
 | --- | --- | --- |
-| Android phone &amp; tablet | [Android APK (v3.1.4)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.1.4/reotaku-android.apk) | 21.5 MiB |
+| Android phone &amp; tablet | [Android APK (v3.1.5)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.1.5/reotaku-android.apk) | 18.5 MiB |
 | Android TV | [Android TV APK (v3.0.12)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-tv.apk) | 2.3 MiB |
 | Other compatible Android devices | [Universal APK (v3.0.12)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-universal.apk) | 68.9 MiB |
 
@@ -40,21 +40,21 @@ On a phone, download the APK and open it. Android may ask you to allow installs 
 
 > **On iPhone or iPad?** iOS is in development. TestFlight and launch news are posted in the [Discord server](https://discord.gg/khRHZhKzeU).
 
-## A closer look (RE:OTAKU 3.1.4)
+## A closer look (RE:OTAKU 3.1.5)
 
-Real captures taken directly from RE:OTAKU `3.1.4` on 6 December 2026. No concept screens are presented as released features.
+Real captures taken directly from RE:OTAKU `3.1.5` on 6 December 2026. No concept screens are presented as released features.
 
 <p align="center">
-<img src="screenshots/2026-12-06/phone-hardsubs-314.webp" width="195" alt="Burned-in canvas hardsubs active in the OLED player" />
-<img src="screenshots/2026-12-06/phone-cast-314.webp" width="195" alt="Cast to TV with LAN Wi-Fi TV Receiver, DLNA and Wireless Cast" />
-<img src="screenshots/2026-12-06/phone-audio-314.webp" width="195" alt="Multi-language audio track picker including Hindi dub" />
-<img src="screenshots/2026-12-06/phone-search-314.webp" width="195" alt="All-tab search returning Movies, TV Shows, Anime and Manga together" />
+<img src="screenshots/2026-12-06/phone-4k-315.webp" width="195" alt="Expanded 4K rail with verified Movies and TV Shows on Home" />
+<img src="screenshots/2026-12-06/phone-sources-315.webp" width="195" alt="Sources and Add-ons with native Español Dub and Stremio manifest importer" />
+<img src="screenshots/2026-12-06/phone-turkish-315.webp" width="195" alt="Turkish Series unified natively inside Browse" />
+<img src="screenshots/2026-12-06/phone-player-315.webp" width="195" alt="Instant OLED player with full episode descriptions" />
 </p>
 
 <p align="center">
-<img src="screenshots/2026-12-06/phone-manhwa-314.webp" width="195" alt="Expanded Manhwa and Manga hub with origin pills, genre filters and sort tabs" />
-<img src="screenshots/2026-12-06/phone-4k-314.webp" width="195" alt="4K Quality showcase with verified 2160p UHD movies" />
-<img src="screenshots/2026-12-06/phone-haptics-314.webp" width="195" alt="Settings General with Haptic feedback and vibration intensity controls" />
+<img src="screenshots/2026-12-06/phone-library-315.webp" width="195" alt="Library with auto-healed posters and AniList status" />
+<img src="screenshots/2026-12-06/phone-manga-315.webp" width="195" alt="Manga hub with clean CTA clearance above the tab bar" />
+<img src="screenshots/2026-12-06/phone-schedule-315.webp" width="195" alt="Schedule view with clean top safe-area clearance" />
 </p>
 
 ### Android TV (`3.0.12`)
@@ -77,16 +77,15 @@ Remote-first interface built for Google TV, Android TV boxes, and low-memory set
 - **Batch offline downloads:** download 1 episode, +5, or a full season with Quality, Audio, and Subtitle pickers and parallel segment downloading.
 - **Optional Anti-Block DNS &amp; AniList sync:** optional in-app DNS-over-HTTPS (off by default in Settings), optional AniList tracking sync, MyAnimeList XML import, and full 7-language UI (`ES, EN, JA, PT, FR, IT, DE`).
 
-## Latest changes (3.1.4)
+## Latest changes (3.1.5)
 
-- **Burned-in hardsubs ON by default** across anime, movies, series, and shows, with a toggle in **Settings &rsaquo; Subtitles**, plus 40-language direct VTT probing and 42-language auto-translate.
-- **Cast to TV** inside the player (LAN Wi-Fi TV Receiver, SSDP/DLNA Smart TVs, Wireless Display / Chromecast, and External Cast Apps) with a toggle in **Settings &rsaquo; Playback**.
-- **Native Haptics &amp; Vibrations** with Soft / Normal / Strong intensity selector in **Settings &rsaquo; General**.
-- **Fixed All-tab Search &amp; Hindi Dub:** unified cross-catalog search ranking across Movies, TV, Anime &amp; Manga, plus verified Hindi audio track selection.
-- **Expanded Manhwa &amp; Manga hub** with Origin tabs, 16 genre chips, Sort controls, deeper Manhwa rows, and infinite-scroll grid.
-- **Speed, 4K &amp; Reliability:** redesigned 4K showcase with mirror failover, crisp full-res artwork across all catalogs, inline Retry / Switch Source on player errors, and faster page recovery.
+- **Native Spanish Dub (Latino &amp; Castilian):** built-in high-bitrate anime dub source wired directly into the player Audio menu (`Private · App only`).
+- **Stremio Add-on Importer (`manifest.json`):** direct Stremio extension import in **Sources &amp; Add-ons** with 4K priority across Anime, Movies, and TV Shows.
+- **Instant Player &amp; Zero-Lag Hero:** `~1 ms` synchronous Play/Pause on touch, fixed giant Next-Episode countdown overlay, instant first-frame Home hero title + artwork, and crisp GPU skeletons.
+- **62 Verified 4K Movies &amp; TV Shows:** expanded 4K catalog (38 films + 24 top TV shows) surfaced directly on Home and in the 4K showcase.
+- **Unified Turkish Series &amp; Full Metadata:** native `Turkish Series` filter pill inside **Browse** + unified Global Search, complete episode titles &amp; descriptions, crisp 1080p widescreen banners, auto-healing Library covers, clean Schedule/Manga clearance, cached-first Community, and **12 UI languages** (+Vietnamese &amp; Chinese).
 
-See the [v3.1.4 release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v3.1.4) and full [CHANGELOG.md](CHANGELOG.md).
+See the [v3.1.5 release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v3.1.5) and full [CHANGELOG.md](CHANGELOG.md).
 
 ## Community
 

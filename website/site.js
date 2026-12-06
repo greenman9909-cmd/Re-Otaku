@@ -70,8 +70,9 @@ const rel = "https://github.com/" + C.repo + "/releases/download/";
 const phoneRelease = "v" + C.version;
 $$('[data-download]').forEach(a => {
   const isTv = a.dataset.download === 'tv';
-  const file = isTv ? 'reotaku-tv.apk' : a.href.includes('universal') ? 'reotaku-universal.apk' : 'reotaku-android.apk';
-  a.href = rel + (isTv ? C.tvAssetTag : phoneRelease) + '/' + file;
+  const isUniversal = a.href.includes('universal');
+  const file = isTv ? 'reotaku-tv.apk' : isUniversal ? 'reotaku-universal.apk' : 'reotaku-android.apk';
+  a.href = rel + ((isTv || isUniversal) ? C.tvAssetTag : phoneRelease) + '/' + file;
   a.addEventListener('click', () => recordDownload(a.dataset.download));
 });
 const api=(path,init={})=>fetch(`${C.supabaseUrl}/rest/v1/${path}`,{...init,signal:AbortSignal.timeout(12000),headers:{apikey:C.supabaseKey,'Content-Type':'application/json',...(init.headers||{})}});

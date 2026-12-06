@@ -1,6 +1,6 @@
 # RE:OTAKU
 
-> RE:OTAKU is a free anime, movies, TV shows, Turkish dramas, and manga/manhwa app for Android phones and Android TV, with native Spanish & Hindi dubs, Stremio add-ons, burned-in hardsubs, TV casting, native haptics, 62 verified 4K Movies & TV Shows, batch offline downloads, optional AniList sync, and 12 UI languages. Current release: 3.1.5 (phone & tablet) and 3.0.12 (Android TV).
+> RE:OTAKU is a free anime, movies, TV shows, Turkish dramas, and manga/manhwa app for Android phones and Android TV, with native Spanish & Hindi dubs, Stremio add-ons, burned-in hardsubs, TV casting, native haptics, 62 verified 4K Movies & TV Shows, batch offline downloads, optional AniList sync, and 12 UI languages. Current release: 3.1.6 (phone & tablet) and 3.0.12 (Android TV).
 
 Last updated: 2026-12-06
 Canonical website: https://reotaku.com/
@@ -12,7 +12,7 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 - Category: EntertainmentApplication / anime, movies, TV & manga streaming and reading
 - Platforms: Android 7+, Android TV, web; iOS in development
 - Price: free; no account required
-- Current version: 3.1.5 (phone & tablet), 3.0.12 (TV & universal)
+- Current version: 3.1.6 (phone & tablet), 3.0.12 (TV & universal)
 - Status: out of beta since 3.0
 - Download page: https://reotaku.com/download/ (Spanish: https://reotaku.com/es/download/)
 - Android TV page: https://reotaku.com/tv/ (Spanish: https://reotaku.com/es/tv/)
@@ -50,7 +50,7 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 - Optional Anti-Block DNS-over-HTTPS (off by default in Settings), optional AniList tracking sync, MyAnimeList XML import, and add-ons.
 - Full 7-language UI (ES, EN, JA, PT, FR, IT, DE) plus multi-language audio/dubs including fixed Hindi dub.
 
-## What's new in 3.1.5 (Android phone & tablet)
+## What's new in 3.1.6 (Android phone & tablet)
 
 - Native Spanish Latino & Castilian anime dub source with parallel highest-bitrate probing directly in the player Audio menu
 - Stremio Add-on (`manifest.json`) importer in Sources & Add-ons with 4K priority across Anime, Movies, and TV Shows (built-in sources marked Private · App only)

@@ -1,5 +1,14 @@
 # Cambios
 
+## 3.1.6 — Portada deslizable al instante, banners en Últimos episodios, iconos centrados y audio pulido (Android móvil y tablet)
+
+- **Portada principal rápida, deslizable y con logotipos artísticos:** corregido el bloqueo del gesto táctil en Android WebView (`touch-action: pan-y` + arrastre nativo), carga 4–5× más rápida (`w1280` + logos `w500`), pintura sincronizada de fondo y título, y logotipos artísticos TMDB en anime, películas y series.
+- **Banners de Últimos episodios corregidos (Inicio y Novedades):** eliminados los esqueletos vacíos en las tarjetas de últimos episodios; cada tarjeta muestra su arte de inmediato y actualiza a banners panorámicos `1280×720`.
+- **Barra de iconos centrada en fichas:** corregido el desbordamiento horizontal en fichas con tráiler y descarga (como *Blue Box*), manteniendo todos los botones centrados dentro de la pantalla.
+- **Títulos fieles al idioma elegido:** desactivada la sobreescritura a títulos en español cuando la app está configurada en inglés u otro idioma.
+- **Selector de audio sin duplicados:** ocultadas pistas externas redundantes de español cuando el vídeo ya incluye pistas nativas de Español (España / Latinoamérica) funcionales.
+- Android TV se mantiene en `3.0.12`.
+
 ## 3.1.5 — Doblaje Español nativo, Add-ons Stremio, 4K ampliado, Series turcas unificadas y pulido total (Android móvil y tablet)
 
 - **Doblaje en español nativo (Latino y Castellano):** nueva fuente integrada (`Español Dub`, privada solo en la app) con sondeo paralelo de calidades y selección automática del mejor bitrate (`1080p`/`720p`) directamente desde el menú de Audio del reproductor.

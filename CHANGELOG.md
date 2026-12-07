@@ -1,5 +1,13 @@
 # Cambios
 
+## 3.1.8 — Doblaje Portugués (Brasil), selector multi-audio restaurado, reproductor 60 FPS y portada instantánea (Android móvil y tablet)
+
+- **Doblaje nativo en Portugués de Brasil (`Português (Brasil) Dub`):** nueva fuente integrada (`BrazilDubSource`, privada solo en la app) con selección automática de mayor bitrate (`1080p` ~`8.85 Mbps` / `720p` ~`9.84 Mbps`), normalización de segmentos fMP4 a `video/mp4`, capítulos de intro/outro y bandera de Brasil en el menú de Audio (deduplicado frente a pistas `pt-BR` nativas).
+- **Selector multi-audio en todo el anime (`Audio · N`) y corrección de pistas:** añadido el botón directo `Audio · N` junto a `SUB | DUB` bajo el reproductor en episodios de anime, corregido el acceso al panel desde la barra inferior, priorizadas variantes con pistas de audio en el selector de calidad, ampliado el margen de resolución de CNO (`14 s`) para evitar caídas a fuentes de 2 pistas y corregida la colisión Latino/Castellano en `SpanishDubSource`.
+- **Reproductor fluido sin tirones:** eliminados los recálculos de layout (`getBoundingClientRect`) y lecturas de `localStorage` a 60 FPS dentro del motor de hardsubs (`~0.001 ms` por fotograma estable), retiradas las lecturas periódicas de GPU `drawImage`/`getImageData` durante la reproducción y desactivado `backdrop-filter` sobre vídeo en directo.
+- **Portada principal instantánea (`~210 ms`):** paralelizado `alMeta(FOCUS)`, pre-decodificación inmediata del logotipo y póster principal, y retorno en `0 ms` para las portadas curadas sin bloquearse esperando TMDB.
+- Android TV se mantiene en `3.0.12`.
+
 ## 3.1.7 — Soporte completo en vietnamita y hardsubs auto-traducidos por defecto en todas las categorías (Android móvil y tablet)
 
 - **Interfaz completa en vietnamita (`Tiếng Việt`):** navegación inferior (`Trang chủ · Khám phá · Mới · Thư viện · Cộng đồng`), portada (temporadas y sinopsis traducidas), Explorar, Biblioteca, reproductor, bienvenida y Ajustes traducidos al vietnamita.

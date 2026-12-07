@@ -20,18 +20,18 @@ A free app for Android phones, tablets, and Android TV: anime, movies, TV shows 
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
 </p>
 
-<p align="center"><img src="screenshots/2026-12-06/phone-home-315.webp" width="260" alt="RE:OTAKU 3.1.8 home on Android" /></p>
+<p align="center"><img src="screenshots/2026-12-06/phone-home-315.webp" width="260" alt="RE:OTAKU 4.2.2 home on Android" /></p>
 
-**Current version: 3.1.8** (Android phone &amp; tablet) · **3.0.12** (Android TV) · Android 7 or later · Free · No account required.
+**Current version: 4.2.2** (Android phone, tablet &amp; Android TV) · Android 7 or later · Free · No account required.
 
-RE:OTAKU brings Anime, Movies, TV Shows, Turkish Dramas, verified 4K films &amp; series, and an expanded Manhwa &amp; Manga reader into one clean OLED-first app. Version `3.1.8` integrates native Brazilian Portuguese Dub (`Português (Brasil) Dub`, highest-bitrate 1080p/720p fMP4 relay), restores full multi-audio access directly in the anime watch bar (`Audio · N`), eliminates per-frame video player layout reflows &amp; overlay blurs for smooth 60 FPS playback, and accelerates cold Home Hero loading to ~210 ms.
+RE:OTAKU brings Anime, Movies, TV Shows, Turkish Dramas, verified 4K films &amp; series, and an expanded Manhwa &amp; Manga reader into one clean OLED-first app. Version `4.2.2` powers both **Android Phone** and **Android TV** with the hardened native **Media3 ExoPlayer** engine, pooled HTTP keep-alive stream relays across every category (Anime SUB/DUB, Movies, Series, Turkish, 18+), instant in-place quality switching, flash-free synced hardsubs (zero dubtitles lag), pure OLED `#000` styling with zero leaked scroll blurs, and locked 60 FPS navigation.
 
 ## Get the app
 
 | Your screen | Download | Size |
 | --- | --- | --- |
-| Android phone &amp; tablet | [Android APK (v3.1.8)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.1.8/reotaku-android.apk) | 18.5 MiB |
-| Android TV | [Android TV APK (v3.0.12)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-tv.apk) | 2.3 MiB |
+| Android phone &amp; tablet | [Android APK (v4.2.2)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.2/reotaku-android.apk) | 18.9 MB |
+| Android TV | [Android TV APK (v4.2.2)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.2/reotaku-tv.apk) | 2.6 MB |
 | Other compatible Android devices | [Universal APK (v3.0.12)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-universal.apk) | 68.9 MiB |
 
 Sizes refer to the versions linked above. [reotaku.com](https://reotaku.com/download/) has installation steps, FAQs, TV instructions and community reviews; every release is also listed in [Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases).
@@ -40,7 +40,7 @@ On a phone, download the APK and open it. Android may ask you to allow installs 
 
 > **On iPhone or iPad?** iOS is in development. TestFlight and launch news are posted in the [Discord server](https://discord.gg/khRHZhKzeU).
 
-## A closer look (RE:OTAKU 3.1.8)
+## A closer look (RE:OTAKU 4.2.2)
 
 Real captures taken directly from RE:OTAKU `3.1.6` on 6 December 2026. No concept screens are presented as released features.
 
@@ -57,7 +57,7 @@ Real captures taken directly from RE:OTAKU `3.1.6` on 6 December 2026. No concep
 <img src="screenshots/2026-12-06/phone-schedule-315.webp" width="195" alt="Schedule view with clean top safe-area clearance" />
 </p>
 
-### Android TV (`3.0.12`)
+### Android TV (`4.2.2`)
 
 Remote-first interface built for Google TV, Android TV boxes, and low-memory sets.
 

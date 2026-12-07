@@ -1,5 +1,12 @@
 # Cambios
 
+## 4.2.2 — Motor nativo Media3 ExoPlayer, reproducción sin caídas y fluidez 60 FPS (Android móvil, tablet y Android TV)
+
+- **Media3 ExoPlayer nativo en móvil y Android TV (`verCode=4241`):** decodificación por hardware con estimación persistente de ancho de banda, cola asíncrona de MediaCodec, política resiliente de 6 reintentos en HLS/MP4, cambio de calidad en caliente sin reiniciar el reproductor, y aislamiento limpio de PiP y pantalla completa.
+- **Relays HTTP con keep-alive y caché DNS en todas las categorías:** eliminadas miles de consultas DNS síncronas al reescribir listas HLS y añadido pooling TCP/TLS con reintentos en Anime (SUB/DUB y doblajes externos ES/PT-BR/HI), Películas, Series 4K, Series turcas y +18.
+- **Subtítulos sincronizados sin parpadeos y sin dubtitles en doblaje:** reloj monotónico con barrera de búsqueda (`seek fence`), renderizado por eventos (0 Hz en pausa), contorno hardsub nítido sin blur con soporte CJK/RTL, traducción nativa ML Kit + caché de 30 días, subtítulos de Películas y Series restaurados en Android TV y dubtitles automáticos desactivados en pistas dobladas.
+- **OLED negro puro y navegación fluida a 60 FPS:** eliminados todos los `backdrop-filter` filtrados en desplazamiento (manteniendo la barra inferior translúcida en móvil), imágenes TMDB limitadas a `w780`/`w500` sin picos 4K en RAM, eliminadas tormentas de `MutationObserver` en segundo plano y navegación D-pad estable a 60 FPS en Android TV.
+
 ## 3.1.8 — Doblaje Portugués (Brasil), selector multi-audio restaurado, reproductor 60 FPS y portada instantánea (Android móvil y tablet)
 
 - **Doblaje nativo en Portugués de Brasil (`Português (Brasil) Dub`):** nueva fuente integrada (`BrazilDubSource`, privada solo en la app) con selección automática de mayor bitrate (`1080p` ~`8.85 Mbps` / `720p` ~`9.84 Mbps`), normalización de segmentos fMP4 a `video/mp4`, capítulos de intro/outro y bandera de Brasil en el menú de Audio (deduplicado frente a pistas `pt-BR` nativas).

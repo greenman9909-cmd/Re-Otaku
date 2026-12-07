@@ -1,5 +1,13 @@
 # Cambios
 
+## 3.1.7 — Soporte completo en vietnamita y hardsubs auto-traducidos por defecto en todas las categorías (Android móvil y tablet)
+
+- **Interfaz completa en vietnamita (`Tiếng Việt`):** navegación inferior (`Trang chủ · Khám phá · Mới · Thư viện · Cộng đồng`), portada (temporadas y sinopsis traducidas), Explorar, Biblioteca, reproductor, bienvenida y Ajustes traducidos al vietnamita.
+- **Hardsubs auto-traducidos al vietnamita por defecto en TODAS las categorías:** al elegir vietnamita se activan automáticamente el audio original y los subtítulos incrustados en canvas (hardsub) en Anime, Películas, Series, Series turcas y +18; cuando un título no tiene subtítulos nativos en vietnamita, la app traduce automáticamente en tiempo real la mejor pista disponible (inglés, español u otro idioma) con tipografía nítida para tildes vietnamitas.
+- **Motor de traducción desbloqueado (42 idiomas):** eliminados los límites antiguos de 7 idiomas en `/api/es`, `LocalOrigin` y `CaptionTranslator` (ML Kit en el dispositivo), con descarga silenciosa del modelo en segundo plano para mostrar la primera línea sin esperas.
+- **Filtro anti-subtítulos corruptos de OpenSubtitles y soporte de rutas locales:** detecta y descarta automáticamente subtítulos mal etiquetados o con codificación rota (p. ej. árabe en mojibake marcado como `vi`) para activar la auto-traducción limpia, además de habilitar subtítulos locales `/api/` en CNO, series turcas y +18.
+- Android TV se mantiene en `3.0.12`.
+
 ## 3.1.6 — Portada deslizable al instante, banners en Últimos episodios, iconos centrados y audio pulido (Android móvil y tablet)
 
 - **Portada principal rápida, deslizable y con logotipos artísticos:** corregido el bloqueo del gesto táctil en Android WebView (`touch-action: pan-y` + arrastre nativo), carga 4–5× más rápida (`w1280` + logos `w500`), pintura sincronizada de fondo y título, y logotipos artísticos TMDB en anime, películas y series.

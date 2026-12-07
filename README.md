@@ -20,17 +20,17 @@ A free app for Android phones, tablets, and Android TV: anime, movies, TV shows 
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
 </p>
 
-<p align="center"><img src="screenshots/2026-12-06/phone-home-315.webp" width="260" alt="RE:OTAKU 3.1.6 home on Android" /></p>
+<p align="center"><img src="screenshots/2026-12-06/phone-home-315.webp" width="260" alt="RE:OTAKU 3.1.7 home on Android" /></p>
 
-**Current version: 3.1.6** (Android phone &amp; tablet) · **3.0.12** (Android TV) · Android 7 or later · Free · No account required.
+**Current version: 3.1.7** (Android phone &amp; tablet) · **3.0.12** (Android TV) · Android 7 or later · Free · No account required.
 
-RE:OTAKU brings Anime, Movies, TV Shows, Turkish Dramas, verified 4K films &amp; series, and an expanded Manhwa &amp; Manga reader into one clean OLED-first app. Version `3.1.6` adds native Spanish Latino &amp; Castilian anime dubs, direct Stremio (`manifest.json`) add-on import with 4K priority, instantaneous `~1 ms` Play/Pause &amp; fixed Next-Episode overlay, zero-lag hero titles, 62 verified 4K Movies &amp; TV Shows, unified Turkish Series in Browse &amp; Search with full episode descriptions, auto-healing Library covers, cached-first Community, and 12 UI languages (+Vietnamese &amp; Chinese).
+RE:OTAKU brings Anime, Movies, TV Shows, Turkish Dramas, verified 4K films &amp; series, and an expanded Manhwa &amp; Manga reader into one clean OLED-first app. Version `3.1.7` delivers full Vietnamese (`Tiếng Việt`) UI support and automatic Vietnamese burned-in hardsubs enabled by default across every category (Anime, Movies, TV Shows, Turkish Series, and 18+ content), alongside unlocked 42-language on-device &amp; cloud subtitle auto-translation and corrupted OpenSubtitles filtering.
 
 ## Get the app
 
 | Your screen | Download | Size |
 | --- | --- | --- |
-| Android phone &amp; tablet | [Android APK (v3.1.6)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.1.6/reotaku-android.apk) | 18.5 MiB |
+| Android phone &amp; tablet | [Android APK (v3.1.7)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.1.7/reotaku-android.apk) | 18.5 MiB |
 | Android TV | [Android TV APK (v3.0.12)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-tv.apk) | 2.3 MiB |
 | Other compatible Android devices | [Universal APK (v3.0.12)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-universal.apk) | 68.9 MiB |
 
@@ -40,7 +40,7 @@ On a phone, download the APK and open it. Android may ask you to allow installs 
 
 > **On iPhone or iPad?** iOS is in development. TestFlight and launch news are posted in the [Discord server](https://discord.gg/khRHZhKzeU).
 
-## A closer look (RE:OTAKU 3.1.6)
+## A closer look (RE:OTAKU 3.1.7)
 
 Real captures taken directly from RE:OTAKU `3.1.6` on 6 December 2026. No concept screens are presented as released features.
 
@@ -77,15 +77,14 @@ Remote-first interface built for Google TV, Android TV boxes, and low-memory set
 - **Batch offline downloads:** download 1 episode, +5, or a full season with Quality, Audio, and Subtitle pickers and parallel segment downloading.
 - **Optional Anti-Block DNS &amp; AniList sync:** optional in-app DNS-over-HTTPS (off by default in Settings), optional AniList tracking sync, MyAnimeList XML import, and full 7-language UI (`ES, EN, JA, PT, FR, IT, DE`).
 
-## Latest changes (3.1.6)
+## Latest changes (3.1.7)
 
-- **Native Spanish Dub (Latino &amp; Castilian):** built-in high-bitrate anime dub source wired directly into the player Audio menu (`Private · App only`).
-- **Stremio Add-on Importer (`manifest.json`):** direct Stremio extension import in **Sources &amp; Add-ons** with 4K priority across Anime, Movies, and TV Shows.
-- **Instant Player &amp; Zero-Lag Hero:** `~1 ms` synchronous Play/Pause on touch, fixed giant Next-Episode countdown overlay, instant first-frame Home hero title + artwork, and crisp GPU skeletons.
-- **62 Verified 4K Movies &amp; TV Shows:** expanded 4K catalog (38 films + 24 top TV shows) surfaced directly on Home and in the 4K showcase.
-- **Unified Turkish Series &amp; Full Metadata:** native `Turkish Series` filter pill inside **Browse** + unified Global Search, complete episode titles &amp; descriptions, crisp 1080p widescreen banners, auto-healing Library covers, clean Schedule/Manga clearance, cached-first Community, and **12 UI languages** (+Vietnamese &amp; Chinese).
+- **Full Vietnamese (`Tiếng Việt`) UI Support:** Complete native Vietnamese interface across Home (seasons, synopses, filters), bottom navigation (`Trang chủ · Khám phá · Mới · Thư viện · Cộng đồng`), Browse, Library, Player, Onboarding, and Settings.
+- **Vietnamese Auto-Translated Burned-In Hardsubs ON by Default Across Every Category:** Choosing Vietnamese enables original audio + burned-in canvas hardsubs across Anime, Movies, TV Shows, Turkish Series, and 18+ content. Native Vietnamese subtitles load immediately; whenever a title lacks Vietnamese subs, the best available track (English, Spanish, or other languages) auto-translates live into Vietnamese with crisp Unicode diacritics.
+- **Unlocked 42-Language Translation Engine (`vi` + All Languages):** Fixed legacy 7-language restrictions in the WebView `/api/es` bridge, `LocalOrigin`, and on-device ML Kit `CaptionTranslator`, with non-blocking background model downloads.
+- **Corrupted OpenSubtitles Filter & Local-Origin Subtitle Support:** Automatically skips mislabelled/mojibake community subtitle uploads so auto-translation takes over cleanly, and supports local-origin `/api/` subtitle tracks across CNO, Turkish, and 18+ sources.
 
-See the [v3.1.6 release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v3.1.6) and full [CHANGELOG.md](CHANGELOG.md).
+See the [v3.1.7 release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v3.1.7) and full [CHANGELOG.md](CHANGELOG.md).
 
 ## Community
 

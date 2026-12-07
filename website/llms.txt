@@ -1,8 +1,8 @@
 # RE:OTAKU
 
-> RE:OTAKU is a free anime, movies, TV shows, Turkish dramas, and manga/manhwa app for Android phones and Android TV, with native Spanish & Hindi dubs, Stremio add-ons, burned-in hardsubs, TV casting, native haptics, 62 verified 4K Movies & TV Shows, batch offline downloads, optional AniList sync, and 12 UI languages. Current release: 3.1.6 (phone & tablet) and 3.0.12 (Android TV).
+> RE:OTAKU is a free anime, movies, TV shows, Turkish dramas, and manga/manhwa app for Android phones and Android TV, with native Spanish & Hindi dubs, Stremio add-ons, burned-in hardsubs, TV casting, native haptics, 62 verified 4K Movies & TV Shows, batch offline downloads, optional AniList sync, and 12 UI languages including full Vietnamese with default auto-translated hardsubs. Current release: 3.1.7 (phone & tablet) and 3.0.12 (Android TV).
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 Canonical website: https://reotaku.com/
 Language: English and Spanish, with separate indexable pages (/ and /es/)
 
@@ -12,7 +12,7 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 - Category: EntertainmentApplication / anime, movies, TV & manga streaming and reading
 - Platforms: Android 7+, Android TV, web; iOS in development
 - Price: free; no account required
-- Current version: 3.1.6 (phone & tablet), 3.0.12 (TV & universal)
+- Current version: 3.1.7 (phone & tablet), 3.0.12 (TV & universal)
 - Status: out of beta since 3.0
 - Download page: https://reotaku.com/download/ (Spanish: https://reotaku.com/es/download/)
 - Android TV page: https://reotaku.com/tv/ (Spanish: https://reotaku.com/es/tv/)
@@ -49,6 +49,13 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 - Batch offline downloads (1 episode, +5, or full season) with Quality, Audio, and Subtitle pickers.
 - Optional Anti-Block DNS-over-HTTPS (off by default in Settings), optional AniList tracking sync, MyAnimeList XML import, and add-ons.
 - Full 7-language UI (ES, EN, JA, PT, FR, IT, DE) plus multi-language audio/dubs including fixed Hindi dub.
+
+## What's new in 3.1.7 (Android phone & tablet)
+
+- Complete Vietnamese (Tiếng Việt) UI support across Home, bottom navigation bar, Browse, Library, Player, Onboarding, and Settings
+- Automatic Vietnamese burned-in canvas hardsubs enabled by default across Anime, Movies, TV Shows, Turkish Series, and 18+ content (native Vietnamese when available, real-time auto-translation from English/Spanish/other tracks when missing)
+- Unlocked 42-language on-device ML Kit and WebView /api/es translation pipeline, strict Vietnamese Unicode filter rejecting corrupted OpenSubtitles files, and local-origin subtitle auto-translation support
+- Android TV remains on 3.0.12
 
 ## What's new in 3.1.6 (Android phone & tablet)
 

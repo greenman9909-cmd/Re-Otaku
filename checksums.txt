@@ -1,3 +1,3 @@
-# RE:OTAKU v3.1.6 official release assets - SHA-256
-886e97b1ae7525f20d46a9765b0ec498d7a7b938475bed92bc7013514f4ab48c  reotaku-android.apk
+# RE:OTAKU v3.1.7 official release assets - SHA-256
+85ca7d18c40f0fde8127dec91ad41fbb30801f33843412229bf1ec350e860f46  reotaku-android.apk
 dcd7020ee9edb112e9c3fed18e938513e9dc417a1efed7f0a5d14523d339a8cb  reotaku-tv.apk

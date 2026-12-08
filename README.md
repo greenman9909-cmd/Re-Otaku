@@ -7,7 +7,7 @@ A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows,
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/latest"><img alt="Download" src="https://img.shields.io/badge/get%20the%20app-releases-111114?style=flat-square"></a>
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/greenman9909-cmd/Re-Otaku?style=flat-square&label=release&color=111114"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/Android%207%2B%20%C2%B7%20Android%20TV-3ddc84?style=flat-square">
-  <a href="https://discord.gg/khRHZhKzeU"><img alt="Discord" src="https://img.shields.io/discord/1576373275821604946?style=flat-square&label=Discord&color=5865f2"></a>
+  <a href="https://discord.gg/khRHZhKzeU"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865f2?style=flat-square&logo=discord&logoColor=white"></a>
 </p>
 
 <p align="center">

@@ -4,27 +4,42 @@
 A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows, Turkish Dramas &amp; real 4K UHD, AI-Based Audio Latino Synchronization (Beta) to watch 4K in Spanish, unified hardsubs, 22 Curated Franchise Sagas, Manhwa &amp; Manga reader, offline downloads, and AniList &amp; MyAnimeList sync.</p>
 
 <p align="center">
-  <a href="https://reotaku.com/download/"><img alt="Download" src="https://img.shields.io/badge/get%20the%20app-reotaku.com-111114?style=flat-square"></a>
+  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/latest"><img alt="Download" src="https://img.shields.io/badge/get%20the%20app-releases-111114?style=flat-square"></a>
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/greenman9909-cmd/Re-Otaku?style=flat-square&label=release&color=111114"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/Android%207%2B%20%C2%B7%20Android%20TV-3ddc84?style=flat-square">
   <a href="https://discord.gg/khRHZhKzeU"><img alt="Discord" src="https://img.shields.io/discord/1576373275821604946?style=flat-square&label=Discord&color=5865f2"></a>
 </p>
 
 <p align="center">
-  <a href="https://reotaku.com/">Website</a> &nbsp;·&nbsp;
-  <a href="https://reotaku.com/download/">Download</a> &nbsp;·&nbsp;
-  <a href="https://reotaku.com/changelog/">Change Logs</a> &nbsp;·&nbsp;
-  <a href="https://reotaku.com/reviews/">Reviews</a> &nbsp;·&nbsp;
-  <a href="https://reotaku.com/ios/">iOS</a> &nbsp;·&nbsp;
+  <a href="https://d3rw4zdulobnt0.cloudfront.net/">Website</a> &nbsp;·&nbsp;
+  <a href="https://d3rw4zdulobnt0.cloudfront.net/download/">Download</a> &nbsp;·&nbsp;
+  <a href="https://d3rw4zdulobnt0.cloudfront.net/changelog/">Change Logs</a> &nbsp;·&nbsp;
+  <a href="https://d3rw4zdulobnt0.cloudfront.net/reviews/">Reviews</a> &nbsp;·&nbsp;
+  <a href="https://d3rw4zdulobnt0.cloudfront.net/ios/">iOS</a> &nbsp;·&nbsp;
   <a href="https://discord.gg/khRHZhKzeU">Discord</a> &nbsp;·&nbsp;
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
 </p>
 
-<p align="center"><img src="screenshots/2026-12-08/phone-home-426.webp" width="260" alt="RE:OTAKU 4.2.6 OLED Home on Android" /></p>
+<p align="center">
+  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-Film-1080p.mp4"><img src="media/reotaku-4.2.6-build.webp" width="860" alt="RE:OTAKU 4.2.6 launch film: agent cursors build the real Android TV and phone home screens from scratch" /></a>
+  <br>
+  <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-Film-1080p.mp4"><b>Watch the 36-second 4.2.6 film</b></a> · narrated in Latin American Spanish · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-Film-4K-HDR10.mp4">4K HDR10</a></sub>
+</p>
 
 **Current version: 4.2.6** (Android phone, tablet &amp; Android TV) · Android 7 or later · Free · No account required.
 
 RE:OTAKU brings **Anime, Movies, TV Shows, Turkish Dramas, real 4K UHD (2160p) cinema, and a full Manhwa &amp; Manga hub** into one pure OLED-black app built for both **Android Phone** and **Android TV**. Version `4.2.6` introduces **AI-Based Audio Latino Synchronization (Beta)** — allowing you to watch full **4K and 1080p HD streams in Spanish** with automatic on-device timing alignment (continuously training and expanding to more languages soon) — alongside major Android TV movie reliability upgrades, sub-second auto-Spanish subtitles with character-name protection, unified hardsub typography, and VPN compatibility improvements.
+
+## 4.2.6 at a glance
+
+| | |
+| --- | --- |
+| **Android TV app** | 2.75 MB signed APK |
+| **Phone app** | 19.1 MB signed APK |
+| **Spanish subtitles** | ready in under a second (measured 0.38–0.72 s) |
+| **Latino audio sync** | aligns itself on your device (*Interstellar*: +1.900 s, found automatically) |
+| **Movie playback on TV** | switches to a backup server on its own, 6/6 test movies verified |
+| **Tested on** | a real mid-range phone (4 GB RAM, Android 15), zero errors |
 
 ## Get the app
 
@@ -34,9 +49,9 @@ RE:OTAKU brings **Anime, Movies, TV Shows, Turkish Dramas, real 4K UHD (2160p) c
 | Android TV | [Android TV APK (v4.2.6)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/reotaku-tv.apk) | 2.7 MB |
 | Other compatible Android devices | [Universal APK (v3.0.12)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-universal.apk) | 68.9 MiB |
 
-Sizes refer to the versions linked above. [reotaku.com](https://reotaku.com/download/) has installation steps, FAQs, TV instructions and community reviews; every release is also listed in [Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases).
+Sizes refer to the versions linked above. [The website](https://d3rw4zdulobnt0.cloudfront.net/download/) has installation steps, FAQs, TV instructions and community reviews; every release is also listed in [Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases).
 
-On a phone, download the APK and open it. Android may ask you to allow installs from your browser or file manager. On TV, open [reotaku.com](https://reotaku.com/tv/) in Downloader and pick the TV build. Install updates over the same package to keep your local library, history, and settings intact.
+On a phone, download the APK and open it. Android may ask you to allow installs from your browser or file manager. On TV, open [the TV download page](https://d3rw4zdulobnt0.cloudfront.net/tv/) in Downloader and pick the TV build. Install updates over the same package to keep your local library, history, and settings intact.
 
 > **On iPhone or iPad?** iOS is in development. TestFlight and launch news are posted in the [Discord server](https://discord.gg/khRHZhKzeU).
 
@@ -95,7 +110,7 @@ See the [v4.2.6 release notes](https://github.com/greenman9909-cmd/Re-Otaku/rele
 The [Discord server](https://discord.gg/khRHZhKzeU) is where releases land first: release notes, iOS TestFlight updates, beta AI sync feedback, and answers from other users. The app is free, with no paywall or account gate.
 
 - **Need help?** Ask in Discord or [open an issue](https://github.com/greenman9909-cmd/Re-Otaku/issues) with your device model, Android version, app version, and steps to reproduce.
-- **Tried RE:OTAKU?** Leave a [review](https://reotaku.com/reviews/) and tell the next person how it runs.
+- **Tried RE:OTAKU?** Leave a [review](https://d3rw4zdulobnt0.cloudfront.net/reviews/) and tell the next person how it runs.
 - **Security:** please follow [SECURITY.md](SECURITY.md) instead of posting details publicly.
 
 ## Verify a download
@@ -120,6 +135,6 @@ The application engine, source resolver and player implementation remain proprie
 
 RE:OTAKU does not host video. Playback sources are third-party services and availability can change. Titles and artwork belong to their respective owners. This product uses the TMDB API but is not endorsed or certified by TMDB.
 
-Website privacy, including the aggregate download counter and public reviews, is described at [reotaku.com/privacy.html](https://reotaku.com/privacy.html).
+Website privacy, including the aggregate download counter and public reviews, is described at [the website privacy page](https://d3rw4zdulobnt0.cloudfront.net/privacy.html).
 
 <p align="center"><sub>Made for people who love anime.</sub></p>

@@ -1,0 +1,785 @@
+/* RE:OTAKU hub */
+body.gh-open { overflow: hidden !important; }
+.gh, .gh *, .gh-pb *, .gh-sp * { box-sizing: border-box; } .gh button, .gh-sp button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; -webkit-user-select: none; user-select: none; }
+.gh { position: fixed; inset: 0; z-index: 2147480500; display: flex; align-items: flex-end; justify-content: center; background: rgb(0 0 0 / .6); color: #fff; font: 400 16px/1.35 var(--sf, system-ui); animation: gn-fade .22s both; }
+.gh.bye { opacity: 0; pointer-events: none; transition: opacity .28s; } .gh.bye .gh-box { transform: translateY(100%) !important; transition: transform .28s cubic-bezier(.4, 0, 1, 1) !important; }
+.gh-box { position: relative; width: 100%; max-width: 620px; max-height: 92%; display: flex; flex-direction: column; border-radius: 34px 34px 0 0; background: #141416; box-shadow: inset 0 1px 0 rgb(255 255 255 / .1); overflow: hidden; animation: gn-up .42s cubic-bezier(.2, .9, .25, 1) both; transition: transform .3s cubic-bezier(.2, .9, .25, 1); }
+.gh-grab { position: absolute; z-index: 5; top: 0; left: 50%; width: 120px; height: 26px; margin-left: -60px; touch-action: none; } .gh-grab::after { content: ""; position: absolute; top: 9px; left: 40px; width: 40px; height: 5px; border-radius: 3px; background: rgb(255 255 255 / .34); } .gh-drag { touch-action: none; }
+.gh-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 6px 20px calc(env(safe-area-inset-bottom, 0px) + 28px); scrollbar-width: none; } .gh-body::-webkit-scrollbar { display: none; }
+.gh h3, .gh-sp h2 { margin: 24px 0 12px; font-size: 19px; font-weight: 700; letter-spacing: -.015em; }
+.gh .sk, .gh-sp .sk { display: block; background: rgb(255 255 255 / .08); border-radius: 12px; animation: gs-sk 1.1s ease-in-out infinite alternate; }
+
+/* Centro */
+.gh.hub .gh-box { height: 92%; } .gh.hub .gh-drag { flex: none; padding: 30px 20px 10px; }
+.gh-s { display: flex; align-items: center; gap: 11px; min-height: 52px; padding: 0 8px 0 17px; border-radius: 26px; background: rgb(255 255 255 / .1); color: rgb(235 235 245 / .6); } .gh-s:focus-within { box-shadow: inset 0 0 0 1.5px #4da3ff; } .gh-s input { flex: 1; min-width: 0; height: 52px; border: 0 !important; background: none !important; outline: 0 !important; box-shadow: none !important; color: #fff; font: 400 17px var(--sf, system-ui); padding: 0; } .gh-s input::-webkit-search-cancel-button { display: none; } .gh-c { width: 40px; height: 40px; display: grid; place-items: center; } .gh-c[hidden] { display: none; }
+.gh-hist { display: flex; gap: 12px; overflow-x: auto; margin: 0 -20px; padding: 0 20px; scrollbar-width: none; } .gh-hist a { position: relative; flex: none; width: 210px; aspect-ratio: 16/9; border-radius: 18px; overflow: hidden; background: #222; color: #fff; text-decoration: none; } .gh-hist img { width: 100%; height: 100%; object-fit: cover; } .gh-hist a::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 30%, rgb(0 0 0 / .85)); } .gh-hist span { position: absolute; z-index: 1; left: 14px; right: 14px; bottom: 15px; } .gh-hist b { display: block; font-size: 15px; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .gh-hist small { font-size: 12.5px; opacity: .8; } .gh-hist u { position: absolute; z-index: 1; left: 0; bottom: 0; height: 4px; background: #4da3ff; }
+.gh-links { margin-top: 0; border-radius: 22px; background: rgb(255 255 255 / .06); overflow: hidden; } .gh-links button { width: 100%; min-height: 54px; padding: 0 18px !important; display: flex; align-items: center; gap: 14px; font-size: 16px; text-align: left; position: relative; } .gh-links button + button::before { content: ""; position: absolute; top: 0; left: 52px; right: 0; height: .5px; background: rgb(255 255 255 / .12); } .gh-links svg { color: rgb(235 235 245 / .6); }
+.gh-g { border-radius: 22px; background: rgb(255 255 255 / .06); overflow: hidden; } html.app-android body .gh-r { position: relative; width: 100%; min-height: 64px; padding: 8px 16px 8px 10px !important; display: flex; align-items: center; gap: 13px; color: inherit; text-decoration: none; text-align: left; } .gh-r:active { background: rgb(255 255 255 / .06) !important; } .gh-r + .gh-r::before { content: ""; position: absolute; top: 0; left: 68px; right: 0; height: .5px; background: rgb(255 255 255 / .1); } .gh-r img { flex: none; width: 42px; height: 58px; border-radius: 9px; object-fit: cover; background: #222; } .gh-r > i { flex: none; width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center; background: rgb(255 255 255 / .1); } .gh-r span { flex: 1; min-width: 0; } .gh-r b { display: block; font-size: 16px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .gh-r small { font-size: 13.5px; color: rgb(235 235 245 / .58); } .gh-r.sk { border-radius: 0; } .gh-no { margin: 0; padding: 20px; color: rgb(235 235 245 / .6); text-align: center; }
+html.app-android:not(.app-tv) body #hdr#hdr .gl-drawer .gl-tray { display: none !important; }
+
+/* Vistazo */
+.gh.pk .gh-box { background: #101012; } .pk-a { position: relative; flex: none; width: 100%; aspect-ratio: 16/10; background: var(--c, #222); overflow: hidden; } .pk-a img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; filter: blur(16px); scale: 1.1; transition: filter .4s, scale .6s; } .pk-a img.on { filter: none; scale: 1; } .pk-a::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 35%, #101012 98%); }
+.pk-b { position: relative; margin-top: -64px; padding: 0 22px calc(env(safe-area-inset-bottom, 0px) + 24px); min-height: 0; overflow-y: auto; background: radial-gradient(120% 70% at 50% 100%, color-mix(in srgb, var(--c, #000) 24%, transparent), transparent); } .pk-t { min-height: 56px; display: flex; align-items: flex-end; } .pk-t b { font-size: 27px; line-height: 1.1; font-weight: 750; letter-spacing: -.025em; text-wrap: balance; } .pk-t img { max-width: 72%; max-height: 92px; object-fit: contain; object-position: left bottom; filter: drop-shadow(0 4px 14px rgb(0 0 0 / .6)); } .gh .pk-m { margin: 10px 0 0; min-height: 20px; font-size: 14.5px; color: rgb(235 235 245 / .72); } .gh .pk-s { margin: 10px 0 0; font-size: 15.5px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; } .pk-s .sk { height: 14px; margin-bottom: 8px; }
+.pk-g { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; } .gh .pk-g span { padding: 6px 12px; border-radius: 15px; background: rgb(255 255 255 / .12) !important; color: #fff !important; font-size: 13.5px; } .pk-x:not(:empty) { display: flex; align-items: center; gap: 9px; margin-top: 12px; font-size: 14.5px; color: rgb(235 235 245 / .8); } .pk-x b { margin-left: auto; color: #fff; font-weight: 600; }
+.pk-c { display: flex; gap: 10px; margin-top: 18px; } html.app-android body .pk-play { flex: 1; min-height: 54px; display: flex; align-items: center; justify-content: center; gap: 9px; border-radius: 27px; background: #fff; color: #000 !important; font-weight: 650; font-size: 17px; text-decoration: none; transition: scale .18s; } .pk-play:active { scale: .97; } html.app-android body :is(.pk-add, .pk-i) { flex: 0 0 54px; width: 54px; height: 54px; border-radius: 50%; display: grid !important; place-items: center; background: rgb(255 255 255 / .14) !important; color: #fff !important; } html.app-android body .pk-add.on { background: #fff !important; color: #000 !important; }
+.gh-press { scale: .95 !important; transition: scale .3s cubic-bezier(.3, .8, .3, 1) !important; }
+
+/* ¿Qué veo? */
+.gh.qv .gh-box { height: 92%; } .gh.qv header { flex: none; display: flex; align-items: center; justify-content: space-between; padding: 26px 16px 6px 22px; } .gh.qv h2 { margin: 0; font-size: 30px; font-weight: 750; letter-spacing: -.025em; } .gh-x { width: 46px; height: 46px; border-radius: 50%; display: grid !important; place-items: center; background: rgb(255 255 255 / .1) !important; } .qv-f > p { margin: 22px 0 12px; font-size: 17px; font-weight: 650; } .qv-f[hidden], .qv-r[hidden], .qv-card[hidden] { display: none; }
+.qv-s { display: flex; gap: 8px; } .qv-s button { flex: 1; min-height: 46px; border-radius: 23px; background: rgb(255 255 255 / .08) !important; font-size: 15px !important; } .qv-s [aria-pressed=true] { background: #fff !important; color: #000 !important; font-weight: 650; }
+.gh.qv footer { flex: none; padding: 10px 20px calc(env(safe-area-inset-bottom, 0px) + 22px); } html.app-android body .qv-go { width: 100%; min-height: 56px; border-radius: 28px; background: #fff !important; color: #000 !important; font-size: 18px !important; font-weight: 700 !important; transition: scale .18s; } .qv-go:active { scale: .97; } .qv-go:disabled { opacity: .5; }
+.qv-reel { margin: 10px -20px 0; height: 330px; overflow: hidden; position: relative; -webkit-mask: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); mask: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); } .qv-strip { display: flex; gap: 14px; padding-left: calc(50% - 105px); height: 100%; align-items: center; will-change: transform; } .qv-strip img { flex: none; width: 210px; height: 310px; border-radius: 24px; object-fit: cover; }
+.gh .qv-card { border: 0 !important; background: none !important; box-shadow: none !important; padding: 0 !important; text-align: center; animation: gh-tile .5s cubic-bezier(.2, .9, .25, 1) both; } .qv-card h3 { margin: 18px 0 4px; font-size: 26px; letter-spacing: -.025em; text-wrap: balance; } .gh .qv-meta { margin: 0; color: rgb(235 235 245 / .75); font-size: 15px; } .qv-card .pk-g { justify-content: center; } .gh .qv-syn { margin: 14px 0 0; font-size: 15px; line-height: 1.45; color: rgb(235 235 245 / .85); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* search page */
+.gh-sp { padding: 8px 0 120px; } .gh-sp[hidden] { display: none; } html.app-android body .gh-qv { width: 100%; min-height: 84px; margin-top: 18px; padding: 14px 16px !important; border-radius: 26px; display: flex !important; align-items: center; gap: 14px; text-align: left; color: #fff !important; background: var(--app-surface, #1c1c1e) !important; transition: scale .18s; } .gh-qv:active { scale: .98; } .gh-qv i { width: 50px; height: 50px; flex: none; border-radius: 17px; display: grid; place-items: center; background: rgb(255 255 255 / .22); } .gh-qv span { flex: 1; } .gh-qv b { display: block; font-size: 19px; font-weight: 700; } .gh-qv small { display: block; margin-top: 2px; font-size: 14px; line-height: 1.25; color: rgb(255 255 255 / .92) !important; text-wrap: balance; }
+.gh-rank { border-radius: 24px; background: var(--app-surface, #161618); overflow: hidden; } .gh-rank > .sk { height: 74px; border-radius: 0; } .gh-rank em { flex: 0 0 26px; text-align: center; font-style: normal; font-weight: 700; font-size: 18px; color: rgb(235 235 245 / .45); } .gh-rank .gh-r:nth-child(-n+3) em { color: #ffd45e; } .gh-rank .gh-r + .gh-r::before { left: 106px; }
+.gh-gen { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } html.app-android body .gh-gen a { min-width: 0; min-height: 66px; padding: 0 16px; border-radius: 20px; display: flex; align-items: center; font-size: 16.5px; font-weight: 650; color: #fff; text-decoration: none; background: linear-gradient(135deg, hsl(var(--h) 60% 42%), hsl(calc(var(--h) + 30) 60% 28%)); transition: scale .18s; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .gh-gen a:active { scale: .97; }
+
+/* series play bar, offline, stuck page */
+.gh-pb { position: fixed; z-index: 60; left: 16px; right: 16px; bottom: 98px; min-height: 64px; padding: 8px; display: flex; align-items: center; gap: 12px; border-radius: 24px; background: rgb(30 30 34 / .82); -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .12), 0 12px 30px -10px rgb(0 0 0 / .8); color: #fff; opacity: 0; transform: translateY(24px) scale(.97); pointer-events: none; transition: opacity .24s, transform .34s cubic-bezier(.2, .9, .25, 1); } .gh-pb.on { opacity: 1; transform: none; pointer-events: auto; } .gh-pb img { width: 36px; height: 48px; border-radius: 10px; object-fit: cover; background: #333; } .gh-pb span { flex: 1; min-width: 0; } .gh-pb b { display: block; font-size: 15.5px; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .gh-pb small { font-size: 13px; color: rgb(235 235 245 / .65); } html.app-android body .pb-p { flex: none; width: 48px; height: 48px; border-radius: 50%; background: #fff; color: #000 !important; display: grid; place-items: center; }
+.gh-net { position: fixed; z-index: 2147470000; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 100px); translate: -50% 0; white-space: nowrap; display: flex; align-items: center; gap: 8px; max-width: calc(100% - 40px); padding: 9px 16px 9px 12px; border-radius: 999px; background: rgb(28 28 30 / .86); -webkit-backdrop-filter: blur(18px) saturate(1.4); backdrop-filter: blur(18px) saturate(1.4); border: 1px solid rgb(255 255 255 / .1); color: #fff; font: 600 13.5px/1.25 var(--sf, system-ui); box-shadow: 0 10px 30px rgb(0 0 0 / .45); animation: gh-tile .4s both; } .gh-net[hidden] { display: none; } .gh-net svg { flex: none; color: #ffb340; }
+.gh-net-dl { flex: none; min-height: 32px; margin: -4px -8px -4px 4px; padding: 0 14px; border: 0; border-radius: 999px; background: #fff; color: #000; font: 700 13px/1 var(--sf, system-ui); cursor: pointer; -webkit-tap-highlight-color: transparent; } .gh-net-dl[hidden] { display: none; } .gh-net-dl:active { opacity: .75; }
+.gh-stuck { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 34vh 30px 0; text-align: center; color: rgb(235 235 245 / .55); } .qv-r .gh-stuck { padding-top: 90px; } .gh-stuck b { margin-top: 8px; font-size: 20px; color: var(--app-ink, #fff); } .gh-stuck p { margin: 0 0 14px; } html.app-android body .gh-stuck button { min-height: 50px; padding: 0 28px; border: 0; border-radius: 25px; background: #fff; color: #000; font: 650 16px var(--sf, system-ui); }
+
+/* ==== cards: the poster speaks, one neutral shade under the title ==== */
+html.app-android body #app#app .xpc { border-radius: 18px; box-shadow: none !important; filter: none !important; }
+html.app-android body #app#app .xpc .xpc-i { padding-top: 64px; background: linear-gradient(180deg, transparent, rgb(0 0 0 / .5) 42%, rgb(0 0 0 / .86)) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+html.app-android body #app#app .xpc::after { box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .14); }
+html.app-android body #app#app .xpc::before { display: none !important; }
+html.app-android body #app#app .xpc h3 { font-size: 15.5px !important; letter-spacing: -.01em; text-shadow: 0 1px 8px rgb(0 0 0 / .5); }
+html.app-android body #app#app .pc:not(.gl-lc) { transition: scale .2s cubic-bezier(.3, .8, .3, 1); } html.app-android body #app#app :is(.pc, .lc, .le):active { scale: .97; }
+
+/* ==== Explorar: clean flat carousel cards (zero scroll-driven 3D jitter) ==== */
+html.app-android:not(.app-tv) body #app#app#app .rail.xp-feat.xp-feat { grid-auto-columns: clamp(232px, 68vw, 310px) !important; gap: 12px !important; padding: 10px 20px 18px !important; scroll-padding-inline: 20px !important; scroll-snap-type: none !important; perspective: none !important; scroll-behavior: auto !important; }
+html.app-android:not(.app-tv) body .xp-feat .xf { aspect-ratio: 3 / 4 !important; border-radius: 22px !important; scroll-snap-align: none !important; animation: none !important; transform: none !important; box-shadow: 0 20px 40px -24px rgb(0 0 0 / .85); }
+html.app-android:not(.app-tv) body .xp-feat .xf > img { object-position: 50% 30%; }
+html.app-android:not(.app-tv) body .xp-feat .xf-t { inset: auto 20px 22px; text-align: center; } html.app-android:not(.app-tv) body .xp-feat .xf-t img { max-width: 86%; max-height: 92px; margin: 0 auto; object-position: center bottom; }
+html.app-android:not(.app-tv) body .xp-feat .xf-t small { display: inline-block; padding: 5px 12px; border-radius: 14px; background: rgb(0 0 0 / .42); margin-bottom: 10px; }
+html.app-android body .xq-p { display: inline-flex !important; align-items: center; gap: 8px; }
+
+/* ==== Novedades and Calendario ==== */
+html.app-android body #app#app .le { border-radius: 26px !important; overflow: hidden; box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .16); }
+
+/* ==== five tabs ==== */
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102::after { width: calc((100% - 74px) / 5) !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > a:not(.nb102-off) { min-width: 0 !important; padding-inline: 0 !important; overflow: hidden; } html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > a > span { font-size: 9.5px !important; letter-spacing: -.03em !important; }
+@media (max-width: 385px) { html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > a > span { font-size: 9px !important; letter-spacing: -.035em !important; } }
+@media (prefers-reduced-motion: reduce) { .gh, .gh *, .gh-pb { animation: none !important; transition-duration: .01ms !important; } }
+
+/* ==== depth: the art of a series moves slower than the page ==== */
+@supports (animation-timeline: scroll()) { @media (prefers-reduced-motion: no-preference) { html.app-android[data-r105="title"]:not(.app-tv) body #dArt { animation: gh-par linear both; animation-timeline: scroll(root); animation-range: 0 480px; transform-origin: 50% 0; } @keyframes gh-par { to { transform: translateY(70px) scale(1.08); opacity: .35; } } } }
+
+/* ==== Novedades chips ==== */
+.nv { width: calc(100% + 40px); max-width: 100vw; min-width: 0; margin: 4px -20px 12px; overflow: hidden; } .nv-c { display: flex; gap: 8px; overflow-x: auto; padding: 2px 20px; scrollbar-width: none; } .nv-c::-webkit-scrollbar { display: none; } html.app-android body .nv-c button { flex: none; min-height: 42px; padding: 0 17px; border: 0; border-radius: 21px; background: var(--app-surface, #1c1c1e); color: var(--app-ink, #fff); font: 550 15px var(--sf, system-ui); } html.app-android body .nv-c [aria-selected=true] { background: var(--app-ink, #fff); color: var(--app-canvas, #000); font-weight: 650; }
+html.app-android body #app#app .nv-on .nv ~ *, html.app-android body #app#app .nv-on > :not(.nv):not(.nv-g):not(:has(h1)):not(h1) { display: none !important; } .nv-g[hidden] { display: none !important; }
+html.app-android body #app#app .nv-on > .nv-g.nv-g { display: grid !important; padding: 0 !important; }
+
+/* ==== Centro: lists by subject ==== */
+.gh-menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } html.app-android body .gh-menu button { width: 100%; min-width: 0; min-height: 56px; padding: 0 14px !important; display: flex; align-items: center; gap: 11px; border-radius: 18px; background: rgb(255 255 255 / .07) !important; font-size: 15px; font-weight: 550; text-align: left; overflow: hidden; transition: scale .16s, background .16s; } .gh-menu button:active { scale: .97; background: rgb(255 255 255 / .13) !important; } .gh-menu svg { flex: none; opacity: .92; } .gh-menu span { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gh.hub h3 { margin: 22px 0 10px; font-size: 14px; font-weight: 600; letter-spacing: 0; color: rgb(235 235 245 / .55); } .gh.hub .gh-home > h3:first-child { margin-top: 8px; }
+/* ==== ¿Qué veo? ==== */
+.gh.qv header { position: relative; z-index: 2; background: #141416; } .gh.qv .gh-body { padding-top: 10px; }
+.qv-m { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } html.app-android body .qv-m button { width: 100%; min-width: 0; position: relative; height: 88px; border-radius: 20px; overflow: hidden; background: #232327 !important; transition: scale .18s; } .qv-m button:active { scale: .97; } .qv-m img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 24%; opacity: 0; transition: opacity .35s; } .qv-m img.on { opacity: 1; } .qv-m button::after { content: ""; position: absolute; inset: 0; border-radius: 20px; background: linear-gradient(rgb(0 0 0 / .05), rgb(0 0 0 / .74)); box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .18); transition: box-shadow .2s; } .qv-m span { position: absolute; z-index: 1; left: 14px; right: 40px; bottom: 11px; font-size: 16px; font-weight: 650; text-align: left; } .qv-m i { position: absolute; z-index: 1; right: 10px; top: 10px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: #fff; color: #000; scale: 0; transition: scale .24s cubic-bezier(.3, 1.5, .4, 1); } .qv-m [aria-pressed=true]::after { box-shadow: inset 0 0 0 3px #fff; } .qv-m [aria-pressed=true] i { scale: 1; }
+
+/* subtitles follow the app's language */
+#sLangs, #s-lang .slangs, .sh102-h:has(+ .sh102-list [data-s]), .sh102-list:has([data-s]) { display: none !important; }
+#s-lang .wt-search { display: none !important; }
+
+/* ==== series page ==== */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage .dmain > .chips, html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage .dmain > .ln98, html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage .dmain > .li74, html.app-android:not(.app-tv) body #app#app#app#app#app#app .gl-acts :is(.bm-al, .bm-mal) { display: none !important; }
+html.app-android body #app#app#app#app#app#app .dpage .dmain > .gl-facts { order: 2 !important; text-align: center; margin: 2px 0 4px; } .gl-facts p { margin: 0 0 6px; font-size: 15px; line-height: 1.4; color: rgb(235 235 245 / .78); } .gl-facts p span + span::before, .gl-facts p a + a::before { content: "·"; margin: 0 7px; opacity: .6; } .gl-facts .st { color: #ffd45e; font-weight: 600; } .gl-facts a { color: inherit !important; text-decoration: none; } .gl-facts .n { color: #7dbcff; font-weight: 550; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage .dmain .gl-acts { display: flex !important; justify-content: space-between; overflow: visible !important; gap: 8px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage .dmain > .tabs { display: flex !important; gap: 4px !important; padding: 4px !important; border-radius: 26px; background: rgb(255 255 255 / .08); overflow: visible !important; -webkit-mask: none !important; mask: none !important; } html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage .dmain > .tabs > button { flex: 1 1 auto; min-width: 0; min-height: 42px !important; padding: 0 6px !important; border-radius: 21px !important; background: none !important; border: 0 !important; box-shadow: none !important; font-size: 13.5px !important; letter-spacing: -.02em; justify-content: center; white-space: nowrap; color: rgb(235 235 245 / .78) !important; } html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage .dmain > .tabs > button.on { background: #fff !important; color: #000 !important; } html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage .dmain > .tabs > button :is(svg, .i, small) { display: none !important; }
+.gl-ini { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; background: linear-gradient(160deg, #3a3a42, #1d1d22); color: rgb(255 255 255 / .85); font: 650 24px var(--sf, system-ui); font-style: normal; }
+html.app-android body #app#app#app#app#app#app .dpage .dmain > .gl-out { order: 20 !important; display: flex; gap: 18px; justify-content: center; padding: 18px 0 6px; } .gl-out a { color: rgb(235 235 245 / .5) !important; font-size: 13.5px; text-decoration: none; }
+/* ==== update ==== */
+.up-b { padding-top: 40px !important; text-align: center; } .up-m { display: block; width: 96px; margin: 0 auto 18px; color: #fff; } .up-m svg { width: 100%; display: block; } .gh.up h2 { margin: 0 0 4px; font-size: 26px; font-weight: 750; letter-spacing: -.025em; } .gh.up p { margin: 0; color: rgb(235 235 245 / .65); } .gh.up ul { margin: 20px 0 0; padding: 16px 18px; border-radius: 22px; background: rgb(255 255 255 / .06); list-style: none; text-align: left; } .gh.up li { display: flex; gap: 12px; padding: 6px 0; font-size: 15px; } .gh.up li svg { flex: none; margin-top: 3px; } .gh.up .up-s { margin-top: 16px; } .up-bar { height: 6px; margin-top: 14px; border-radius: 3px; background: rgb(255 255 255 / .14); overflow: hidden; } .up-bar i { display: block; height: 100%; width: 0; border-radius: 3px; background: #fff; transition: width .25s; } .up-alt { display: block; margin-top: 10px; padding: 12px 8px; text-align: center; color: #b9b9c2 !important; font-size: 14px; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; } .up-alt:active { color: #fff !important; } html.app-android body .up-y { width: 100%; min-height: 56px; margin-top: 22px; border-radius: 28px; background: #fff !important; color: #000 !important; font-size: 17px; font-weight: 700; } .up-y:disabled { opacity: .45; } html.app-android body .up-n { width: 100%; min-height: 50px; margin-top: 6px; font-size: 16px; }
+html.app-android body #app#app#app#app#app#app .dpage a.ep.gl-noname h4 { min-height: 0 !important; height: auto !important; }
+html.app-android body #app#app#app#app#app#app .dpage .dmain > .gl-facts { display: block !important; width: 100%; } html.app-android body #app#app#app#app#app#app .dpage .dmain > .gl-facts p { display: block; text-align: center; }
+html.app-android body #app#app#app#app#app#app .dpage .dmain > .gl-out { display: flex !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage .dmain > .tabs { margin-inline: 0 !important; padding: 0 !important; background: none; overflow-x: auto !important; scrollbar-width: none; gap: 8px !important; scroll-padding: 0; -webkit-mask: none !important; mask: none !important; } html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage .dmain > .tabs > button { flex: none; padding: 0 14px !important; background: rgb(255 255 255 / .09) !important; font-size: 14.5px !important; } html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage .dmain > .tabs > button.on { background: #fff !important; }
+
+html.app-android body #app#app .wx106-seg [data-l="dub"]:disabled { display: none !important; } html.app-android body #app#app .wx106-seg:has([data-l="dub"]:disabled) [data-l="sub"] { pointer-events: none; }
+html.app-android body #app#app .eptools [data-a="dub"]:disabled { display: none !important; }
+
+.qv-reel { height: 262px; margin-top: 4px; } .qv-strip { padding-left: calc(50% - 82px); } .qv-strip img { width: 164px; height: 246px; border-radius: 20px; } .qv-card h3 { margin-top: 10px; font-size: 23px; } .gh .qv-syn { -webkit-line-clamp: 3; margin-top: 10px; } .gh .qv-card .pk-c { margin-top: 14px; }
+
+html.app-android body #app#app #hero #hc > h1 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 32px !important; line-height: 1.08 !important; max-width: 88vw; margin-inline: auto; text-wrap: balance; }
+html.app-android body #app#app #hero #hc > .tlogo { max-height: 128px !important; max-width: 78vw !important; width: auto !important; object-fit: contain; }
+
+/* ==== bell: the count sits on the top edge of the icon, clear of the avatar ==== */
+html.app-android:not(.app-tv) body #hdr#hdr#hdr #hBell#hBell#hBell > .nbadge { top: 2px !important; left: 24px !important; right: auto !important; bottom: auto !important; min-width: 17px !important; height: 17px !important; padding: 0 4px !important; border-radius: 9px !important; display: grid !important; place-items: center; font: 700 10px/1 var(--sf, system-ui) !important; transform: none !important; translate: none !important; margin: 0 !important; box-shadow: 0 0 0 2px #000 !important; } html.app-android:not(.app-tv) body #hdr#hdr#hdr #hBell#hBell#hBell { margin-right: 10px !important; }
+
+/* ==== Inicio: every row swipes ==== */
+@media (max-width: 760px) { html.app-android:not(.app-tv) body #app#app#app > section.sec .rail.rail:not(.wide):not(.xp-feat):not(.xp-tiles) { overflow-x: auto !important; overflow-y: hidden !important; scroll-snap-type: x proximity !important; scrollbar-width: none; touch-action: pan-x pan-y; } html.app-android:not(.app-tv) body #app#app#app > section.sec .rail.rail::-webkit-scrollbar { display: none; } html.app-android:not(.app-tv) body #app#app#app .rail > .pc { touch-action: pan-x pan-y; box-shadow: none !important; } }
+html.app-android body #app#app #hero #hc > :is(.gl-badge, .gl-meta) { min-height: 20px; } html.app-android body #app#app #hero #hc > .gl-badge { animation: none; }
+.cast106-r .sk .cast106-c { background: rgb(255 255 255 / .08); border-radius: 50%; animation: gs-sk 1.1s ease-in-out infinite alternate; }
+/* ==== catalogue cards: the picture whole, the words under it ==== */
+html.app-android:not(.app-tv) body #app#app .xp-grid { gap: 22px 14px !important; }
+html.app-android:not(.app-tv) body #app#app .xpc.xpc { aspect-ratio: auto; display: block; overflow: visible; border-radius: 0; background: none; contain: layout; contain-intrinsic-size: auto 330px; }
+html.app-android:not(.app-tv) body #app#app .xpc.xpc > img { position: relative; inset: auto; display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; border-radius: 18px; background: #18181b; }
+html.app-android:not(.app-tv) body #app#app .xpc.xpc::after { inset: 0 0 auto; height: auto; aspect-ratio: 2 / 3; border-radius: 18px; }
+html.app-android:not(.app-tv) body #app#app .xpc.xpc .xpc-i { position: static; display: grid; grid-template-columns: minmax(0, auto) 1fr; gap: 2px 8px; align-items: baseline; padding: 10px 2px 0; text-align: left; background: none !important; }
+html.app-android:not(.app-tv) body #app#app .xpc.xpc h3 { grid-column: 1 / -1; -webkit-line-clamp: 1; font-size: 15px !important; font-weight: 600 !important; text-shadow: none; color: var(--app-ink, #fff) !important; } html.app-android:not(.app-tv) body #app#app .xpc.xpc small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; color: var(--app-ink-2, rgb(235 235 245 / .56)); } html.app-android:not(.app-tv) body #app#app .xpc.xpc .xpc-m { justify-content: flex-start; font-size: 13px; color: rgb(235 235 245 / .56); } html.app-android:not(.app-tv) body #app#app .xpc.xpc .xpc-m > span:not(.xpc-s) { display: none; } html.app-android:not(.app-tv) body #app#app .xpc.xpc .xpc-s { color: inherit; font-weight: 500; }
+html.app-android:not(.app-tv) body #app#app .xpc.xw { grid-column: 1 / -1; position: relative; } html.app-android:not(.app-tv) body #app#app .xpc.xw > img { aspect-ratio: 16 / 9; border-radius: 24px; } html.app-android:not(.app-tv) body #app#app .xpc.xw::after { aspect-ratio: 16 / 9; border-radius: 24px; background: linear-gradient(180deg, transparent 40%, rgb(0 0 0 / .74)); } html.app-android:not(.app-tv) body #app#app .xpc.xw .xpc-i { display: none; } .xw-t { position: absolute; z-index: 1; left: 20px; right: 64px; bottom: 18px; color: #fff; } .xw-t img { display: block; max-width: 62%; max-height: 76px; object-fit: contain; object-position: left bottom; filter: drop-shadow(0 2px 10px rgb(0 0 0 / .5)); } .xw-t b { font-size: 23px; font-weight: 700; letter-spacing: -.025em; }
+html.app-android:not(.app-tv) body #app#app .xp-feat .xf > img { object-position: 50% 18%; }
+@media (min-width: 600px) {
+  html.app-android:not(.app-tv) body #app#app#app .rail.xp-feat.xp-feat {
+    grid-auto-columns: clamp(146px, 17vw, 220px) !important;
+    gap: 12px !important;
+    padding: 10px 20px 18px !important;
+    scroll-padding-inline: 20px;
+    scroll-snap-type: none !important;
+  }
+  html.app-android:not(.app-tv) body #app .xp-feat .xf {
+    border-radius: 18px !important;
+    scroll-snap-align: none !important;
+    animation: none !important;
+    transform: none !important;
+  }
+  html.app-android:not(.app-tv) body #app#app .xpc.xw { grid-column: span 2; }
+}
+/* ==== player page ==== */
+html.app-android:not(.app-tv) body #app#app#app #watch > div:first-child > .wtitle { order: 1 !important; margin: 18px 0 0 !important; } html.app-android:not(.app-tv) body #app#app#app #watch .wtitle h1 { margin: 4px 0 6px !important; font-size: 24px !important; line-height: 1.16 !important; letter-spacing: -.025em; font-weight: 700 !important; text-wrap: balance; } html.app-android:not(.app-tv) body #app#app#app #watch .wtitle .wt-m { display: block !important; margin: 0 0 8px !important; font-size: 14px !important; color: rgb(235 235 245 / .56) !important; } html.app-android:not(.app-tv) body #app#app#app #watch .wtitle .wt-s { color: rgb(235 235 245 / .8) !important; }
+html.app-android body .gl-wk { display: inline-flex; align-items: center; gap: 5px; color: rgb(235 235 245 / .72) !important; font-size: 15px; font-weight: 550; text-decoration: none; }
+html.app-android:not(.app-tv) body #app#app#app #watch > div:first-child > .wx106 { order: 2 !important; margin-top: 16px !important; } html.app-android:not(.app-tv) body #app#app#app #watch .wx106-legal { display: none !important; }
+html.app-android:not(.app-tv) body #app#app#app #watch > div:first-child > .un41 { order: 5 !important; margin: 18px 0 0 !important; padding: 10px !important; border: 0 !important; border-radius: 22px !important; background: rgb(255 255 255 / .07) !important; gap: 14px !important; } html.app-android:not(.app-tv) body #app#app#app #watch .un41-th, html.app-android:not(.app-tv) body #app#app#app #watch .un41-th > * { width: 128px !important; height: 72px !important; border-radius: 14px !important; object-fit: cover; } html.app-android:not(.app-tv) body #app#app#app #watch .un41-t b { font-size: 16px !important; font-weight: 600 !important; line-height: 1.25 !important; } html.app-android:not(.app-tv) body #app#app#app #watch .un41-t small { font-size: 13px !important; text-transform: none !important; letter-spacing: 0 !important; color: rgb(235 235 245 / .56) !important; } html.app-android:not(.app-tv) body #app#app#app #watch .un41-go { width: 44px !important; height: 44px !important; background: #fff !important; color: #000 !important; border: 0 !important; }
+html.app-android:not(.app-tv) body #app#app#app #watch > div:first-child > .wctrl106 { order: 4 !important; display: flex !important; gap: 8px !important; margin: 16px -16px 0 !important; padding: 0 16px !important; width: auto !important; height: auto !important; overflow-x: auto; scrollbar-width: none; background: none !important; border: 0 !important; } html.app-android:not(.app-tv) body #app#app#app #watch .wctrl106::-webkit-scrollbar { display: none; }
+html.app-android:not(.app-tv) body #app#app#app #watch .wctrl106 :is(#watchPrev, #watchNext) { display: none !important; } html.app-android:not(.app-tv) body #app#app#app #watch .wctrl106 > .wc106:not([hidden]):is(#tAuto, #tSkip, #watchAmbient, #watchLights) { flex: none !important; flex-direction: row !important; align-items: center !important; gap: 8px !important; width: auto !important; min-width: 0 !important; height: 42px !important; padding: 0 16px 0 13px !important; border-radius: 21px !important; border: 0 !important; background: rgb(255 255 255 / .08) !important; color: #fff !important; } html.app-android:not(.app-tv) body #app#app#app #watch .wctrl106 > .wc106 > :is(i, svg) { width: auto !important; height: auto !important; background: none !important; border: 0 !important; box-shadow: none !important; font-size: 18px !important; color: inherit !important; } html.app-android:not(.app-tv) body #app#app#app #watch .wctrl106 > .wc106 > span { display: none !important; } html.app-android:not(.app-tv) body #app#app#app #watch .wctrl106 > .wc106::after { position: static !important; margin: 0 !important; font-size: 14.5px !important; line-height: 1 !important; color: inherit !important; } html.app-android:not(.app-tv) body #app#app#app#app #watch .wctrl106 > .wc106.wc106 { height: 42px !important; min-height: 0 !important; max-height: 42px !important; padding-block: 0 !important; } html.app-android:not(.app-tv) body #app#app#app#app #watch .wctrl106 > .wc106.wc106 > :is(i, svg) { padding: 0 !important; margin: 0 !important; min-width: 0 !important; min-height: 0 !important; } html.app-android:not(.app-tv) body #app#app#app #watch .wctrl106 > .wc106:is(.on, [aria-pressed=true]) { background: #fff !important; color: #000 !important; }
+html.app-android:not(.app-tv) body #app#app#app #watch > div:first-child > .side { order: 6 !important; margin-top: 26px !important; border: 0 !important; padding-top: 0 !important; background: none !important; } html.app-android body #app#app .gl-eh { margin: 0 0 14px; font-size: 22px; font-weight: 700; letter-spacing: -.02em; } html.app-android:not(.app-tv) body #app#app#app #watch > div:first-child > :is(.winfo, .sp35, .sec) { order: 8 !important; } html.app-android body .gl-legal { order: 30; margin: 26px 0 0; font-size: 12.5px; line-height: 1.45; color: rgb(235 235 245 / .4); text-align: center; }
+html.app-android:not(.app-tv) body #app#app#app #watch .eptools { flex-wrap: nowrap !important; overflow-x: auto; height: auto !important; } html.app-android:not(.app-tv) body #app#app#app #watch .eps .ep { border: 0 !important; background: none !important; box-shadow: none !important; padding: 8px 0 !important; border-radius: 18px !important; gap: 14px !important; align-items: start !important; } html.app-android:not(.app-tv) body #app#app#app #watch .eps .ep .th { width: 146px !important; flex: 0 0 146px !important; border-radius: 14px !important; } html.app-android:not(.app-tv) body #app#app#app #watch .eps .ep :is(.fl-canon, .dub, .d) { display: none !important; } html.app-android:not(.app-tv) body #app#app#app #watch .eps .ep.cur { background: rgb(255 255 255 / .08) !important; padding: 8px !important; margin: 0 -8px !important; } html.app-android:not(.app-tv) body #app#app#app #watch .eps .ep h4 { margin-top: 0 !important; font-size: 15.5px !important; font-weight: 600 !important; } html.app-android:not(.app-tv) body #app#app#app #watch .eps .ep p { -webkit-line-clamp: 2 !important; }
+html.app-android:not(.app-tv) body #app#app#app #player .rp.rp-banner:not(.fs):not(.rp-expanded) .rp-title { visibility: hidden !important; } html.app-android:not(.app-tv) body #app#app#app #player .rp.rp-banner .rp-mid .rp-b { border-radius: 50%; background: rgb(20 20 24 / .46) !important; -webkit-backdrop-filter: blur(14px) saturate(1.5); backdrop-filter: blur(14px) saturate(1.5); box-shadow: inset 0 1px 0 rgb(255 255 255 / .26), inset 0 0 0 .5px rgb(255 255 255 / .16); } html.app-android:not(.app-tv) body #app#app#app #player .rp.rp-banner .rp-mid :is(.rp-skb, .rp-skf) { width: 52px !important; height: 52px !important; } html.app-android:not(.app-tv) body #app#app#app #player .rp.rp-banner .rp-mid .rp-pp { width: 70px !important; height: 70px !important; }
+
+/* ==== series page: the title never appears twice (words first, logo after) ==== */
+html.app-android:not(.app-tv) body #app#app#app .dpage #dTitle > h1:only-child { animation: none !important; opacity: 1 !important; } @keyframes gl-late { from { opacity: 0; } }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .gl-acts :is(.bm-al, .bm-mal) { display: none !important; }
+/* ==== player: one glass language ==== */
+html.app-android:not(.app-tv) body .rp .gl-aud { min-width: 44px; font: 700 14px/1 var(--sf, system-ui) !important; letter-spacing: .02em; }
+.gl-audm { position: absolute; z-index: 40; right: 20px; bottom: 84px; width: 270px; padding: 14px 10px 10px; border-radius: 26px; background: rgb(24 25 30 / .78); -webkit-backdrop-filter: blur(26px) saturate(1.6); backdrop-filter: blur(26px) saturate(1.6); box-shadow: inset 0 1px 0 rgb(255 255 255 / .26), inset 0 0 0 .5px rgb(255 255 255 / .16), 0 20px 50px rgb(0 0 0 / .5); color: #fff; animation: gh-tile .24s both; } .gl-audm > b { display: block; padding: 0 12px 8px; font-size: 14px; font-weight: 600; color: rgb(255 255 255 / .6); } html.app-android body .gl-audm button { width: 100%; min-height: 56px; padding: 8px 14px !important; border: 0; border-radius: 18px; background: none; color: #fff; text-align: left; display: block; } .gl-audm button span { display: block; font-size: 16.5px; font-weight: 600; } .gl-audm button small { font-size: 13px; color: rgb(255 255 255 / .6); } html.app-android body .gl-audm button[aria-pressed=true] { background: rgb(255 255 255 / .16); } .gl-audm button:disabled { opacity: .45; } .rp:not(.rp-expanded):not(.fs) .gl-audm { right: 10px; bottom: 62px; width: 240px; }
+html.app-android:not(.app-tv) body .rp.rp-banner .rp-bar :is(.rp-buf, .rp-fill) { border-radius: 4px; } html.app-android:not(.app-tv) body .rp.rp-banner .rp-intro { border-radius: 26px !important; background: rgb(255 255 255 / .92) !important; color: #000 !important; font-weight: 650 !important; }
+@media (orientation: landscape) {
+  html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-dock { padding-bottom: 6px; }
+  html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-title { visibility: visible !important; padding-right: 380px; } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-title b { font-size: 21px !important; line-height: 1.2 !important; letter-spacing: -.02em; font-weight: 700 !important; } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-title small { font-size: 14px !important; color: rgb(255 255 255 / .72) !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-actions { position: absolute !important; right: 0 !important; left: auto !important; top: -14px !important; bottom: auto !important; width: auto !important; height: 52px !important; padding: 0 6px !important; gap: 0 !important; display: flex !important; align-items: center; border-radius: 26px; background: linear-gradient(180deg, rgb(255 255 255 / .2), rgb(255 255 255 / .06) 50%, rgb(255 255 255 / .12)), rgb(14 16 22 / .4); -webkit-backdrop-filter: blur(16px) saturate(1.6); backdrop-filter: blur(16px) saturate(1.6); box-shadow: inset 0 1.2px .5px rgb(255 255 255 / .5), inset 0 -1px .5px rgb(255 255 255 / .2), 0 10px 30px rgb(0 0 0 / .35); } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-actions > * { position: static !important; margin: 0 !important; background: none !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-banner-links { position: absolute !important; left: 50% !important; right: auto !important; top: 58px !important; bottom: auto !important; width: auto !important; translate: -50% 0; height: 34px !important; display: flex !important; gap: 8px; align-items: center; } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-banner-links > button { height: 34px !important; min-height: 0 !important; padding: 0 14px !important; border-radius: 17px !important; background: rgb(255 255 255 / .13) !important; font-size: 14px !important; } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-banner-links .rp-info { width: 34px !important; padding: 0 !important; display: grid !important; place-items: center; }
+  html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-dock { min-height: 0 !important; height: 92px !important; top: auto !important; bottom: 12px !important; position: absolute !important; left: 26px; right: 26px; } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-intro { bottom: 132px !important; right: 26px !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-mid { top: 50% !important; bottom: auto !important; translate: 0 -54%; gap: 46px !important; } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-mid .rp-pp { width: 84px !important; height: 84px !important; } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-mid :is(.rp-skb, .rp-skf) { width: 62px !important; height: 62px !important; }
+}
+/* ==== profile: the gear in the middle of its button ==== */
+html.app-android body #app#app .profile :is(a, button)[href="#/settings"], html.app-android body #app#app a.ib[href="#/settings"], html.app-android body #app#app a[href="#/settings"]:has(> :is(svg, i):only-child) { display: inline-grid !important; place-items: center !important; padding: 0 !important; line-height: 1 !important; } html.app-android body #app#app a[href="#/settings"]:has(> :is(svg, i):only-child) > * { margin: 0 !important; position: static !important; transform: none !important; display: block; }
+
+html.app-android body #app#app#app .pr-act.icon { position: relative !important; display: inline-grid !important; place-items: center !important; padding: 0 !important; line-height: 0 !important; } html.app-android body #app#app#app .pr-act.icon > svg { position: absolute !important; inset: 0 !important; margin: auto !important; width: 21px; height: 21px; transform: none !important; translate: none !important; }
+/* ==== Explorar: one thing at a time (search, the carousel, one row of choices, the catalogue) ==== */
+html.app-android:not(.app-tv) body #app#app#app .gl-explore > :is(.xp-tiles-s) { display: none !important; } html.app-android:not(.app-tv) body #app#app#app .gl-explore > .xp-quick { display: flex !important; justify-content: flex-start; padding-inline: 16px !important; margin: 2px 0 10px !important; } html.app-android:not(.app-tv) body #app#app#app .gl-explore > .xp-quick > :not(.xq-p):not([data-mix]):not([data-g4k]):not([data-gh]) { display: none !important; }
+/* ==== Calendario ==== */
+html.app-android:not(.app-tv) body #app#app#app .c61-live, html.app-android:not(.app-tv) body #app#app#app .c61-ttl p { display: none !important; } html.app-android:not(.app-tv) body #app#app#app .c61 .c61-ttl h1 { font-size: 36px !important; letter-spacing: -.03em; margin: 6px 0 14px !important; }
+html.app-android:not(.app-tv) body #app#app#app .c61-body a { border: 0 !important; box-shadow: none !important; background: none !important; border-radius: 20px !important; } html.app-android:not(.app-tv) body #app#app#app .c61-body a:active { background: rgb(255 255 255 / .06) !important; } html.app-android:not(.app-tv) body #app#app#app .c61-body a img { border-radius: 14px !important; }
+
+@media (orientation: landscape) { html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-title b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-dock > .rp-actions { top: -8px !important; } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded.ui .rp-subs { bottom: 150px !important; } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .gl-audm { bottom: 122px; right: 26px; } }
+
+html.app-android:not(.app-tv) body #app#app#app#app#app #player .rp-actions.gl-cap { padding: 0 6px !important; gap: 0 !important; display: flex !important; align-items: center; border-radius: 26px !important; background: linear-gradient(180deg, rgb(255 255 255 / .2), rgb(255 255 255 / .06) 50%, rgb(255 255 255 / .12)), rgb(14 16 22 / .4) !important; -webkit-backdrop-filter: blur(16px) saturate(1.6); backdrop-filter: blur(16px) saturate(1.6); box-shadow: inset 0 1.2px .5px rgb(255 255 255 / .5), inset 0 -1px .5px rgb(255 255 255 / .2), 0 10px 30px rgb(0 0 0 / .35) !important; }
+
+html.app-android:not(.app-tv) body #app .rp .rp-bot { transform: none; } @media (orientation: landscape) { html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .rp-intro { bottom: 152px !important; } html.app-android:not(.app-tv) body #app#app#app#app #player .rp.rp-banner.rp-expanded .gl-audm { bottom: 148px !important; } }
+
+/* ==== lettering on pictures ==== */
+.gl-tl { display: block; max-width: 72%; max-height: 64px; object-fit: contain; object-position: left bottom; filter: drop-shadow(0 2px 10px rgb(0 0 0 / .55)); animation: gs-fade .3s both; } .gl-tl.sq { max-height: 84px; } @keyframes gs-fade { from { opacity: 0; } } html.app-android:not(.app-tv) body #app#app .xp-feat .xf-t .gl-tl { max-width: 86%; max-height: 96px; margin: 0 auto; object-position: center bottom; } html.app-android:not(.app-tv) body #app#app .rail.wide > .lc .gl-tl { max-width: 64%; max-height: 54px; margin-bottom: 6px; }
+/* ==== Inicio ==== */
+html.app-android:not(.app-tv) body #app#app#app > .sec .sh h2 { font-size: 22px !important; font-weight: 700 !important; letter-spacing: -.025em !important; } html.app-android:not(.app-tv) body #app#app#app > .sec { margin-top: 0 !important; padding-top: 14px !important; }
+html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc { aspect-ratio: auto !important; height: auto !important; overflow: visible !important; border-radius: 0 !important; background: none !important; } html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc > img { position: relative !important; inset: auto !important; display: block; width: 100% !important; height: auto !important; aspect-ratio: 2 / 3 !important; border-radius: 18px !important; object-fit: cover; box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .14); }
+html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc::before, html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc::after { display: none !important; } html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc .info { position: static !important; padding: 10px 2px 0 !important; background: none !important; text-align: left !important; display: block !important; } html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc h3 { min-height: 0 !important; -webkit-line-clamp: 1 !important; font-size: 15px !important; font-weight: 600 !important; text-align: left !important; text-shadow: none !important; } html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc .meta { justify-content: flex-start !important; gap: 8px !important; margin-top: 2px; font-size: 13px !important; color: rgb(235 235 245 / .56) !important; } html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc .meta > :not(:first-child):not(.sc94) { display: none !important; } html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc .meta .sc94 { color: inherit !important; background: none !important; }
+html.app-android:not(.app-tv) body #app#app#app > .hr-top .rail { grid-auto-columns: 62vw !important; gap: 0 !important; } html.app-android:not(.app-tv) body #app#app#app > .hr-top .rail > .pc { position: relative; padding-left: 19vw !important; } html.app-android:not(.app-tv) body #app#app#app > .hr-top .rail > .pc .k-rank { display: none !important; } .hr-n { position: absolute; z-index: 0; left: 0; width: 26vw; bottom: 34px; text-align: right; font: 800 34vw/.78 var(--sf, system-ui); letter-spacing: -.09em; font-style: normal; color: #000; -webkit-text-stroke: 2px rgb(255 255 255 / .5); pointer-events: none; } html.app-android:not(.app-tv) body #app#app#app > .hr-top .rail > .pc > :is(img, .info, .pc-top) { z-index: 1; } html.app-android:not(.app-tv) body #app#app#app > .hr-top .rail > .pc .pc-top { left: 21vw !important; }
+html.app-android:not(.app-tv) body #app#app#app > .hr-pick .rail { grid-auto-columns: calc(100vw - 56px) !important; gap: 14px !important; scroll-snap-type: x mandatory !important; } html.app-android:not(.app-tv) body #app#app#app > .hr-pick .rail > .pc { aspect-ratio: 16 / 11 !important; border-radius: 28px !important; overflow: hidden !important; scroll-snap-align: center; width: auto !important; max-width: none !important; } html.app-android:not(.app-tv) body #app#app#app > .hr-pick .rail > .pc > img { width: 100% !important; height: 100% !important; object-fit: cover; object-position: 50% 25%; } html.app-android:not(.app-tv) body #app#app#app > .hr-pick .rail > .pc .info { display: none !important; } html.app-android:not(.app-tv) body #app#app#app > .hr-pick .rail > .pc::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(180deg, transparent 42%, rgb(0 0 0 / .78)); box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .18); } .hr-t { position: absolute; z-index: 2; left: 22px; right: 22px; bottom: 20px; color: #fff; text-align: left; } .hr-t b { display: block; font-size: 24px; line-height: 1.1; font-weight: 700; letter-spacing: -.025em; }  .hr-t .gl-tl { max-height: 78px; } .hr-t small { display: block; margin-top: 9px; font-size: 14px; color: rgb(255 255 255 / .84); } html.app-android body .hr-sh { display: inline-flex !important; align-items: center; gap: 8px; min-height: 38px; padding: 0 15px !important; border: 0; border-radius: 19px; background: rgb(255 255 255 / .1) !important; color: #fff !important; font-size: 14px !important; font-weight: 550; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app > .hr-gen .gchips { display: grid !important; grid-auto-flow: column !important; grid-template-rows: repeat(2, 84px) !important; grid-auto-columns: 46vw !important; gap: 10px !important; } html.app-android:not(.app-tv) body #app#app#app#app#app#app > .hr-gen .gchips > a { position: relative; height: auto !important; width: auto !important; border-radius: 20px !important; overflow: hidden; background: #1c1c20 !important; padding: 0 !important; border: 0 !important; } .hr-gen .gchips > a img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 24%; animation: gs-fade .35s both; } html.app-android:not(.app-tv) body #app#app#app#app#app#app > .hr-gen .gchips > a::after { content: "" !important; position: absolute !important; inset: 0 !important; width: auto !important; height: auto !important; background: linear-gradient(transparent 20%, rgb(0 0 0 / .76)) !important; } html.app-android:not(.app-tv) body #app#app#app#app#app#app > .hr-gen .gchips > a::before { display: none !important; } html.app-android:not(.app-tv) body #app#app#app#app#app#app > .hr-gen .gchips > a > .hr-g { display: block !important; width: auto !important; position: absolute; z-index: 1; left: 14px; bottom: 11px; font-size: 16px; font-weight: 650; color: #fff; }
+html.app-android:not(.app-tv) body #app#app#app > .hr-com .comments { padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; } html.app-android:not(.app-tv) body #app#app#app > .hr-com .comments > article:nth-of-type(n+4) { display: none !important; } html.app-android:not(.app-tv) body #app#app#app > .hr-com .comments > article { margin-bottom: 10px; padding: 16px !important; border: 0 !important; border-radius: 22px; background: rgb(255 255 255 / .06); }
+
+.gl-gone { display: none !important; }
+html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail { align-items: start !important; padding-bottom: 6px !important; } html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc .meta { display: flex !important; flex-wrap: nowrap !important; align-items: center; height: auto !important; min-height: 18px; white-space: nowrap; } html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc .meta > * { width: auto !important; flex: none !important; margin: 0 !important; text-align: left !important; } html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc .lg74 { display: none !important; } html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc .sc94::before { content: "" !important; }
+.hr-n.two { letter-spacing: -.14em; font-size: 27vw; left: -2vw; }
+
+html.app-android:not(.app-tv) body #app#app#app#app#app#app > .hr-gen .gchips > a { position: relative !important; display: block !important; min-width: 0 !important; min-height: 0 !important; max-width: none !important; max-height: none !important; inset: auto !important; overflow: hidden !important; } html.app-android:not(.app-tv) body #app#app#app#app#app#app > .hr-gen .gchips > a > .hr-g { position: absolute !important; z-index: 3 !important; left: 14px !important; bottom: 11px !important; display: block !important; opacity: 1 !important; visibility: visible !important; font: 650 16px/1.2 var(--sf, system-ui) !important; color: #fff !important; } html.app-android:not(.app-tv) body #app#app#app#app#app#app > .hr-gen .gchips { overflow-x: auto !important; overflow-y: hidden !important; height: 178px !important; scrollbar-width: none; }
+html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc { border: 0 !important; outline: 0 !important; box-shadow: none !important; } html.app-android:not(.app-tv) body #app#app#app > .hr-top .rail > .pc { padding-left: 23vw !important; } .hr-n { width: 27vw; color: rgb(255 255 255 / .1); -webkit-text-stroke: 2px rgb(255 255 255 / .72); }
+html.app-android:not(.app-tv) body #app#app#app > .hr-top .rail { grid-auto-columns: 66vw !important; }
+
+html.app-android:not(.app-tv) body #app#app#app#app img.gl-tl { position: static !important; inset: auto !important; width: auto !important; height: auto !important; min-width: 0 !important; min-height: 0 !important; aspect-ratio: auto !important; object-fit: contain !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; mix-blend-mode: normal; } html.app-android body img.gl-tl.wh { filter: brightness(0) invert(1) drop-shadow(0 2px 8px rgb(0 0 0 / .4)) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app > .hr-gen .gchips > a { aspect-ratio: auto !important; height: 84px !important; border-radius: 20px !important; }
+
+html.app-android:not(.app-tv) body #app#app#app > .hr-pick .rail > .pc > .hr-t { inset: 0 !important; padding: 22px; display: flex !important; flex-direction: column; justify-content: flex-end; background: linear-gradient(180deg, transparent 36%, rgb(0 0 0 / .82)); border-radius: inherit; }
+
+html.app-android body #app#app#app > .sec.hr-pick:not(:has(.pc)), html.app-android body #app#app#app > .sec.hr-row:not(:has(.pc)) { display: none !important; }
+
+/* the same order everywhere: star, score, genre */
+html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc .meta > .sc94 { order: -1; display: inline-flex !important; flex-direction: row-reverse; align-items: center; gap: 4px; }
+
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > a > span { font-size: 10px !important; letter-spacing: -.03em !important; }
+
+/* ---- 2.2.5 ---- */
+/* every page title is the same size, weight and place */
+html.app-android:not(.app-tv) body #app#app#app :is(.xp-h, .gc-hd, .st105-h, .c61-ttl, .lx-hl, .ph, .wrap.page) > h1, html.app-android:not(.app-tv) body #app#app#app .wrap.page > h1 { font-size: 34px !important; font-weight: 700 !important; letter-spacing: -.03em !important; line-height: 1.1 !important; }
+/* the tab of the open page is blue, Comunidad too */
+html.app-android:not(.app-tv):is([data-r105="social"], [data-r105="community"]) body #tabbar#tabbar#tabbar.tabbar.nb102 > a[href="#/community"]:not(.nb102-off), html.app-android:not(.app-tv):is([data-r105="social"], [data-r105="community"]) body #tabbar#tabbar#tabbar.tabbar.nb102 > a[href="#/social"]:not(.nb102-off) { color: var(--app-brand) !important; } html.app-android:not(.app-tv):is([data-r105="social"], [data-r105="community"]) body #tabbar#tabbar#tabbar.tabbar.nb102 > a:is([href="#/community"], [href="#/social"]) :is(i, span) { color: inherit !important; }
+/* one floating bar at a time: the play bar takes the place of the tabs */
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar { transition: translate .38s cubic-bezier(.2, .9, .3, 1), visibility .38s; }
+html.app-android.pb-on:not(.app-tv) body #tabbar#tabbar#tabbar#tabbar.tabbar { translate: 0 140px !important; visibility: hidden !important; } html.app-android:not(.app-tv) body .gh-pb { bottom: 22px !important; }
+/* an episode with a one-line name has no hole under it */
+html.app-android:not(.app-tv) body #app#app :is(.ep, .eprow, [class*=ep1]) h4 { min-height: 0 !important; }
+/* shows whose lettering is not in this language: a proper title, not a caption */
+html.app-android:not(.app-tv) body #app#app#app #dTitle h1 { font-size: clamp(30px, 9vw, 40px) !important; font-weight: 750 !important; letter-spacing: -.035em !important; line-height: 1.05 !important; text-wrap: balance; }
+html.app-android:not(.app-tv) body #app#app a.lx .gl-tl { max-height: 58px !important; max-width: 62% !important; margin-bottom: 6px; }
+/* help */
+.hp-l { margin-top: 18px; border-radius: 24px; background: #1c1c1e; overflow: hidden; } .hp-l details + details { border-top: 1px solid rgb(255 255 255 / .09); } .hp-l summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 60px; padding: 14px 18px; font-size: 17px; font-weight: 600; line-height: 1.3; list-style: none; } .hp-l summary::-webkit-details-marker { display: none; } .hp-l summary::after { content: ""; flex: none; width: 9px; height: 9px; border: solid rgb(255 255 255 / .5); border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-2px, -2px); transition: transform .25s; } .hp-l details[open] summary::after { transform: rotate(-135deg) translate(-3px, -3px); } .hp-l p { margin: -4px 0 0 !important; padding: 0 18px 18px; font-size: 16px !important; line-height: 1.5; color: rgb(235 235 245 / .68) !important; }
+/* stats */
+.st-none > :not(.st105-h, .qt-e) { display: none !important; } .qt-e { display: grid; justify-items: center; gap: 8px; padding: 90px 24px; text-align: center; } .qt-e svg { width: 74px; height: 74px; padding: 20px; border-radius: 50%; background: #1c1c1e; margin-bottom: 10px; } .qt-e h2 { margin: 0; font-size: 22px; letter-spacing: -.02em; } .qt-e p { margin: 0; color: rgb(235 235 245 / .6); font-size: 16px; line-height: 1.45; max-width: 300px; } .qt-e a { margin-top: 14px; min-height: 48px; padding: 0 26px; display: inline-flex; align-items: center; border-radius: 24px; background: #fff; color: #000 !important; font-weight: 650; }
+html.app-android:not(.app-tv) body #app#app .st105-big { background: none !important; border: 0 !important; box-shadow: none !important; padding: 10px 0 18px !important; } html.app-android:not(.app-tv) body #app#app .st105-big b { font-size: 76px !important; letter-spacing: -.05em; line-height: 1 !important; } html.app-android:not(.app-tv) body #app#app :is(.st105-c, .st105-card) { background: #1c1c1e !important; border: 0 !important; box-shadow: none !important; border-radius: 22px !important; } html.app-android:not(.app-tv) body #app#app .st105-bars i { border-radius: 4px 4px 0 0; }
+[data-why] { position: relative; } [data-why]::after { content: attr(data-why); position: absolute; inset: 0; display: flex; align-items: center; filter: none; color: rgb(235 235 245 / .75); font-size: 15px; }
+
+/* the artwork runs under the status bar; words never do */
+html.app-android:not(.app-tv) body #app#app#app > :is(.gl-explore, .gl-lib, .gcm, .sp-page, .shero, .wrap.page):not(:has(.dpage)):not(:has(> .watch)) { padding-top: calc(80px + var(--sat, env(safe-area-inset-top, 0px))) !important; }
+.gl-sb { position: fixed; z-index: 2019; top: 0; left: 0; right: 0; height: calc(var(--sat, env(safe-area-inset-top, 0px)) + 14px); pointer-events: none; background: linear-gradient(rgb(0 0 0 / .62), rgb(0 0 0 / .38) 55%, transparent); }
+html.app-android:not(.app-tv) body #app#app .xpc small { white-space: pre; }
+
+/* search fills the screen: field on top, one line of facts under each name */
+html.app-android:not(.app-tv) body .pal.pal.pal { z-index: 2100 !important; align-items: stretch !important; padding: 0 !important; background: #000 !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; } html.app-android:not(.app-tv) body .pal.pal.pal .pal-box { margin: 0 !important; height: 100% !important; max-height: none !important; border: 0 !important; border-radius: 0 !important; background: #000 !important; box-shadow: none !important; padding-top: calc(var(--sat, env(safe-area-inset-top, 0px)) + 10px) !important; display: flex !important; flex-direction: column; } html.app-android:not(.app-tv) body .pal.pal .pal-box::before { display: none !important; }
+html.app-android:not(.app-tv) body .pal.pal.pal .pal-in { flex: none; position: relative; height: 48px !important; margin: 0 16px 8px !important; padding: 0 !important; border: 0 !important; display: flex !important; gap: 12px !important; align-items: center; } html.app-android:not(.app-tv) body .pal.pal.pal .pal-in > svg { position: absolute; left: 14px; width: 20px !important; height: 20px !important; opacity: .6; } html.app-android:not(.app-tv) body .pal.pal.pal .pal-in input { flex: 1; min-width: 0; height: 46px !important; padding: 0 14px 0 44px !important; border-radius: 16px !important; background: #1c1c1e !important; font-size: 18px !important; } .pal-x { flex: none; min-height: 46px; border: 0; background: none; color: var(--app-brand, #4da3ff); font: 500 17px/1 inherit; font-family: inherit; padding: 0 2px; }
+html.app-android:not(.app-tv) body .pal.pal.pal .pal-body { flex: 1; max-height: none !important; overflow-y: auto; padding: 6px 16px 90px !important; } html.app-android:not(.app-tv) body .pal.pal.pal .pal-k { padding: 14px 0 8px !important; font-size: 22px !important; font-weight: 700 !important; letter-spacing: -.02em !important; text-transform: none !important; color: #fff !important; }
+html.app-android:not(.app-tv) body .pal.pal.pal .pal-r { min-height: 92px; padding: 8px 0 !important; gap: 14px !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; } html.app-android:not(.app-tv) body .pal.pal.pal .pal-r > img { width: 54px !important; height: 76px !important; border-radius: 12px !important; filter: none !important; object-fit: cover; } html.app-android:not(.app-tv) body .pal.pal.pal .pal-r > div { flex: 1; min-width: 0; } html.app-android:not(.app-tv) body .pal.pal.pal .pal-r b { font-size: 17px !important; font-weight: 600; line-height: 1.25 !important; white-space: normal !important; display: -webkit-box !important; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } html.app-android:not(.app-tv) body .pal.pal.pal .pal-r small { margin-top: 4px; font-size: 14.5px !important; color: rgb(235 235 245 / .6) !important; }
+html.app-android:not(.app-tv) body .pal.pal.pal .pal-r :is(.pal-dub), html.app-android:not(.app-tv) body .pal.pal.pal .pal-r > .k-score { display: none !important; } html.app-android:not(.app-tv) body .pal.pal.pal .pal-play { flex: none; width: 44px !important; height: 44px !important; border-radius: 50% !important; background: #1c1c1e !important; color: #fff !important; }
+/* settings, downloads */
+html.app-android:not(.app-tv) body #app#app#app > .gl-set { padding-top: calc(80px + var(--sat, env(safe-area-inset-top, 0px))) !important; }
+html.app-android:not(.app-tv) body #app#app .dl107-page :is(.dl107-empty, [class*=empty]) { background: none !important; border: 0 !important; box-shadow: none !important; padding: 70px 24px !important; }
+/* novedades: the name of the page is the name of the tab */
+html.app-android:not(.app-tv) body #app#app .lx-hl > :not(h1) { display: none !important; }
+/* lettering needs a darker floor */
+/* the ten: closer together */
+html.app-android:not(.app-tv) body #app#app#app > .hr-top .rail > .pc { margin-left: -14px !important; } html.app-android:not(.app-tv) body #app#app#app > .hr-top .rail > .pc:first-of-type { margin-left: -30px !important; }
+.gl-sb { background: linear-gradient(rgb(0 0 0 / .8), rgb(0 0 0 / .5) 60%, transparent) !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > a.on:not(.nb102-off) { color: var(--app-brand) !important; }
+html.app-android:not(.app-tv)[data-r105="watch"] body #tabbar#tabbar#tabbar#tabbar.tabbar { translate: 0 140px !important; visibility: hidden !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app img.edge { filter: drop-shadow(0 0 1px rgb(255 255 255 / .95)) drop-shadow(0 0 1.5px rgb(255 255 255 / .8)) !important; }
+html.app-android:not(.app-tv) body #hdr#hdr#hdr .tb68-search { display: none !important; }
+
+/* ==== light mode: the same app without the costly effects ==== */
+html.gl-lite body *:not(#a#b#c#d#e#f), html.gl-lite body *:not(#a#b#c#d#e#f)::before, html.gl-lite body *:not(#a#b#c#d#e#f)::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; text-shadow: none !important; will-change: auto !important; }
+html.gl-lite body :is(.pc, .xpc, .lc, .lx, .ep, .sec, .gl-card, .card, .btn, img):not(#a#b#c#d#e#f) { box-shadow: none !important; }
+html.gl-lite body :is(.pc, .xpc, .lc, .lx, .xf) img:not(.gl-tl):not(.tlogo):not(#a#b#c#d#e#f) { filter: none !important; transition: none !important; }
+html.gl-lite body img.gl-tl:not(.wh):not(.edge):not(#a#b#c#d#e#f) { filter: none !important; animation: none !important; }
+html.gl-lite body #tabbar#tabbar.tabbar:not(#a#b#c#d#e#f)::before { background: #161618 !important; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .1) !important; }
+html.gl-lite body #tabbar [data-r=search]:not(#a#b#c#d#e#f) { background: #161618 !important; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .1) !important; } html.gl-lite body :is(.gh-pb, .pc button:not(.on), .xpc-b:not(.on)):not(#a#b#c#d#e#f) { background-color: #1c1c1e !important; }
+html.gl-lite body :is(.hero, .hero *, .gs-cols > div, .gs-film img, .xf, .xf *):not(.gs-load):not(.ctl i):not(#a#b#c#d#e#f) { animation-iteration-count: 1 !important; }
+html.gl-lite body .gs .gs-film img:not(#a#b#c#d#e#f) { scale: 1 !important; transition: opacity .5s !important; } html.gl-lite body .gs-cols > div:not(#a#b#c#d#e#f) { animation: none !important; }
+html.gl-lite body #app#app > .sec:nth-of-type(n+4):not(#a#b#c#d#e#f) { content-visibility: auto; contain-intrinsic-size: auto 380px; } html.gl-lite body #app#app :is(.xp-grid > .xpc, a.lx):not(#a#b#c#d#e#f) { content-visibility: auto; contain-intrinsic-size: auto 300px; }
+html.gl-lite body :is(.gl-sb):not(#a#b#c#d#e#f) { background: rgb(0 0 0 / .55) !important; height: var(--sat, env(safe-area-inset-top, 0px)) !important; }
+html.gl-lite body #dArt:not(#a#b#c#d#e#f) { animation: none !important; -webkit-mask: none !important; mask: none !important; } html.gl-lite body #dArt:not(#a#b#c#d#e#f)::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 40%, #000 96%); } html.gl-lite body .syn:not(#a#b#c#d#e#f) { -webkit-mask: none !important; mask: none !important; } html.gl-lite body .tlogo:not(#a#b#c#d#e#f) { filter: none !important; }
+html.gl-lite body #app#app .dpage :is(.ep, .eprow, .epl > *, [class*=eplist] > *, .eps > *):not(#a#b#c#d#e#f) { content-visibility: auto; contain-intrinsic-size: auto 104px; }
+html.gl-lite body #hdr#hdr#hdr:not(#a#b#c#d#e#f)::before { -webkit-mask: none !important; mask: none !important; }
+
+/* ==== 2.3 ==== */
+html body #app .ep-wait, html body .wtitle .ep-wait { color: transparent !important; border-radius: 8px; background: linear-gradient(100deg, #1c1c1e 30%, #2c2c30 50%, #1c1c1e 70%) 0 0 / 220% 100% !important; animation: gl-sh 1.3s linear infinite; min-width: 62%; width: fit-content; } @keyframes gl-sh { to { background-position: -220% 0; } }
+
+/* ---- player ---- */
+html.app-android:not(.app-tv) body #app#app#app#app .rp, html.app-android:not(.app-tv) body #app#app#app#app .rp *, html.app-android:not(.app-tv) body #app#app#app#app .rp *::before, html.app-android:not(.app-tv) body #app#app#app#app .rp *::after { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; } /* blur over a video surface tears the picture */
+.rp-held { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; z-index: 1; pointer-events: none; transition: opacity .15s; } .rp-held.off { opacity: 0; }
+html.app-android body #app#app#app .rpl.playback-card { background: #000 !important; overflow: hidden; } html.app-android body #app#app#app .rpl .playback-art { opacity: .55 !important; filter: none !important; animation: rpl-drift 14s ease-out both; } @keyframes rpl-drift { from { transform: scale(1.02); } to { transform: scale(1.12); } } html.app-android body #app#app#app .rpl .playback-shade { background: radial-gradient(90% 90% at 50% 45%, rgb(0 0 0 / .25), rgb(0 0 0 / .78)) !important; }
+.rpl-mark { position: absolute; z-index: 2; left: 50%; top: 44%; width: clamp(84px, 24%, 132px); translate: -50% -50%; } .rpl-mark svg { width: 100%; height: auto; display: block; } .rpl-mark > span { display: block; opacity: .24; } .rpl-mark > .f { position: absolute; inset: 0; opacity: 1; animation: rpl-fill 7s cubic-bezier(.12, .7, .2, 1) both; } @keyframes rpl-fill { from { clip-path: inset(-2% 100% -2% -2%); } to { clip-path: inset(-2% 10% -2% -2%); } }
+html.app-android body #app#app#app .rpl:not(.playback-error) .playback-copy { position: absolute !important; inset: auto 16px 12px !important; padding: 0 !important; text-align: center !important; display: block !important; max-width: none !important; } html.app-android body #app#app#app .rpl:not(.playback-error) .playback-title { display: none !important; } html.app-android body #app#app#app .rpl:not(.playback-error) .playback-episode { margin: 0 !important; font-size: 15px !important; font-weight: 600 !important; color: #fff !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } html.app-android body #app#app#app .rpl:not(.playback-error) .playback-status { margin: 3px 0 0 !important; font-size: 13px !important; font-weight: 400 !important; color: rgb(255 255 255 / .6) !important; }
+/* Use the center play control's space while video buffers. */
+html.app-android:not(.app-tv) body #app#app#app#app .rp .rp-spin.playback-rebuffer {
+  inset: 50% auto auto 50% !important;
+  width: 28px !important;
+  height: 28px !important;
+  margin: -14px 0 0 -14px !important;
+  transform: none;
+  border-width: 2px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app .rp.ui .rp-spin.playback-rebuffer {
+  top: clamp(22px, 50%, calc(100% - 107px)) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app .rp .rp-spin.playback-rebuffer:has(.rp-wait-mark) {
+  width: 54px !important;
+  height: 32px !important;
+  margin: -16px 0 0 -27px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  animation: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app .rp .rp-spin.playback-rebuffer > .rp-wait-mark {
+  display: grid !important;
+  place-items: center;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 1px 6px #000a);
+}
+.rp-wait-mark > span { display: grid; place-items: center; width: 100%; height: 100%; opacity: .6; }
+.rp-wait-mark svg { display: block; width: 100%; max-height: 32px; }
+.rp-wait-mark > .f {
+  position: absolute; inset: 0; opacity: 1;
+  mask: linear-gradient(100deg, transparent 32%, #000 50%, transparent 68%) 150% 0 / 260% 100%;
+  animation: rp-buffer-sweep 1.15s linear infinite;
+}
+@keyframes rp-buffer-sweep { to { mask-position: -80% 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .rp-wait-mark > .f { animation: none; mask: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.app-android:not(.app-tv) body #app#app#app#app .rp .rp-spin.playback-rebuffer {
+    animation: none !important;
+  }
+}
+html.app-android:not(.app-tv) body #app#app#app#app .rp.wait .rp-mid .rp-pp { opacity: 0 !important; }
+.xp-more { display: flex; justify-content: center; gap: 7px; padding: 22px 0; } .xp-more i { width: 8px; height: 8px; border-radius: 50%; background: rgb(255 255 255 / .5); animation: xp-more 1s ease-in-out infinite; } .xp-more i:nth-child(2) { animation-delay: .15s; } .xp-more i:nth-child(3) { animation-delay: .3s; } @keyframes xp-more { 50% { translate: 0 -6px; opacity: 1; } }
+
+/* Watch controls: the original pill row, now a real swipe row. Four pills never fit a phone line, and the last
+   one used to sit cut off with no way to reach it: the row scrolls sideways (touch), bleeds to the screen edge
+   so the cut reads as "more", fades at the right while more is hidden, and snaps pill by pill. */
+html.app-android:not(.app-tv) body #app#app#app#app #watch .wctrl106.wctrl106 { display: flex !important; flex-wrap: nowrap !important; overflow-x: auto !important; overflow-y: hidden !important; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: none; touch-action: pan-x pan-y; margin-inline: -16px !important; padding-inline: 16px !important; scroll-padding-inline: 16px; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); }
+html.app-android:not(.app-tv) body #app#app#app#app #watch .wctrl106.wctrl106.at-end { -webkit-mask-image: none; mask-image: none; }
+html.app-android:not(.app-tv) body #app#app#app#app #watch .wctrl106.wctrl106::-webkit-scrollbar { display: none; }
+html.app-android:not(.app-tv) body #app#app#app#app #watch .wctrl106.wctrl106 > .wc106.wc106 { flex: 0 0 auto !important; scroll-snap-align: start; }
+html.app-android:not(.app-tv) body #app#app#app#app #watch .wctrl106.wctrl106::after { content: ""; flex: 0 0 4px; }
+
+/* Up next: the next episode's still fills the card, the title over a soft dark fade, the play disc on the right */
+html.app-android:not(.app-tv) body #app#app#app#app .watch a.un41.un41 { position: relative !important; display: flex !important; align-items: flex-end !important; gap: 12px !important; min-height: 112px !important; padding: 14px 14px 14px 16px !important; border: 0 !important; border-radius: 20px !important; overflow: hidden !important; isolation: isolate; background: #111 !important; box-shadow: 0 0 0 .5px rgb(255 255 255 / .14) inset !important; }
+html.app-android:not(.app-tv) body #app#app#app#app .watch a.un41.un41 > .un41-th { position: absolute !important; inset: 0 !important; width: auto !important; height: auto !important; margin: 0 !important; border-radius: 0 !important; z-index: -1; }
+html.app-android:not(.app-tv) body #app#app#app#app .watch a.un41.un41 > .un41-th img { width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: 50% 35%; border-radius: 0 !important; transition: scale .5s cubic-bezier(.2,.8,.2,1); }
+html.app-android:not(.app-tv) body #app#app#app#app .watch a.un41.un41 > .un41-th > i { display: none !important; }
+html.app-android:not(.app-tv) body #app#app#app#app .watch a.un41.un41 > .un41-th::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(0 0 0 / .86), rgb(0 0 0 / .55) 55%, rgb(0 0 0 / .15)), linear-gradient(0deg, rgb(0 0 0 / .5), transparent 60%); }
+html.app-android:not(.app-tv) body #app#app#app#app .watch a.un41.un41 > .un41-t { flex: 1 1 auto; min-width: 0; }
+html.app-android:not(.app-tv) body #app#app#app#app .watch a.un41.un41 > .un41-t small { display: block; color: rgb(255 255 255 / .72) !important; font-size: 12.5px !important; font-weight: 500; letter-spacing: .01em; margin-bottom: 4px; }
+html.app-android:not(.app-tv) body #app#app#app#app .watch a.un41.un41 > .un41-t b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: #fff !important; font-size: 17px !important; line-height: 1.25 !important; font-weight: 650 !important; text-shadow: 0 1px 8px rgb(0 0 0 / .6); }
+html.app-android:not(.app-tv) body #app#app#app#app .watch a.un41.un41 > .un41-go { flex: 0 0 48px !important; width: 48px !important; height: 48px !important; align-self: center; }
+html.app-android:not(.app-tv) body #app#app#app#app .watch a.un41.un41:active > .un41-th img { scale: 1.03; }
+/* community spoilers: the text is hidden behind one clean label until tapped, then the label goes */
+html.app-android body #rCom :is(.txt.spoil, .spoiler):not(.show)[data-why] { color: transparent !important; text-shadow: none !important; filter: none !important; background: rgb(120 120 128 / .16); border-radius: 12px; padding: 10px 14px; cursor: pointer; user-select: none; }
+html.app-android body #rCom :is(.txt.spoil, .spoiler):not(.show)[data-why] * { color: transparent !important; }
+html.app-android body #rCom [data-why]::after { justify-content: center; color: rgb(235 235 245 / .8); font-weight: 600; }
+html.app-android body #rCom .show[data-why]::after, html.app-android body #rCom [data-why].show::after { content: none !important; }
+
+/* title page: the original-language title is a quiet one-liner, never a three-line block (long light-novel titles) */
+html.app-android #app .dmain > .alt { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; max-width: 92%; margin-left: auto; margin-right: auto; font-size: 13px; line-height: 1.35; opacity: .7; }
+
+/* brand in the header: the RE:O / TAKU mark straight on the bar, no badge; the old typed wordmark is hidden, never removed */
+html.app-android #hdr .brand svg.lg106 { display: none !important; }
+html.app-android:not(.app-tv) body #hdr#hdr.sitebar > .brand > svg.lg106 { display: none !important; }
+html.app-android #hdr .brand::before, html.app-android:not(.app-tv) body #hdr#hdr.sitebar.rg-ani-port > .brand::before, html.app-android:not(.app-tv) body #hdr#hdr.sitebar > .brand::before { content: "" !important; display: block !important; flex: 0 0 56px !important; max-width: none !important; width: 56px !important; height: 39px !important; border-radius: 0 !important; background: var(--rk-mark) left center / contain no-repeat !important; border: 0 !important; box-shadow: none !important; filter: drop-shadow(0 2px 8px rgba(0,0,0,.5)) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; font: 0/0 a !important; color: transparent !important; }
+html.app-android[data-app-appearance="light"] #hdr .brand::before, html.app-android[data-app-appearance="light"]:not(.app-tv) body #hdr#hdr.sitebar > .brand::before { filter: invert(1) !important; }
+@media (max-width: 340px) { html.app-android:not(.app-tv) body #hdr#hdr.sitebar > .brand::before { flex-basis: 48px !important; width: 48px !important; height: 34px !important; } }
+
+/* the website's SEO text: hidden to the eye already, but screen readers in the app read it out (in Spanish) */
+html.app-android #seoHome { display: none !important; }
+/* Lite mode has no blur: keep the solid fade there, or scrolled content ghosts through behind the logo. */
+html.gl-lite body #hdr#hdr#hdr.scrolled:not(#a#b#c#d#e#f)::before { inset: 0 0 -26px !important; background: linear-gradient(180deg, var(--app-canvas) 0%, var(--app-canvas) 76%, transparent 100%) !important; }
+/* named placeholder for a poster that failed twice (app-hub.js image handler) */
+.img-off { position: relative; background: linear-gradient(160deg, #1d2433, #12141a) !important; }
+.img-ph { position: absolute; inset: 0; display: flex; align-items: flex-end; padding: 12px; font-size: 13px; font-weight: 700; line-height: 1.25; color: rgb(255 255 255 / .82); letter-spacing: -.01em; pointer-events: none; }
+
+/* ---- NAV-31 (owner 2026-12-01: "not minimal or premium anymore — you're forgetting our theme"): back to the
+   house look. Neutral black frost, hairline edge, no colour: the active tab is white on a soft white pill,
+   the rest a quiet grey. ---- */
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102::before,
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > [data-r="search"] {
+  background: rgb(14 14 16 / .82) !important;
+  -webkit-backdrop-filter: blur(24px) !important; backdrop-filter: blur(24px) !important;
+  border: 1px solid rgb(255 255 255 / .08) !important;
+  box-shadow: 0 12px 32px rgb(0 0 0 / .5) !important;
+}
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar#tabbar.nb102 > .nb102-pill { background: rgb(255 255 255 / .1) !important; box-shadow: none !important; border: 0 !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > a { transition: color .2s, transform .15s cubic-bezier(.3, .8, .3, 1); background: none !important; box-shadow: none !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > a:active { transform: scale(.94); }
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > a:not(.on):not([data-r="search"]) :is(span, i, svg) { color: rgb(255 255 255 / .46) !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > a > span { font-size: 10.5px !important; font-weight: 600 !important; letter-spacing: 0 !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > a.on :is(span, i, svg) { color: #fff !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > [data-r="search"] :is(i, svg) { color: #fff !important; }
+html.gl-lite body #tabbar#tabbar#tabbar.tabbar.nb102:not(#a#b#c)::before { background: rgb(14 14 16 / .96) !important; }
+html.app-android[data-app-appearance="light"]:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102::before, html.app-android[data-app-appearance="light"]:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > [data-r="search"] { background: rgb(250 250 252 / .86) !important; border-color: rgb(0 0 0 / .08) !important; box-shadow: 0 10px 28px rgb(0 0 0 / .12) !important; }
+html.app-android[data-app-appearance="light"]:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > a.on :is(span, i, svg), html.app-android[data-app-appearance="light"]:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > [data-r="search"] :is(i, svg) { color: #000 !important; }
+html.app-android[data-app-appearance="light"]:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > a:not(.on):not([data-r="search"]) :is(span, i, svg) { color: rgb(0 0 0 / .45) !important; }
+html.app-android[data-app-appearance="light"]:not(.app-tv) body #tabbar#tabbar#tabbar#tabbar.nb102 > .nb102-pill { background: rgb(0 0 0 / .07) !important; }
+
+/* ---- AUD-30: audio language menu — solid glass card, clear selection, readable over any frame ---- */
+html.app-android body .rp .gl-audm { width: 290px !important; padding: 12px 8px 8px !important; border-radius: 22px !important; background: rgb(18 19 24 / .96) !important;
+  border: 1px solid rgb(255 255 255 / .1) !important; box-shadow: 0 18px 50px rgb(0 0 0 / .55) !important; z-index: 60 !important; }
+html.app-android body .rp .gl-audm > b { display: block; padding: 0 12px 8px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: rgb(255 255 255 / .5); }
+html.app-android body .rp .gl-audm > button { position: relative; display: block; width: 100%; padding: 12px 44px 12px 14px !important; border-radius: 14px !important; text-align: left; background: none !important; }
+html.app-android body .rp .gl-audm > button + button { margin-top: 2px; }
+html.app-android body .rp .gl-audm > button span { display: block; font-size: 16px; font-weight: 700; color: #fff; }
+html.app-android body .rp .gl-audm > button small { display: block; margin-top: 2px; font-size: 13px; color: rgb(255 255 255 / .55); }
+html.app-android body .rp .gl-audm > button[aria-pressed="true"] { background: rgb(255 255 255 / .1) !important; }
+html.app-android body .rp .gl-audm > button[aria-pressed="true"] span { color: #fff; }
+html.app-android body .rp .gl-audm > button[aria-pressed="true"]::after { content: ""; position: absolute; right: 18px; top: 50%; width: 12px; height: 7px; margin-top: -6px; border: solid #fff; border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+html.app-android body .rp .gl-audm > button:active { background: rgb(255 255 255 / .08) !important; }
+/* the audio button reads as a small language badge, matching the CC badge */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-row .rp-actions .gl-aud { position: relative; min-width: 44px !important; padding: 0 !important; border: 0 !important; font: 800 10.5px/1 var(--sf, system-ui) !important; letter-spacing: .04em; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-row .rp-actions .gl-aud::before { content: ""; position: absolute; left: 50%; top: 50%; width: 27px; height: 19px; translate: -50% -50%; border: 2px solid currentColor; border-radius: 5px; pointer-events: none; }
+
+/* HDR-31 v2 (owner 2026-12-01: "the nav bar should be invisible, no shadow, it ruins the cinematic look"): the top bar
+   slides away on scroll-down on every page and comes back on scroll-up with NO band, shade or blur behind it, ever.
+   Its icons carry their own soft shadow so they stay readable over any picture. */
+html.app-android:not(.app-tv) body #hdr#hdr#hdr#hdr.hdr.gl-away:not(.gl-open), html.app-android:not(.app-tv) body #hdr#hdr#hdr#hdr.hdr.scrolled:not(.gl-open) { transform: translateY(calc(-100% - 30px)) !important; } /* only at the top of a page: never over content */
+html.app-android:not(.app-tv) body #hdr#hdr#hdr#hdr.hdr::before, html.app-android:not(.app-tv) body #hdr#hdr#hdr#hdr.hdr.scrolled::before, html.app-android:not(.app-tv) body #hdr#hdr#hdr#hdr.hdr::after, html.app-android:not(.app-tv) body #hdr#hdr#hdr#hdr.hdr.scrolled::after { content: none !important; display: none !important; background: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+html.app-android:not(.app-tv) body #hdr#hdr#hdr#hdr.hdr { background: transparent !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+html.app-android:not(.app-tv) body #hdr#hdr#hdr#hdr.hdr :is(button, a, .brand) { filter: drop-shadow(0 1px 6px rgb(0 0 0 / .55)); }
+
+/* RT-31: one rating mark everywhere: a dark pill with a gold star and gold figure (owner reference, 2026-12-01) */
+html.app-android body #app .rt { position: absolute; z-index: 3; left: 8px; top: 8px; display: inline-flex; align-items: center; gap: 4px; height: 24px; padding: 0 9px 0 7px; border-radius: 12px; background: rgb(14 11 6 / .74); color: #ffc93c; font-size: 12.5px; font-weight: 750; line-height: 1; letter-spacing: -.01em; font-variant-numeric: tabular-nums; font-style: normal; pointer-events: none; box-shadow: 0 2px 10px rgb(0 0 0 / .25); }
+html.app-android body #app .rt svg { width: 13px; height: 13px; fill: #ffc93c; flex: none; }
+html.app-android body #app .xpc { position: relative; }
+html.app-android body #app .mg-cv .rt { left: auto; right: 8px; }
+html.app-android body #app .dpage .gl-facts .st, html.app-android body #app .x106-gold { color: #ffc93c !important; font-weight: 700; }
+html.app-tv body #app .rt { height: 30px; font-size: 16px; } html.app-tv body #app .rt svg { width: 16px; height: 16px; }
+
+/* SIM-31: the Similar tab's "hide what I already have" switch */
+html.app-android body #app .sim-bar { display: flex; justify-content: flex-end; margin: 0 0 12px; }
+html.app-android body #app .sim-hide { display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 14px; border: 0; border-radius: 17px; background: rgb(255 255 255 / .09); color: rgb(235 235 245 / .8); font-size: 13px; font-weight: 600; }
+html.app-android body #app .sim-hide[aria-pressed="true"] { background: #fff; color: #000; }
+
+/* episode with no summary yet: the series synopsis, labelled */
+html.app-android body #app .ep-series-k { display: block; margin: 0 0 3px; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: rgb(235 235 245 / .5); }
+/* NAV-31: no stray accent colour on home controls */
+html.app-android:not(.app-tv) body #app .s2-b, html.app-android:not(.app-tv) body #app .s2-b svg { color: rgb(255 255 255 / .6) !important; }
+
+/* LOGO-31: the show's logo on its own key art (cards with a textless poster). The logo box covers the poster exactly
+   (top-left, full width, 2:3) and the padding keeps the logo in the lower part: at most ~44 % of the width tall. */
+html.app-android:not(.app-tv) body #app a.xpc > i.xpc-logo { position: absolute !important; z-index: 2; top: 0 !important; left: 0 !important; width: 100% !important; height: auto !important; aspect-ratio: 2 / 3; margin: 0 !important; padding: 100% 11% 7% !important; box-sizing: border-box; background-repeat: no-repeat, no-repeat; background-position: 50% 100%, 0 0; background-size: contain, 100% 100%; background-origin: content-box, border-box; background-clip: border-box; border-radius: 0 0 var(--xpc-r, 18px) var(--xpc-r, 18px); opacity: 0; transition: opacity .3s ease; pointer-events: none; }
+html.app-android:not(.app-tv) body #app a.xpc.has-logo > i.xpc-logo { opacity: 1; }
+html.app-android:not(.app-tv) body #app a.xpc > i.xpc-logot { display: flex; align-items: flex-end; justify-content: center; padding: 0 10% 9% !important; background-image: linear-gradient(180deg, transparent 50%, rgb(0 0 0 / .7)) !important; background-size: 100% 100% !important; background-origin: border-box !important; }
+html.app-android:not(.app-tv) body #app a.xpc > i.xpc-logot b { font-style: normal; font-size: 21px; font-weight: 850; line-height: 1.02; letter-spacing: -.035em; text-align: center; color: #fff; text-transform: uppercase; text-shadow: 0 2px 14px rgb(0 0 0 / .6); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* SEARCH-31: the overlay is the whole search, so no "Full search" / "See all results" exits to the old page */
+html.app-android:not(.app-tv) body .pal .pal-foot, html.app-android:not(.app-tv) body .pal .pal-more { display: none !important; }
+html.app-android:not(.app-tv) body .pal .pal-x { color: #fff !important; font-weight: 600 !important; }
+
+/* TILT-31: the hero art layer is 20/14 px larger on each side so the drift never shows an edge; the hero clips it */
+html.app-android:not(.app-tv) body #hero { overflow: hidden; }
+
+
+/* AUD-31: the audio button is an icon like its neighbours (no outlined text badge) */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-row .rp-actions .gl-aud::before { content: none !important; display: none !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-row .rp-actions .gl-aud { font-size: 0 !important; display: grid !important; place-items: center; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-row .rp-actions .gl-aud svg { width: 22px; height: 22px; }
+
+/* AVAIL-31 */
+html.app-android body #app .dubb { position: absolute; z-index: 3; left: 8px; top: 8px; display: inline-flex; align-items: center; gap: 3px; height: 24px; padding: 0 8px 0 6px; border-radius: 12px; background: rgb(14 14 16 / .74); color: #fff; font-size: 11.5px; font-weight: 800; letter-spacing: .03em; pointer-events: none; }
+html.app-android body #app .dubb.under { top: 38px; }
+html.app-android body #app .dubb svg { width: 13px; height: 13px; }
+html.app-android body #app a.pc { position: relative; }
+html.app-android body #app .avail31 { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 12px 0 2px; }
+html.app-android body #app .avail31 .av-c { display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 15px 0 12px; border-radius: 19px; border: 1px solid rgb(255 255 255 / .1); background: rgb(255 255 255 / .06); color: #fff; }
+html.app-android body #app .avail31 svg { width: 19px; height: 19px; color: rgb(255 255 255 / .85); }
+html.app-android body #app .avail31 em { display: inline-flex; align-items: center; gap: 4px; font-style: normal; font-size: 16px; line-height: 1; }
+html.app-android body #app .avail31 em i { font-style: normal; font-size: 13px; color: rgb(255 255 255 / .45); }
+html.app-android body #app .avail31 b { font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* ART-31: Watch order as wide artwork cards (banner/backdrop, the show's logo, a number) */
+html.app-android body #app .wo { gap: 12px !important; }
+html.app-android body #app .wo-i { position: relative !important; display: block !important; aspect-ratio: 16 / 7; padding: 0 !important; overflow: hidden; border-radius: 18px !important; border: 1px solid rgb(255 255 255 / .08) !important; background: #111 !important; transform: none !important; }
+html.app-android body #app .wo-i > .wo-art { position: absolute; inset: 0; width: 100% !important; height: 100% !important; object-fit: cover; border-radius: 0 !important; }
+html.app-android body #app .wo-i > img:not(.wo-art):not(.wo-logo) { display: none !important; }
+html.app-android body #app .wo-sh { position: absolute; inset: 0; background: linear-gradient(180deg, rgb(0 0 0 / .2) 0, rgb(0 0 0 / 0) 35%, rgb(0 0 0 / .78) 100%); }
+html.app-android body #app .wo-i .wo-n { position: absolute; z-index: 2; left: 12px; top: 10px; width: auto !important; min-width: 28px; height: 28px; padding: 0 8px; border-radius: 14px; display: grid; place-items: center; background: rgb(0 0 0 / .55); color: #fff !important; font: 800 14px/1 var(--sf, system-ui) !important; }
+html.app-android body #app .wo-i.here .wo-n { background: #fff; color: #000 !important; }
+html.app-android body #app .wo-i .wo-t { position: absolute; z-index: 2; left: 14px; right: 14px; bottom: 11px; }
+html.app-android body #app .wo-i .wo-t b { display: block; font-size: 16px; font-weight: 750; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: 0 1px 8px rgb(0 0 0 / .6); }
+html.app-android body #app .wo-i .wo-t small { font-size: 12.5px; color: rgb(255 255 255 / .75); }
+html.app-android body #app .wo-i.has-logo .wo-t b { display: none; }
+html.app-android body #app .wo-i .wo-logo { position: absolute; z-index: 2; left: 14px; bottom: 34px; max-width: 52%; max-height: 38%; object-fit: contain; object-position: 0 100%; filter: drop-shadow(0 2px 10px rgb(0 0 0 / .6)); }
+html.app-android body #app .wo-i .wo-b { position: absolute; z-index: 2; right: 10px; top: 10px; }
+html.app-android body #app .wo-i.here { border-color: rgb(255 255 255 / .5) !important; }
+html.app-android body #app .wo-i .wo-b.on { background: #fff !important; color: #000 !important; border: 0 !important; }
+/* AVAIL-31 v2 (owner: "ugly, make it transparent"): no box, no chips — icons, flags and counts inline, like the meta line above */
+html.app-android body #app#app#app .dpage .avail31 { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; margin: 10px 0 0 !important; gap: 18px !important; border-radius: 0 !important; }
+html.app-android body #app#app#app .dpage .avail31 .av-c { height: auto !important; padding: 0 !important; border: 0 !important; background: none !important; gap: 7px !important; }
+html.app-android body #app#app#app .dpage .avail31 .av-c + .av-c::before { content: ""; width: 1px; height: 16px; margin-right: 11px; background: rgb(255 255 255 / .2); }
+html.app-android body #app#app#app .dpage .avail31 svg { width: 18px !important; height: 18px !important; color: rgb(255 255 255 / .7) !important; }
+html.app-android body #app#app#app .dpage .avail31 b { font-size: 14.5px !important; font-weight: 650 !important; color: rgb(235 235 245 / .85) !important; }
+html.app-android body #app#app#app .dpage .avail31 .av-plus {
+  display: inline-flex; align-items: center; padding: 1px 6px; border-radius: 999px;
+  background: rgb(255 255 255 / .14); color: #fff; font: 700 11px/1.3 var(--f, system-ui); letter-spacing: .01em;
+}
+html.app-android body #app#app#app .dpage .avail31.has-more { cursor: pointer; }
+html.app-android body #app#app#app .dpage .avail31-tray {
+  display: flex; flex-direction: column; gap: 5px;
+  margin: 8px auto 2px; max-width: 92%; padding: 8px 12px; border-radius: 14px;
+  background: rgb(255 255 255 / .05) !important; border: 1px solid rgb(255 255 255 / .08) !important;
+  box-shadow: none !important; text-align: left;
+}
+html.app-android body #app#app#app .dpage .avail31-tray .av-tl {
+  display: flex; align-items: center; gap: 7px; padding: 0 !important; background: none !important; border: 0 !important;
+  color: rgb(235 235 245 / .78); font-size: 11px; line-height: 1.35; letter-spacing: .02em;
+}
+html.app-android body #app#app#app .dpage .avail31-tray .av-tl::before { content: none !important; display: none !important; }
+html.app-android body #app#app#app .dpage .avail31-tray .av-tl svg { width: 13px; height: 13px; flex: none; color: rgb(255 255 255 / .6); }
+html.app-android body #app#app#app .dpage .avail31-tray .av-tl em { font-style: normal; }
+html.app-android body #app#app#app .watch .wctrl106.wctrl106 > .wc106[hidden] { display: none !important; }
+
+/* Unified REOTAKU movie/TV controls, RE:OTAKU watermark badge, flags & season pills */
+html.app-android body #app#app .watch.watch--movie :is(#tAuto, #tSkip, #watchPrev, #watchNext, .side) { display: none !important; }
+html.app-android body #app#app .watch #langs { display: none !important; }
+html.app-android body #app#app .watch .side .eptools-seasons { margin-bottom: 10px; flex-wrap: nowrap !important; overflow-x: auto; scrollbar-width: none; }
+html.app-android body #app#app .watch .side .eptools-seasons::-webkit-scrollbar { display: none; }
+html.app-android body #app#app .watch .side .eptools-seasons .tb {
+  background: rgb(120 120 128 / .24) !important; color: rgb(255 255 255 / .9) !important;
+  font-weight: 550; flex: none;
+}
+html.app-android body #app#app :is(.watch .side, .dpage) .eptools-seasons .tb.on {
+  background: #fff !important; color: #000 !important; font-weight: 650 !important;
+}
+html.app-android body #app#app :is(.watch .side, .dpage) .eptools-seasons .tb.on small {
+  color: rgba(0, 0, 0, .62) !important; opacity: 1 !important;
+}
+html.app-android body #app#app .rp.started:not(.fs) .rp-banner-head { padding-right: 96px !important; }
+@media (max-width: 460px) {
+  html.app-android body #app#app .rp.rp-banner:not(.fs) .rp-again {
+    top: 48px !important; bottom: auto !important; left: 12px !important;
+    min-height: 28px !important; padding: 0 11px !important; font-size: 11.5px !important;
+  }
+}
+html.app-android body .rp.started.rp-has-wm .rp-wm {
+  display: inline-flex !important; align-items: center; gap: 5px;
+  top: var(--wm-y, 2px) !important; right: var(--wm-x, 2px) !important; left: auto !important; bottom: auto !important;
+  min-width: 96px; height: 24px; padding: 2px 9px; border-radius: 6px;
+  background: #050507; border: 1px solid rgba(255, 255, 255, .12);
+  color: rgba(255, 255, 255, .94); font: 700 10px/1 var(--f, system-ui); letter-spacing: .05em;
+  opacity: 1 !important; z-index: 2; pointer-events: none;
+}
+html.app-android body .rp.started.rp-has-wm.rp-wm-left .rp-wm {
+  left: var(--wm-x, 2px) !important; right: auto !important; min-width: 124px;
+}
+.dl107-play { position: relative; }
+.dl107-brand {
+  position: absolute; top: 10px; right: 12px; z-index: 3; pointer-events: none;
+  padding: 3px 8px; border-radius: 6px; background: rgba(5, 5, 8, .72);
+  border: 1px solid rgba(255, 255, 255, .14); color: rgba(255, 255, 255, .86);
+  font: 800 10px/1 var(--f, system-ui); letter-spacing: .08em;
+}
+html.app-android body .ln98-plus {
+  display: inline-flex; align-items: center; padding: 1px 5px; margin-left: 3px;
+  border-radius: 999px; background: rgba(255, 255, 255, .14); color: #fff;
+  font: 700 10.5px/1.2 var(--f, system-ui); letter-spacing: .01em;
+}
+html.app-android body .rp:not(.rp-has-wm) .rp-wm { display: none !important; }
+html.app-android body .rp .rp-wm svg { width: 14px; height: 14px; flex: none; }
+html.app-android body .rp.ui.rp-has-wm .rp-wm,
+html.app-android body .rp.upaused.rp-has-wm .rp-wm { opacity: .94 !important; }
+html.app-android body #app#app .rp.started.rp-has-wm:not(.fs) .rp-banner-head { padding-right: 96px !important; }
+html.app-android body .rp.rp-banner .rp-top { top: 30px !important; }
+.rp-flag { border-radius: 3px; object-fit: cover; flex: none; }
+.watch-language-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .08); }
+.watch-language-tools button { justify-content: center; border-radius: 12px; background: rgba(255, 255, 255, .08); min-height: 40px; }
+html body #app#app .watch .wx106-catalog .wx106-row { display: flex !important; flex-wrap: nowrap !important; align-items: center !important; gap: 8px !important; overflow-x: auto !important; scrollbar-width: none; padding-inline-end: 12px !important; }
+html body #app#app .watch .wx106-catalog .wx106-row::-webkit-scrollbar { display: none; }
+html body #app#app .watch .wx106-catalog-bar { display: inline-flex !important; flex: 0 0 auto !important; width: auto !important; flex-wrap: nowrap !important; padding: 3px !important; gap: 2px !important; }
+html body #app#app .watch .wx106-catalog-bar button { display: inline-flex !important; align-items: center; justify-content: center; gap: 6px; flex: 0 0 auto !important; width: auto !important; white-space: nowrap !important; padding: 0 14px !important; }
+html body #app#app .watch .wx106-catalog-bar button[hidden] { display: none !important; }
+html body #app#app .watch .wx106-catalog .dl107-btn { flex: 0 0 auto !important; white-space: nowrap !important; margin-left: 0 !important; }
+html body #app#app .watch .wx106-brand { display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; white-space: nowrap; margin-left: auto; padding: 0 12px; height: 34px; border-radius: 999px; background: rgba(255, 255, 255, .06); font-size: 11.5px; font-weight: 700; letter-spacing: .03em; color: rgba(255, 255, 255, .85); }
+html body #app#app .watch .wx106-brand svg { width: 15px; height: 15px; flex: none; }
+.ex-av-rk, .ex-av-ax { display: grid !important; place-items: center; background: rgba(255, 255, 255, .09) !important; color: #fff !important; }
+.ex-av-rk svg { width: 22px; height: 22px; }
+.ex-av-ax svg { width: 18px; height: 18px; }
+.t77-wait,
+html body #app#app .wtitle .ep-wait,
+html body #app#app .wtitle .ep-wait::before { color: inherit !important; -webkit-text-fill-color: currentColor !important; background: none !important; animation: none !important; }
+html.app-android body .rp .rp-bar .rp-mk,
+html.app-android body .rp .rp-bar .rp-mk-in,
+html.app-android body .rp .rp-bar .rp-mk-out { background: rgba(255, 59, 48, .92) !important; z-index: 2; }
+.cast106-c > span { display: grid; place-items: center; width: 100%; height: 100%; font-weight: 700; font-size: 22px; color: rgba(255,255,255,.8); background: rgba(255,255,255,.08); }
+html.app-android body #app#app .rp.panel .rp-again { opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; }
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner .rp-panel.rp-panel header { min-height: 34px !important; padding: 2px 4px 4px !important; }
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner .rp-panel.rp-panel header b { font-size: 15.5px !important; }
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner .rp-panel.rp-panel header button { width: 30px !important; height: 30px !important; }
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner .rp-panel.rp-panel .rp-list + .rp-list { margin-top: 4px !important; padding-top: 4px !important; }
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner .rp-panel.rp-panel .rp-list button { min-height: 36px !important; padding: 0 10px !important; border-radius: 10px !important; font-size: 13.5px !important; gap: 9px !important; }
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner .rp-panel.rp-panel .rp-list button em { font-size: 12px !important; }
+html.app-android:not(.app-tv) body #app#app#app .watch:has(.rp.panel:not(.fs)) > div:first-child { position: relative !important; z-index: 9000 !important; }
+html.app-android:not(.app-tv) body #app#app#app#app .rp.rp-banner.panel:not(.fs) .rp-panel.rp-panel {
+  top: auto !important; bottom: calc(10px + env(safe-area-inset-bottom, 0px)) !important;
+  left: 10px !important; right: 10px !important; translate: none !important;
+  width: auto !important; max-width: 392px !important;
+  height: auto !important; max-height: 410px !important; margin-inline: auto !important;
+  padding: 14px 10px 10px !important; border-radius: 22px !important;
+  background: rgb(28 28 32 / .97) !important; z-index: 9001 !important;
+}
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner.panel:not(.fs) .rp-panel.rp-panel::before { top: 6px !important; width: 32px !important; height: 4px !important; margin-left: -16px !important; }
+html.app-android body #app .sec:nth-of-type(n+4) { content-visibility: auto; contain-intrinsic-size: 1px 290px; }
+html.app-android body #app .eplist .epc { content-visibility: auto; contain-intrinsic-size: 1px 112px; }
+html.app-android body #app .mg-ch-row { content-visibility: auto; contain-intrinsic-size: 1px 54px; }
+html.app-android:not(.app-tv) body .rp-return {
+  position: fixed !important; z-index: 40 !important; left: 50% !important; right: auto !important;
+  transform: translateX(-50%) !important; bottom: calc(82px + env(safe-area-inset-bottom, 0px)) !important;
+  display: inline-flex !important; align-items: center !important; gap: 10px !important;
+  height: 44px !important; min-height: 44px !important; max-width: calc(100vw - 32px) !important;
+  padding: 5px 12px 5px 6px !important; border: 1px solid rgb(255 255 255 / .14) !important;
+  border-radius: 999px !important; color: #fff !important; background: rgb(20 20 24 / .88) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(1.5) !important; backdrop-filter: blur(22px) saturate(1.5) !important;
+  box-shadow: 0 12px 32px rgb(0 0 0 / .52) !important;
+}
+html.app-android:not(.app-tv) body .rp-return[hidden] { display: none !important; }
+html.app-android:not(.app-tv) body .rp-return .rp-ret-th { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; flex: none; border: 1px solid rgb(255 255 255 / .16); }
+html.app-android:not(.app-tv) body .rp-return .rp-ret-ic { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; flex: none; background: rgb(255 255 255 / .14); color: #fff; }
+html.app-android:not(.app-tv) body .rp-return .rp-ret-tx { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; line-height: 1.15; }
+html.app-android:not(.app-tv) body .rp-return .rp-ret-tx b { font-size: 12.5px; font-weight: 700; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 190px; }
+html.app-android:not(.app-tv) body .rp-return .rp-ret-tx small { font-size: 10.5px; font-weight: 500; color: rgb(255 255 255 / .66); white-space: nowrap; }
+html.app-android:not(.app-tv) body .rp-return .rp-ret-up { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; flex: none; background: rgb(255 255 255 / .1); color: #fff; }
+html.app-android:not(.app-tv) body .rp-return:active { transform: translateX(-50%) scale(.96) !important; }
+html.app-android:not(.app-tv) body .pal-mode.pal-mode-5 {
+  display: flex !important; flex-wrap: nowrap !important; overflow-x: auto !important; scrollbar-width: none; gap: 4px !important; padding: 3px !important;
+}
+html.app-android:not(.app-tv) body .pal-mode.pal-mode-5::-webkit-scrollbar { display: none; }
+html.app-android:not(.app-tv) body .pal-mode.pal-mode-5 button { flex: 1 0 auto !important; padding: 0 12px !important; white-space: nowrap !important; font-size: 13px !important; }
+/* Fix Hero #hAdd white-on-white icon contrast when saved in Library */
+html.app-android[data-app-appearance]:not(.app-tv) body #hero#hero.h37 #hc .cta #hAdd[aria-pressed="true"],
+html.app-android:not(.app-tv) body #hero#hero #hc .cta #hAdd.on {
+  background: #fff !important; color: #0a0a0d !important; border-color: #fff !important;
+}
+html.app-android[data-app-appearance]:not(.app-tv) body #hero#hero.h37 #hc .cta #hAdd[aria-pressed="true"] svg,
+html.app-android:not(.app-tv) body #hero#hero #hc .cta #hAdd.on svg {
+  color: #0a0a0d !important; stroke: #0a0a0d !important;
+}
+.qmenu .qm-av {
+  width: 40px; height: 54px; border-radius: 8px; flex: none;
+  display: grid; place-items: center; font: 800 18px/1 var(--f, system-ui);
+  background: rgb(255 255 255 / .1); color: rgb(255 255 255 / .82);
+}
+/* GPU-composited smooth skeleton shimmer */
+@keyframes rk-shimmer { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+html.app-android body .sk,
+html.app-android body .xp-sk {
+  position: relative; overflow: hidden !important;
+  background: rgb(255 255 255 / .06) !important; animation: none !important;
+}
+html.app-android body .sk::after,
+html.app-android body .xp-sk::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, transparent 0%, rgb(255 255 255 / .09) 50%, transparent 100%);
+  transform: translateX(-100%); animation: rk-shimmer 1.35s cubic-bezier(.4, 0, .2, 1) infinite;
+  will-change: transform;
+}
+
+/* 4.2.0 Chronological Watch Order (Detail) & Franchise Sagas (Explore) — matches existing Mobile theme */
+.wo-sec { margin: 18px 0 6px; }
+.wo-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.wo-head h3 { margin: 0; font-size: 16px; font-weight: 700; color: var(--fg, #fff); letter-spacing: -.01em; }
+.wo-head span { font-size: 12px; color: var(--muted, rgba(255,255,255,.6)); font-weight: 600; flex: none; }
+.wo-rail { display: flex; gap: 10px; overflow-x: auto; padding: 2px 0 6px; scrollbar-width: none; scroll-snap-type: x proximity; }
+.wo-rail::-webkit-scrollbar { display: none; }
+.wo-card { flex: 0 0 112px; display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: inherit; scroll-snap-align: start; }
+.wo-img { position: relative; display: block; width: 112px; aspect-ratio: 2 / 3; border-radius: 12px; overflow: hidden; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.09); }
+.wo-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.wo-badge { position: absolute; left: 6px; top: 6px; padding: 3px 7px; border-radius: 8px; background: rgba(8,10,15,.84); color: #fff; font-size: 10.5px; font-weight: 700; line-height: 1.1; max-width: calc(100% - 12px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wo-card.cur .wo-img { border-color: var(--accent, #4da3ff); box-shadow: 0 0 0 1.5px var(--accent, #4da3ff); }
+.wo-card.cur .wo-badge { background: var(--accent, #4da3ff); color: #060910; }
+.wo-name { font-size: 12px; font-weight: 600; line-height: 1.25; color: var(--fg, #fff); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+.sg-sec { margin: 14px 0 6px; }
+.sg-sec h2 { margin: 0 0 10px; padding: 0 16px; font-size: 17px; font-weight: 700; color: var(--fg, #fff); }
+.sg-rail { display: flex; gap: 10px; overflow-x: auto; padding: 0 16px 4px; scrollbar-width: none; }
+.sg-rail::-webkit-scrollbar { display: none; }
+.sg-card { position: relative; flex: 0 0 226px; height: 124px; border: 1px solid rgba(255,255,255,.15); border-radius: 14px; overflow: hidden; padding: 0; background: #141822; text-align: left; color: #fff; box-shadow: 0 8px 20px rgba(0,0,0,.35); }
+.sg-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 24%; opacity: 0; transition: opacity .25s ease; }
+.sg-card img.on { opacity: 1; }
+.sg-grad { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,10,16,.02) 0%, rgba(8,10,16,.14) 48%, rgba(8,10,16,.84) 100%); }
+.sg-tx { position: absolute; left: 12px; right: 12px; bottom: 10px; display: flex; flex-direction: column; gap: 2px; text-shadow: 0 1px 6px rgba(0,0,0,.78); }
+.sg-tx small { font-size: 10.5px; font-weight: 600; color: rgba(255,255,255,.72); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sg-tx b { font-size: 14.5px; font-weight: 750; color: #fff; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ==== Cinematic Saga Collection Sheet (RE:OTAKU Design / OLED Studio Grade) ==== */
+html.app-android:not(.app-tv) body .sh102.sg-modal .sh102-card {
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #000000 !important;
+  border: 1px solid rgba(255, 255, 255, .14) !important;
+  border-radius: 30px 30px 0 0 !important;
+  max-height: 88svh !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+html.app-android:not(.app-tv) body .sh102.sg-modal .sh102-hd,
+html.app-android:not(.app-tv) body .sh102.sg-modal .sh102-bar,
+html.app-android:not(.app-tv) body .sh102.sg-modal .sh102-grab,
+html.app-android:not(.app-tv) body .sh102.sg-modal .sh102-card > header { display: none !important; }
+html.app-android:not(.app-tv) body .sh102.sg-modal .sh102-body {
+  padding: 0 !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+  background: #000000 !important;
+}
+.sg-sheet { display: flex; flex-direction: column; background: #000000; color: #fff; padding-bottom: calc(28px + var(--sab, env(safe-area-inset-bottom, 0px))); }
+.sg-hero { position: relative; min-height: 248px; display: flex; align-items: flex-end; overflow: hidden; background: linear-gradient(155deg, #161b26 0%, #050608 100%); }
+.sg-hero::before { content: ""; position: absolute; top: 10px; left: 50%; width: 38px; height: 4.5px; margin-left: -19px; border-radius: 3px; background: rgba(255, 255, 255, .42); z-index: 4; }
+.sg-hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 24%; opacity: 0; transition: opacity .35s ease; }
+.sg-hero-bg.on { opacity: 1; }
+.sg-hero-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.38) 0%, rgba(0,0,0,.18) 32%, rgba(0,0,0,.78) 72%, #000000 100%); z-index: 1; }
+.sg-hero-close { position: absolute; top: 16px; right: 16px; z-index: 5; width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.16); background: rgba(18,18,22,.9); color: #fff; display: grid; place-items: center; padding: 0; }
+.sg-hero-close svg { width: 18px; height: 18px; }
+.sg-hero-in { position: relative; z-index: 2; width: 100%; padding: 62px 20px 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.sg-kicker { display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.14); color: rgba(255,255,255,.92); font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.sg-hero-title { width: 100%; max-width: 86%; }
+.sg-hero-title h2 { margin: 0 !important; font-size: 27px !important; line-height: 1.08 !important; font-weight: 850 !important; letter-spacing: -.03em !important; color: #fff !important; text-shadow: 0 4px 20px rgba(0,0,0,.85); }
+.sg-hero-logo { display: block; max-width: 240px; max-height: 76px; width: auto; height: auto; object-fit: contain; object-position: left center; filter: drop-shadow(0 6px 18px rgba(0,0,0,.85)); }
+.sg-sheet .sg-sub { margin: 0; font-size: 13.5px; font-weight: 500; color: rgba(235,235,245,.74); }
+.sg-cta { display: inline-flex; align-items: center; justify-content: center; gap: 8px; margin-top: 6px; height: 46px; padding: 0 22px; border-radius: 23px; background: #ffffff; color: #000000 !important; font-size: 15px; font-weight: 700; text-decoration: none; box-shadow: 0 8px 24px rgba(0,0,0,.45); transition: transform .15s ease; }
+.sg-cta:active { transform: scale(.97); }
+.sg-cta svg { width: 18px; height: 18px; }
+.sg-sec-label { display: flex; align-items: center; justify-content: space-between; padding: 14px 20px 10px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: rgba(235,235,245,.52); }
+.sg-sec-label b { padding: 2px 8px; border-radius: 999px; background: rgba(255,255,255,.08); color: rgba(255,255,255,.82); font-size: 11.5px; }
+.sg-list { display: flex; flex-direction: column; gap: 8px; padding: 0 16px 12px; }
+.sg-item { position: relative; display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 16px; background: #14151b; border: 1px solid rgba(255,255,255,.075); text-decoration: none; color: inherit; transition: background .14s ease, transform .14s ease; }
+.sg-item:active { background: #1c1e26; transform: scale(.985); }
+.sg-idx { flex: 0 0 28px; font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums; color: rgba(255,255,255,.42); text-align: center; }
+.sg-item:first-child .sg-idx { color: var(--app-brand, #4da3ff); }
+.sg-img { flex: 0 0 52px; width: 52px; height: 76px; border-radius: 10px; object-fit: cover; background: rgba(255,255,255,.08); box-shadow: 0 4px 14px rgba(0,0,0,.55), inset 0 0 0 .5px rgba(255,255,255,.16); }
+.sg-meta { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.sg-meta b { font-size: 15px; font-weight: 680; line-height: 1.22; color: #ffffff; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.sg-info { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: rgba(235,235,245,.62); }
+.sg-dot { font-style: normal; opacity: .5; }
+.sg-star { color: #ffd45e; font-weight: 650; }
+.sg-go { flex: 0 0 30px; width: 30px; height: 30px; border-radius: 50%; background: rgba(255,255,255,.06); color: rgba(255,255,255,.6); display: grid; place-items: center; }
+.sg-go svg { width: 16px; height: 16px; }
+
+/* Responsive auto-scaling for compact 720p / narrow phones */
+@media (max-width: 380px) {
+  .wo-card { flex: 0 0 98px; }
+  .wo-img { width: 98px; }
+  .sg-card { flex: 0 0 188px; height: 104px; }
+  html.app-android:not(.app-tv) body #app#app .rp.rp-banner.panel:not(.fs) .rp-panel.rp-panel {
+    left: 6px !important; right: 6px !important; max-height: 350px !important;
+  }
+}
+@media (max-width: 320px) {
+  html.app-android:not(.app-tv) body #tabbar.tabbar.nb102 > a > span {
+    display: none !important;
+  }
+  html.app-android:not(.app-tv) body .nb102-search {
+    width: 46px !important; height: 46px !important;
+  }
+}
+@media (max-height: 540px) {
+  html.app-android:not(.app-tv) body #hero#hero {
+    min-height: 320px !important; height: calc(100svh - 76px) !important; padding-bottom: 18px !important;
+  }
+  html.app-android:not(.app-tv) body #hero#hero #hc {
+    padding-bottom: 10px !important;
+  }
+}
+
+/* BTN-STABLE (Dec 8): nothing slides the action rows once they are on screen.
+   1. "Up next" arrives ~2 s after the page; it sits below the chip row (order 5), so the chips never jump down.
+   2. Title page: the loose buttons wait, invisible, for the single frame before they are grouped into the glass row. */
+html.app-android:not(.app-tv) body #app .dpage .dmain > .acts:not(:has(> .gl-acts)) > :not(a.btn, .menu) { visibility: hidden; }
+/* 3. Watch page: the episode's date and synopsis land ~1-2 s after its title and used to push the chip row ~90 px down.
+      The title block keeps that room while they load; the hold lifts by itself after 4 s for episodes that have none. */
+@keyframes btnStableRelease { to { min-height: 0; } }
+@media (orientation: portrait) { html.app-android:not(.app-tv) body #app #watch .wtitle:not(:has(.wt-s)) { min-height: 178px; animation: btnStableRelease 0s 4s forwards; } }
+/* FS-ROW (Dec 8, owner: "full screen looks so ugly … controls are a bit up"): one bottom bar in fullscreen landscape.
+   seek bar, then one line: time on the left, the tools on the right; the title clears the top edge; one Next button. */
+@media (orientation: landscape) {
+  html.app-android:not(.app-tv) body #app#app#app#app#app#app#app#app #player .rp.rp-banner.rp-expanded .rp-row { position: relative !important; display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important; min-height: 44px !important; height: auto !important; margin-top: 2px !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app#app#app#app#app #player .rp.rp-banner.rp-expanded .rp-row > .rp-time { flex: 0 1 auto; min-width: 0; }
+  html.app-android:not(.app-tv) body #app#app#app#app#app#app#app#app #player .rp.rp-banner.rp-expanded .rp-actions { position: static !important; inset: auto !important; translate: none !important; flex: 0 0 auto; height: 44px !important; width: auto !important; margin: 0 -8px 0 auto !important; padding: 0 !important; display: flex !important; align-items: center !important; gap: 2px !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app#app#app#app#app #player .rp.rp-banner.rp-expanded .rp-actions .rp-b { width: 44px !important; min-width: 44px !important; height: 44px !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app#app#app#app#app #player .rp.rp-banner.rp-expanded .rp-title { translate: none !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app#app#app#app#app #player .rp.rp-banner.rp-expanded .rp-banner-head { padding-top: 14px !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app#app#app#app#app #player .rp.rp-banner.rp-expanded .rp-scrim:not(#z#y#x#w#v#u#t) { background: linear-gradient(180deg, rgb(0 0 0 / .7) 0%, rgb(0 0 0 / .18) 20%, transparent 36%, transparent 58%, rgb(0 0 0 / .45) 76%, rgb(0 0 0 / .9) 100%) !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app#app#app#app#app #player .rp.fs .rp-actions:has(.rp-epnext:not([hidden])) .gl-nextfs { display: none !important; }
+}

@@ -1,0 +1,236 @@
+/* Port AniPM's original plum-charcoal canvas and its three-layer ambient gradient.
+   Obsidian forces --bg-grad:none; override only this embedded page, not the user's global theme. */
+html.reotaku-legacy-sections {
+  --c-bg: 16 14 17 !important;
+  --c-bg2: 32 29 37 !important;
+  --c-surface: 41 38 47 !important;
+  --c-surface2: 50 46 58 !important;
+  --c-plum: 74 68 87 !important;
+  --c-plumdeep: 60 55 70 !important;
+  --c-line: 47 43 55 !important;
+  --bg-grad:
+    radial-gradient(38% 30% at 90% 2%, rgb(var(--c-accent, 178 156 224) / .12), transparent 72%),
+    radial-gradient(44% 38% at 4% -2%, rgba(120, 92, 140, .18), transparent 70%),
+    radial-gradient(120% 100% at 50% 118%, #231e2c 0%, #1a1620 52%, #141118 100%) !important;
+}
+/* The iframe has its own opaque WebView canvas, so paint AniPM's fixed gradient on html.
+   Keep body and React's root transparent so they cannot cover the ambient background. */
+html.reotaku-legacy-sections {
+  background-color: rgb(var(--c-bg)) !important;
+  background-image: var(--bg-grad) !important;
+  background-attachment: fixed !important;
+}
+html.reotaku-legacy-sections body {
+  background: transparent !important;
+}
+html.reotaku-legacy-sections #root,
+html.reotaku-legacy-sections #root > div {
+  background: transparent !important;
+}
+html.reotaku-legacy-sections body::before,
+html.reotaku-legacy-sections body::after {
+  content: none !important;
+}
+html.reotaku-legacy-sections :is(.page-vignette, .sitebar, .phone-tabbar, footer, .backup-server-chip, .adfree-banner) {
+  display: none !important;
+}
+html.reotaku-legacy-sections #root main {
+  padding-top: var(--reotaku-header-height, 60px) !important;
+  padding-bottom: 92px !important;
+}
+
+/* Let the details artwork reach the top while keeping the back button below the app bar. */
+html.reotaku-legacy-sections #root main:has(.anime-details) {
+  padding-top: 0 !important;
+}
+html.reotaku-legacy-sections .anime-details .details-back-bar {
+  top: calc(var(--reotaku-header-height, 60px) + 12px);
+}
+
+/* Existing RE:OTAKU Details badges and cast, inside the original React hero. */
+.reotaku-details-extras {
+  --f: "Geist Variable", Geist, system-ui, sans-serif;
+  --sf: var(--f);
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+  text-align: start;
+}
+.reotaku-details-extras .ln98 { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 6px; }
+.reotaku-details-extras .ln98-p {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 12px 0 10px;
+  border-radius: 999px; color: rgb(var(--c-text)); background: rgb(var(--c-surface) / .65);
+  border: 1px solid rgb(var(--c-text) / .14);
+}
+.reotaku-details-extras .ln98-p svg { flex: 0 0 auto; width: 18px; height: 18px; }
+.reotaku-details-extras .ln98-p svg.fl74 { border-radius: 50%; }
+.reotaku-details-extras .ln98-ar { font-style: normal; margin-inline: -2px; opacity: .6; }
+.reotaku-details-extras .ln98-p b { font: 650 13.5px var(--sf); font-variant-numeric: tabular-nums; }
+.reotaku-details-extras .ln98-p small { font: 600 11px var(--sf); text-transform: uppercase; }
+.reotaku-details-extras .ln98-ok { width: 7px; height: 7px; border-radius: 50%; background: #30d158; }
+.reotaku-details-extras .cast106 { margin: 18px 0 6px; min-width: 0; }
+.reotaku-details-extras .cast106 h3 { margin: 0 0 12px; font: 700 20px/1.2 var(--f); }
+.reotaku-details-extras .cast106-r {
+  display: flex; gap: 12px; overflow-x: auto; max-width: 100%; scrollbar-width: none;
+  padding: 0 5px 6px 0; scroll-snap-type: x proximity;
+}
+.reotaku-details-extras .cast106 figure { flex: none; width: 104px; margin: 0; text-align: center; scroll-snap-align: start; }
+.reotaku-details-extras .cast106-c { position: relative; width: 104px; height: 104px; }
+.reotaku-details-extras .cast106-c img { border-radius: 50%; object-fit: cover; background: rgb(var(--c-surface)); }
+.reotaku-details-extras .cast106-c img:first-child { width: 104px; height: 104px; object-position: center 20%; }
+.reotaku-details-extras .cast106-va {
+  position: absolute; right: -4px; bottom: -4px; width: 42px; height: 42px;
+  border: 3px solid rgb(var(--c-bg));
+}
+.reotaku-details-extras .cast106 :is(b,small) {
+  display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.reotaku-details-extras .cast106 b { margin-top: 9px; font: 700 13.5px/1.2 var(--f); }
+.reotaku-details-extras .cast106 small { margin-top: 2px; font: 500 12px/1.2 var(--f); opacity: .75; }
+
+html.reotaku-legacy-sections .anime-details {
+  --anime-details-art-h: clamp(220px, 66vw, 360px);
+  --anime-details-hero-clear: calc(var(--anime-details-art-h) * .6);
+}
+
+html.reotaku-legacy-sections .anime-details-spot .spot .spot-ambient {
+  height: clamp(230px, 62vw, 380px);
+  mask-image: linear-gradient(#000, #000a 33%, #0004 68%, transparent);
+}
+html.reotaku-legacy-sections .anime-details-spot .spot .spot-ambient-image {
+  opacity: .24;
+}
+
+@media (min-width: 640px) and (orientation: portrait) {
+  html.reotaku-legacy-sections .anime-details {
+    --anime-details-art-h: clamp(330px, 53vw, 530px);
+  }
+}
+
+@media (min-width: 780px) and (orientation: landscape) {
+  html.reotaku-legacy-sections .anime-details {
+    --anime-details-art-h: clamp(290px, 64svh, 570px);
+    --anime-details-hero-clear: clamp(105px, 16svh, 175px);
+  }
+  html.reotaku-legacy-sections .anime-details-spot .spot .spot-slide > .spot-visual-art:not(.spot-video) {
+    height: var(--anime-details-art-h);
+    mask-image: linear-gradient(#000 30%, #000c 55%, #0005 78%, transparent);
+  }
+  html.reotaku-legacy-sections .anime-details-spot .spot .spot-ambient {
+    top: calc(var(--anime-details-art-h) * .46);
+  }
+}
+.reotaku-details-extras .cast106-r::-webkit-scrollbar { display: none; }
+
+/* Details tabs must be readable without dragging the heading off the screen. */
+html.reotaku-legacy-sections .anime-details-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  overflow: visible;
+  mask-image: none;
+}
+html.reotaku-legacy-sections .anime-details-tabs .lib-tab {
+  min-height: 44px;
+  flex: 0 0 auto;
+}
+
+/* Phone detail screens: compact gutters, one swipeable tab row, and two intentional filter rows. */
+@media (max-width: 760px) {
+  html.reotaku-legacy-sections .anime-details-body {
+    width: calc(100% - 32px) !important;
+    max-width: none !important;
+    margin-inline: 16px !important;
+  }
+  html.reotaku-legacy-sections .anime-details-tabs {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    scroll-snap-type: x proximity;
+    padding-bottom: 3px;
+  }
+  html.reotaku-legacy-sections .anime-details-tabs::-webkit-scrollbar {
+    display: none;
+  }
+  html.reotaku-legacy-sections .anime-details-tabs .lib-tab {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    scroll-snap-align: start;
+  }
+  /* First row: sort/grid/spoiler. Second row: both language filters together. */
+  html.reotaku-legacy-sections .yt-filter-chipgroup--wrap {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    overflow: visible !important;
+    gap: 0 6px !important;
+    max-width: 100%;
+    padding-bottom: 2px;
+  }
+  html.reotaku-legacy-sections .yt-filter-chipgroup--wrap::before {
+    content: "";
+    flex: 0 0 100%;
+    order: 3;
+    height: 0;
+  }
+  html.reotaku-legacy-sections .yt-filter-chipgroup--wrap > :nth-child(1) { order: 0; }
+  html.reotaku-legacy-sections .yt-filter-chipgroup--wrap > :nth-child(2) { order: 1; }
+  html.reotaku-legacy-sections .yt-filter-chipgroup--wrap > :nth-child(3) { order: 2; }
+  html.reotaku-legacy-sections .yt-filter-chipgroup--wrap > :nth-child(4) {
+    order: 4;
+    margin-top: 6px;
+  }
+  html.reotaku-legacy-sections .yt-filter-chipgroup--wrap > :nth-child(5) {
+    order: 5;
+    margin-top: 6px;
+  }
+  html.reotaku-legacy-sections .yt-filter-chipgroup--wrap .yt-chip {
+    white-space: nowrap !important;
+  }
+  html.reotaku-legacy-sections .yt-filter-chipgroup--wrap > :nth-child(4),
+  html.reotaku-legacy-sections .yt-filter-chipgroup--wrap > :nth-child(5) {
+    padding-inline: 10px !important;
+    font-size: 12.5px !important;
+  }
+}
+html.reotaku-legacy-sections .anime-details-pane--episodes .wr-media-row__hit {
+  max-inline-size: 100%;
+}
+
+/* Auth dialogs in the captured sections carry the RE:OTAKU wordmark, not the source product's lockup. */
+html.reotaku-legacy-sections .auth-brand {
+  display: inline-flex;
+  align-items: center;
+  height: 43px;
+  color: #fff;
+  font: 800 26px/1 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: .02em;
+}
+
+/* Details hero order: title, chips, synopsis, actions, then a compact cast row. The big cast circles used to push
+   "Ver ahora" and the tabs below the first screen. */
+html.reotaku-legacy-sections .anime-details-spot .spot-copy:has(.reotaku-details-extras) {
+  display: flex;
+  flex-direction: column;
+}
+html.reotaku-legacy-sections .anime-details-spot .reotaku-details-extras { display: contents; }
+html.reotaku-legacy-sections .anime-details-spot .spot-title { order: 0; }
+html.reotaku-legacy-sections .anime-details-spot .spot-copy .meta { order: 1; }
+html.reotaku-legacy-sections .anime-details-spot .reotaku-details-extras .ln98 { order: 2; }
+html.reotaku-legacy-sections .anime-details-spot .spot-syn-wrap { order: 3; }
+html.reotaku-legacy-sections .anime-details-spot .spot-copy .actions { order: 4; }
+html.reotaku-legacy-sections .anime-details-spot .reotaku-details-extras .cast106 { order: 5; margin: 20px 0 4px; }
+.reotaku-details-extras .cast106 h3 { font-size: 17px; margin-bottom: 10px; }
+.reotaku-details-extras .cast106 figure { width: 76px; }
+.reotaku-details-extras .cast106-c { width: 76px; height: 76px; }
+.reotaku-details-extras .cast106-c img:first-child { width: 76px; height: 76px; }
+.reotaku-details-extras .cast106-va { width: 30px; height: 30px; border-width: 2px; }
+.reotaku-details-extras .cast106 b { margin-top: 7px; font-size: 12.5px; }
+.reotaku-details-extras .cast106 small { font-size: 11px; }
+
+/* RE:OTAKU keeps anime relations and comments, not the manga rail or Tonkotsu promotion. */
+.wr-shelf:has(.wr-rel--manga),
+.wr-rel--manga,
+.tk-promo { display: none !important; }

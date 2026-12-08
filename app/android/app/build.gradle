@@ -1,0 +1,138 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace = "com.reotaku.app"
+    compileSdk = rootProject.ext.compileSdkVersion
+    defaultConfig {
+        // Overridable so the same tree can update each build already installed on a device:
+        //   sh ./gradlew assembleDebug -PappId=com.reotaku.app
+        applicationId (project.findProperty("appId") ?: "com.reotaku.latestqa")
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode Integer.parseInt((project.findProperty("verCode") ?: "80").toString())
+        versionName((project.findProperty("verName") ?: "2.3.0").toString())
+        // -PtvOnly=true builds the television APK: only the TV interface, no translation library, installs beside the phone app.
+        buildConfigField "boolean", "TV_ONLY", (project.findProperty("tvOnly")?.toString()?.toBoolean() ? "true" : "false")
+        buildConfigField "String", "UPDATE_FEED", "\"${project.findProperty("updateFeed") ?: ""}\""   // private builds: the owner's own download page on the home Wi-Fi
+        buildConfigField "String", "UPDATE_REPO", "\"greenman9909-cmd/Re-Otaku\""   // public releases only; a private repository simply shows no update
+        resValue "string", "tv_build", "1"
+    }
+    if (project.findProperty("tvOnly")?.toString()?.toBoolean()) {
+        sourceSets { main { assets.srcDirs = ['src/tv-assets'] } }
+        packagingOptions { jniLibs { excludes += ['**/libtranslate_jni.so'] } }
+    }
+    // -PphoneAbis=true (public phone release): only the two ARM ABIs real phones use, native libraries compressed in
+    // the APK. The on-device translator library is ~16 MB per ABI; x86/x86_64 copies only serve PC emulators.
+    if (project.findProperty("phoneAbis")?.toString()?.toBoolean()) {
+        defaultConfig { ndk { abiFilters 'arm64-v8a', 'armeabi-v7a' } }
+        packagingOptions { jniLibs { useLegacyPackaging = true } }
+    } else if (project.findProperty("abi")) {
+        def singleAbi = project.findProperty("abi").toString().trim()
+        if (singleAbi) {
+            defaultConfig { ndk { abiFilters singleAbi } }
+            packagingOptions { jniLibs { useLegacyPackaging = true } }
+        }
+    }
+    buildFeatures {
+        buildConfig = true
+        resValues = true
+    }
+    // Opt-in distribution build: emit one APK per ABI plus a universal APK.
+    // The default remains unsplit so the normal debug rebuild/install flow is unchanged.
+    if (project.findProperty("abiSplits")?.toString()?.toBoolean()) {
+        splits {
+            abi {
+                enable true
+                reset()
+                include 'armeabi-v7a', 'arm64-v8a', 'x86', 'x86_64'
+                universalApk true
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    androidResources {
+        noCompress += ['woff2', 'woff', 'png', 'jpg', 'webp', 'gif']
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // Signed with the local debug key so the APK installs for testing.
+            // Replace with your own upload keystore before publishing to a store.
+            signingConfig signingConfigs.debug
+        }
+    }
+}
+
+/* The interface: the RE:OTAKU front-end, built by the website's own build script and packed into the APK.
+   Re-run on every build so the app ships the current source; skipped (keeping the last bundle) when the web
+   project is not next to this one. */
+def webDir = file("../../../reotaku-local")
+def siteAssets = file("src/main/assets/site")
+def frontendCapture = providers.gradleProperty("frontendCapture")
+    .orElse(providers.environmentVariable("REOTAKU_FRONTEND_CAPTURE"))
+def rustMedia = providers.gradleProperty("rustMedia").map { it.toBoolean() }.getOrElse(true)
+def rustSource = file("../../rust/subtitle-sync")
+def rustTarget = layout.buildDirectory.dir("rust")
+def subtitleModule = rustTarget.map { it.file("wasm32-unknown-unknown/release/reotaku_subtitle_sync.wasm") }
+tasks.register("compileRustMedia", Exec) {
+    onlyIf { rustMedia }
+    workingDir rustSource
+    commandLine "cargo", "build", "--locked", "--release", "--target", "wasm32-unknown-unknown",
+        "--target-dir", rustTarget.get().asFile.absolutePath
+    inputs.files(fileTree(rustSource) { include "Cargo.toml", "Cargo.lock", "src/**" })
+    outputs.file(subtitleModule)
+}
+tasks.register('bundleWeb', Exec) {
+    dependsOn("compileRustMedia")
+    onlyIf { webDir.exists() }
+    workingDir = file("../../tools")
+    commandLine 'node', 'bundle-web.mjs', webDir.absolutePath, siteAssets.absolutePath
+    if (rustMedia) args subtitleModule.get().asFile.absolutePath
+    def sectionFrontend = project.findProperty("sectionFrontend")
+    if (!sectionFrontend && android.defaultConfig.applicationId == "com.reotaku.rustlab" && System.getenv("USERPROFILE")) {
+        def localSections = new File(System.getenv("USERPROFILE"), ".gemini/antigravity/scratch/anipm_clone")
+        if (new File(localSections, "index.html").isFile()) sectionFrontend = localSections.absolutePath
+    }
+    if (sectionFrontend) environment "REOTAKU_SECTION_FRONTEND", file(sectionFrontend).absolutePath
+    def capturePath = frontendCapture.isPresent() ? file(frontendCapture.get()) : null
+    if (!capturePath && android.defaultConfig.applicationId == "com.reotaku.rustlab" && System.getenv("USERPROFILE")) {
+        def localCapture = new File(System.getenv("USERPROFILE"), ".gemini/antigravity/scratch/anipm_clone")
+        if (new File(localCapture, "index.html").isFile()) capturePath = localCapture
+    }
+    if (capturePath) environment 'REOTAKU_FRONTEND_CAPTURE', capturePath.absolutePath
+    outputs.upToDateWhen { false }
+}
+preBuild.dependsOn('bundleWeb')
+
+/* A release must name its package explicitly. The default id is the QA one so several QA
+   variants can live side by side; shipping that default installs a separate app with no
+   upgrade path from com.reotaku.app. Debug builds keep the convenience default. */
+def qaAppId = "com.reotaku.latestqa"
+tasks.register("checkReleaseIdentity") {
+    def shippingId = android.defaultConfig.applicationId
+    def explicitId = project.hasProperty("appId")
+    doFirst {
+        if (!explicitId && qaAppId == shippingId) {
+            throw new GradleException("assembleRelease would ship the QA application id '" + shippingId + "'. Re-run with -PappId=com.reotaku.app.")
+        }
+    }
+}
+tasks.configureEach { task -> if (task.name == "preReleaseBuild") task.dependsOn("checkReleaseIdentity") }
+
+dependencies {
+    implementation project(':streamCore')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "androidx.activity:activity:$androidxActivityVersion"
+    implementation "androidx.core:core:$androidxCoreVersion"
+    implementation "androidx.webkit:webkit:$androidxWebkitVersion"
+    implementation "androidx.browser:browser:1.8.0"
+    implementation "com.google.mlkit:translate:17.0.3"
+    // the television player: hardware decoding outside the WebView
+    implementation "androidx.media3:media3-exoplayer:1.8.0"
+    implementation "androidx.media3:media3-exoplayer-hls:1.8.0"
+}

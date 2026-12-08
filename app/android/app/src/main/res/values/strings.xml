@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">RE:OTAKU</string>
+    <string name="title_activity_main">RE:OTAKU</string>
+    <string name="package_name">com.reotaku.app</string>
+    <string name="custom_url_scheme">com.reotaku.app</string>
+    <string name="connection_offline">Sin conexión · tu biblioteca sigue aquí</string>
+    <string name="connection_recovered">Conexión recuperada</string>
+</resources>

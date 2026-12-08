@@ -1,0 +1,500 @@
+/* Offline Asap Condensed webfonts bundled in web-shell/fonts/ */
+/* vietnamese 400 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/asap-condensed-vietnamese-400.woff2") format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext 400 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/asap-condensed-latin-ext-400.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin 400 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/asap-condensed-latin-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese 500 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/asap-condensed-vietnamese-500.woff2") format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext 500 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/asap-condensed-latin-ext-500.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin 500 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/asap-condensed-latin-500.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese 600 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/asap-condensed-vietnamese-600.woff2") format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext 600 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/asap-condensed-latin-ext-600.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin 600 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/asap-condensed-latin-600.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese 700 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/asap-condensed-vietnamese-700.woff2") format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext 700 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/asap-condensed-latin-ext-700.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin 700 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/asap-condensed-latin-700.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese 800 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/asap-condensed-vietnamese-800.woff2") format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext 800 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/asap-condensed-latin-ext-800.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin 800 */
+@font-face {
+  font-family: "Asap Condensed";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("fonts/asap-condensed-latin-800.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* RE:OTAKU glass layer. Loaded last. Glass only on floating chrome (tab bar, search, player button);
+   content stays opaque. Doubled ids outrank the older layers. */
+html.app-android:not(.app-tv) {
+  --gl-fill: color-mix(in srgb, var(--app-surface) 56%, transparent);
+  --gl-edge: rgb(255 255 255 / .16);
+  --gl-blur: blur(26px) saturate(1.45);
+}
+html.app-android[data-app-appearance="light"]:not(.app-tv) { --gl-edge: rgb(20 24 34 / .14); }
+.brand-mark { display: block; color: #fff; }
+
+/* ---- Tab bar: five tabs in one capsule, search on its own ---- */
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 {
+  position: fixed !important; top: auto !important; z-index: 85;
+  left: 10px !important; right: 10px !important; width: auto !important; max-width: 460px; margin-inline: auto !important;
+  bottom: calc(12px + var(--sab, env(safe-area-inset-bottom, 0px))) !important;
+  height: 58px !important; padding: 0 !important; gap: 0 !important; overflow: visible !important;
+  background: none !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important;
+  -webkit-backdrop-filter: none !important; backdrop-filter: none !important; mask: none !important; -webkit-mask: none !important;
+  display: flex !important; align-items: stretch !important;
+}
+html.app-android:not(.app-tv):not(.app-player-fs) body #app {
+  padding-bottom: calc(92px + var(--sab, env(safe-area-inset-bottom, 0px))) !important;
+}
+@media (min-width: 1024px) {
+  html.app-android:not(.app-tv) body #app { padding-bottom: calc(86px + env(safe-area-inset-bottom, 0px)) !important; }
+}
+@media (min-width: 700px) {
+  /* The website's 1fr track could grow to the longest unwrapped row and clip both columns. */
+  html.app-android:not(.app-tv) body #app .dpage {
+    padding-top: clamp(100px, 24vh, 240px);
+  }
+  html.app-android:not(.app-tv) body #app .dgrid {
+    grid-template-columns: minmax(0, clamp(176px, 24vw, 260px)) minmax(0, 1fr);
+    gap: clamp(16px, 3vw, 32px);
+  }
+  html.app-android:not(.app-tv) body #app .dgrid > * { min-width: 0; }
+  html.app-android:not(.app-tv) body #app .dmain > .acts { max-width: 540px; }
+  html.app-android:not(.app-tv) body #app .daside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+  html.app-android:not(.app-tv) body #app .daside > .poster { max-width: 180px; }
+  html.app-android:not(.app-tv) body #app .daside > .meta {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 12px;
+    margin: 0;
+    padding: 12px;
+    border-radius: 14px;
+  }
+  html.app-android:not(.app-tv) body #app .daside > .meta > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+/* older home rules carry three ids; the tab bar also stays put while scrolling */
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar#tabbar.nb102 { background: none !important; background-color: transparent !important; box-shadow: none !important; will-change: auto !important; }
+html.app-android:not(.app-tv) body:not(:has(.rp-expanded)) #tabbar#tabbar#tabbar#tabbar.nb102.hide { transform: none !important; opacity: 1 !important; visibility: visible !important; pointer-events: auto !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar#tabbar.nb102 > .nb102-pill { background: rgb(255 255 255 / .12) !important; border: 0 !important; }
+html.app-android:not(.app-tv) body #hdr#hdr.hdr { padding-inline: 20px !important; gap: 4px !important; }
+/* scroll edge: content fades out before it reaches the logo and icons */
+html.app-android:not(.app-tv) body #hdr#hdr.hdr.scrolled::before {
+  content: "" !important; display: block !important; position: absolute !important; z-index: -1 !important; inset: 0 0 -22px !important; opacity: 1 !important; pointer-events: none;
+  background: linear-gradient(180deg, var(--app-canvas) 0%, var(--app-canvas) 76%, transparent 100%) !important;
+  inset: 0 0 -26px !important; -webkit-backdrop-filter: blur(22px) saturate(1.6) !important; backdrop-filter: blur(22px) saturate(1.6) !important;
+}
+html.app-android:not(.app-tv) body #hdr#hdr .sitebar__actions { gap: 4px !important; margin: 0 !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102::after { content: none !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102::before {
+  content: "" !important; position: absolute; inset: 0 60px 0 0; border-radius: 29px; opacity: 1 !important; display: block !important;
+}
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102::before,
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > [data-r="search"] {
+  background: var(--gl-fill) !important; border: 1px solid var(--gl-edge) !important;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .1), 0 10px 30px rgb(0 0 0 / .32) !important;
+  -webkit-backdrop-filter: var(--gl-blur) !important; backdrop-filter: var(--gl-blur) !important;
+}
+html.app-android:not(.app-tv) body #tabbar#tabbar > :is(.frost-rim, .nav-ind) { display: none !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar > .nb102-off { display: none !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > :is(a, button):not(.nb102-off) {
+  position: relative; z-index: 1; display: flex !important; flex-direction: column !important; align-items: center !important;
+  justify-content: center !important; gap: 3px !important; height: 58px !important; min-height: 0 !important; min-width: 0 !important;
+  margin: 0 !important; padding: 0 !important; color: var(--app-secondary-ink) !important; text-align: center !important;
+  border-radius: 29px;
+}
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > a:not(.nb102-off) { flex: 1 1 0 !important; max-width: none !important; width: auto !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > [data-r="search"]:not(.nb102-off) {
+  order: 99 !important; flex: 0 0 52px !important; width: 52px !important; height: 52px !important; align-self: center !important; margin-left: 8px !important; border-radius: 50% !important;
+}
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > [data-r="search"] > :is(span, i) { display: none !important; }
+.gl-ic { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 2.1; stroke-linecap: round; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > [data-r="search"] > svg.gl-ic { display: block !important; flex: none !important; color: var(--app-ink) !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > a > i { font-size: 20px !important; width: 22px; height: 22px; flex: 0 0 22px !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar#tabbar.tabbar.nb102 > a > span {
+  width: 100%; text-align: center !important; font-size: clamp(8.2px, 2.25vw, 9.5px) !important; font-weight: 600 !important; letter-spacing: -.025em !important;
+  padding-inline: 2px !important; box-sizing: border-box !important; white-space: nowrap; overflow: visible !important; text-overflow: clip !important; margin: 0 !important;
+}
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > a.on:not(.nb102-off) { color: var(--app-brand) !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > a.on :is(i, span) { color: inherit !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > .nb102-pill {
+  z-index: 0; top: 4px !important; bottom: auto !important; height: 52px !important; border-radius: 26px !important;
+  background: rgb(255 255 255 / .1) !important; border: 0 !important; box-shadow: none !important; scale: .92 1;
+}
+
+/* ---- Header: logo, drawer, notifications, account. Search lives in the tab bar; hidden ghost slots collapsed. ---- */
+html.app-android:not(.app-tv) body #hdr#hdr :is(#hSearch, #hSync, #hChat, #menuBtn, .sitebar__slot--chat, .sitebar__slot--sync, .sitebar__slot--more),
+html.app-android:not(.app-tv) body #hdr#hdr .sitebar__slot:has(> :is(#hSync, #hSearch, #hChat, #menuBtn)) { display: none !important; }
+html.app-android:not(.app-tv) body #hdr#hdr .sitebar__actions { align-items: center !important; gap: 2px !important; margin: 0 !important; padding: 0 !important; }
+html.app-android:not(.app-tv) body #hdr#hdr .sitebar__slot--bell,
+html.app-android:not(.app-tv) body #hdr#hdr .sitebar__actions #hBell,
+html.app-android:not(.app-tv) body #hdr#hdr > .gl-drawer .gl-arrow,
+html.app-android:not(.app-tv) body #hdr#hdr > .gl-me {
+  width: 40px !important; min-width: 40px !important; height: 40px !important; min-height: 40px !important; flex: 0 0 40px !important;
+  margin: 0 !important; padding: 0 !important;
+  display: grid !important; place-items: center !important;
+}
+html.app-android:not(.app-tv) body #hdr#hdr > .gl-drawer { margin-left: auto !important; margin-right: 0 !important; height: 40px !important; gap: 0 !important; }
+
+/* ---- Launch, welcome, sign-in: the mark and nothing else ---- */
+html.app-android:not(.app-tv) dialog.app-welcome { --setup-surface: #000; background: #000; }
+html.app-android:not(.app-tv) .welcome-intro :is(.welcome-art, .welcome-scrim, .welcome-brand, .welcome-motion) { display: none !important; }
+html.app-android:not(.app-tv) .welcome-intro .brand-mark { position: absolute; inset: 34% 0 auto; margin-inline: auto; width: min(176px, 46vw); }
+html.app-android:not(.app-tv) .welcome-intro h1#welcomeTitle { inset: auto 0 22%; text-shadow: none; }
+html.app-android:not(.app-tv) .welcome-intro h1 span,
+html.app-android:not(.app-tv) .welcome-intro h1 span:lang(ja) { font: 600 30px/1.2 var(--f, "Geist", system-ui, sans-serif); animation: gl-in .5s ease both; }
+@keyframes gl-in { from { opacity: 0; } }
+
+/* ---- Player: picture first ---- */
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner .rp-mid :is(.rp-skb, .rp-skf) {
+  background: none !important; border: 0 !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+}
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner .rp-mid .rp-pp {
+  background: rgb(0 0 0 / .3) !important; border: 1px solid rgb(255 255 255 / .18) !important; border-radius: 50% !important; box-shadow: none !important;
+  -webkit-backdrop-filter: blur(14px) saturate(1.3) !important; backdrop-filter: blur(14px) saturate(1.3) !important;
+}
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner .rp-banner-links button {
+  background: none !important; border: 0 !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+  min-width: 44px; min-height: 44px; color: #fff !important; font-size: 13px; text-shadow: 0 1px 4px rgb(0 0 0 / .7);
+}
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner:not(.fs) .rp-resolution { display: none !important; }
+html.app-android:not(.app-tv) body #app#app .rp .rp-spin.playback-rebuffer {
+  width: 44px !important; height: 44px !important; margin: -22px !important; padding: 0 !important; background: none !important; box-shadow: none !important;
+  border-radius: 50% !important; border: 3px solid rgb(255 255 255 / .22) !important; border-top-color: #fff !important; animation: gl-spin .8s linear infinite !important;
+}
+html.app-android:not(.app-tv) body #app#app .rp .rp-spin.playback-rebuffer > * { display: none !important; }
+html.app-android:not(.app-tv) body #app#app .rp.wait.playing .rp-pp { visibility: hidden; }
+@keyframes gl-spin { to { transform: rotate(360deg); } }
+
+/* ---- Under the player: one quiet row ---- */
+html.app-android:not(.app-tv) body #app#app .watch .wctrl106 {
+  display: flex !important; flex-wrap: nowrap !important; align-items: center; gap: 8px !important; overflow: visible !important;
+  background: none !important; border: 0 !important; padding: 12px 0 !important;
+}
+html.app-android:not(.app-tv) body #app#app .watch .wctrl106 > .wc106 {
+  flex: 0 0 44px !important; width: 44px !important; height: 44px !important; min-width: 0 !important; padding: 0 !important; margin: 0;
+  border: 0 !important; border-radius: 50% !important; justify-content: center !important; gap: 0 !important; font-size: 0 !important;
+  background: var(--app-fill) !important; color: var(--app-secondary-ink) !important; box-shadow: none !important;
+}
+html.app-android:not(.app-tv) body #app#app .watch .wctrl106 > .wc106 > :is(svg, i) { font-size: 19px !important; margin: 0 !important; color: inherit !important; background: none !important; }
+html.app-android:not(.app-tv) body #app#app .watch .wctrl106 > .wc106 > span { display: none !important; }
+html.app-android:not(.app-tv) body #app#app .watch .wctrl106 > .wc106[aria-pressed="true"] { background: var(--app-action) !important; color: var(--app-action-ink) !important; }
+/* fullscreen and captions are already on the player (match both Spanish & localized English labels) */
+html.app-android:not(.app-tv) body #app#app .watch .wctrl106 > .wc106:is([aria-label="Pantalla completa"], [aria-label="Audio y subtítulos"], [aria-label="Fullscreen"], [aria-label="Full screen"], [aria-label="Audio & subtitles"], [aria-label="Audio and subtitles"]) { display: none !important; }
+html.app-android:not(.app-tv) body #app#app .watch .wctrl106 > .wc106-sp { display: block !important; flex: 1 1 auto !important; }
+html.app-android:not(.app-tv) body #app#app .watch .wx106-note { display: none !important; }
+html.app-android:not(.app-tv) body #app#app .watch .wx106-row { display: flex !important; flex-wrap: nowrap !important; align-items: center; gap: 10px; }
+html.app-android:not(.app-tv) body #app#app .watch .wx106-row > .wx106-seg { flex: 0 1 190px !important; width: auto !important; margin: 0 !important; }
+html.app-android:not(.app-tv) body #app#app .watch .wx106-row > .dl107-btn { flex: 0 0 auto !important; margin: 0 0 0 auto !important; }
+html.app-android:not(.app-tv) body #app#app .watch :is(.wtitle, #wt) :is(p, [class*="syn"], [class*="desc"]) { background: none !important; }
+
+@media (prefers-reduced-motion: reduce) { .welcome-intro h1 span { animation: none !important; } }
+html.app-android.flat-glass:not(.app-tv) { --gl-fill: var(--app-surface); --gl-blur: none; }
+
+/* ---- List menu: bottom sheet ---- */
+.gl-scrim { position: fixed; inset: 0; z-index: 2990; background: rgb(0 0 0 / .52); animation: gl-in .2s ease both; }
+html.app-android:not(.app-tv) body > .qmenu.qmenu.qmenu {
+  position: fixed !important; z-index: 3000 !important; inset: auto 8px calc(8px + var(--sab, env(safe-area-inset-bottom, 0px))) !important; width: auto !important; min-width: 0 !important; max-width: 480px !important; margin-inline: auto !important;
+  max-height: 82svh !important; overflow-y: auto; padding: 22px 10px 10px !important; border-radius: 30px !important; border: 1px solid var(--gl-edge) !important;
+  background: color-mix(in srgb, var(--app-surface) 82%, transparent) !important; -webkit-backdrop-filter: blur(34px) saturate(1.5) !important; backdrop-filter: blur(34px) saturate(1.5) !important;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .08), 0 18px 50px rgb(0 0 0 / .5) !important; color: var(--app-ink) !important;
+  transform-origin: 50% 100% !important; animation: gl-sheet .3s cubic-bezier(.23,1,.32,1) both !important;
+}
+@keyframes gl-sheet { from { transform: translateY(70%); opacity: .3; } }
+html.app-android:not(.app-tv) body > .qmenu.qmenu.qmenu {
+  &::before { content: "" !important; position: absolute !important; inset: 8px auto auto 50% !important; width: 36px !important; height: 5px !important; margin-left: -18px; border-radius: 3px; background: rgb(255 255 255 / .28) !important; }
+  & .qm-h { display: flex !important; align-items: center; gap: 12px !important; padding: 4px 10px 14px !important; margin: 0 !important; border: 0 !important; }
+  & .qm-h img { width: 44px !important; height: 62px !important; border-radius: 9px !important; object-fit: cover; }
+  & .qm-h b { display: block; font-size: 17px !important; font-weight: 650 !important; color: var(--app-ink) !important; }
+  & .qm-h small { font-size: 13px !important; color: var(--app-muted) !important; }
+  & > button {
+    display: flex !important; align-items: center !important; gap: 14px !important; width: 100% !important; min-height: 52px !important; padding: 0 14px !important; margin: 0 !important; border: 0 !important; border-radius: 16px !important;
+    background: none !important; color: var(--app-ink) !important; font-size: 16px !important; font-weight: 500 !important; text-align: left;
+  }
+  & > button:active { background: var(--app-fill) !important; }
+  & > button::before, & > button::after { content: none !important; }
+  & > button .qm-i { width: 24px !important; height: 24px !important; display: grid !important; place-items: center; background: none !important; border: 0 !important; color: var(--app-secondary-ink) !important; }
+  & > button .qm-i :is(svg, i) { width: 21px !important; height: 21px !important; font-size: 21px !important; color: inherit !important; }
+  & > button[aria-checked="true"] { background: var(--app-fill) !important; font-weight: 600 !important; }
+  & > button[aria-checked="true"] .qm-i { color: var(--app-brand) !important; }
+  & > button > .ok { order: 3; margin-left: auto !important; color: var(--app-brand) !important; width: 19px !important; height: 19px !important; font-size: 19px !important; position: static !important; }
+  & > button.danger, & > button.danger .qm-i { color: #ff6961 !important; }
+  & .qm-sep { height: 1px !important; margin: 6px 14px !important; background: rgb(255 255 255 / .1) !important; }
+}
+@media (prefers-reduced-motion: reduce) { html.app-android body > .qmenu.qmenu.qmenu, .gl-scrim { animation: none !important; } }
+
+/* one message at a time: the undo bar already says it */
+html.app-android:not(.app-tv) body:has(> .app-undo) #toasts { display: none !important; }
+html.app-android:not(.app-tv) body > .app-undo { bottom: calc(84px + var(--sab, env(safe-area-inset-bottom, 0px))) !important; border-radius: 20px !important; }
+
+/* ---- sign in / create account ---- */
+html.app-android:not(.app-tv) body #modal > .box.auth99-box { background: color-mix(in srgb, var(--app-surface) 88%, transparent) !important; background-image: none !important; -webkit-backdrop-filter: blur(34px) saturate(1.5) !important; backdrop-filter: blur(34px) saturate(1.5) !important; border: 1px solid var(--gl-edge) !important; border-radius: 32px !important; box-shadow: 0 20px 60px rgb(0 0 0 / .5) !important; }
+html.app-android:not(.app-tv) body .auth99 {
+  position: relative; padding: 34px 20px 22px !important;
+  & .auth99-top { display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: flex-start !important; gap: 18px !important; margin: 0 0 22px !important; padding: 0 !important; }
+  & .auth99-top .brand-mark { width: 128px; height: auto; }
+  & .auth99-top h2 { margin: 0 !important; font-size: 24px !important; font-weight: 700 !important; text-align: center !important; }
+  & .auth99-x { position: absolute !important; top: 16px; right: 16px; width: 40px !important; height: 40px !important; border: 0 !important; border-radius: 50% !important; background: rgb(120 120 128 / .24) !important; }
+  & .auth99-lead { display: none !important; }
+  & .auth99-oa { display: grid !important; gap: 10px !important; margin: 0 !important; }
+  & .auth99-oa button { display: flex !important; align-items: center; justify-content: center; gap: 12px !important; width: 100% !important; height: 54px !important; margin: 0 !important; border: 0 !important; border-radius: 27px !important; box-shadow: none !important; font-size: 16.5px !important; font-weight: 600 !important; background: rgb(120 120 128 / .26) !important; background-image: none !important; color: var(--app-ink) !important; }
+  & .auth99-oa button.g { background: #fff !important; color: #000 !important; }
+  & .auth99-oa button:active, & .auth99-go:active { scale: .98; transition: scale .12s; }
+  & .gl-mail svg { width: 22px; height: 22px; }
+  & .auth99-or, & .auth99-f { display: none !important; }
+  &.gl-mail-on .gl-mail { display: none !important; }
+  &.gl-mail-on .auth99-or { display: flex !important; margin: 18px 0 14px !important; }
+  &.gl-mail-on .auth99-f { display: grid !important; gap: 10px !important; animation: gl-in .25s ease both; }
+  & .auth99-fl { margin: 0 !important; border: 0 !important; border-radius: 18px !important; background: rgb(120 120 128 / .2) !important; box-shadow: none !important; }
+  & .auth99-fl:focus-within { box-shadow: 0 0 0 2px var(--app-brand) !important; }
+  & .auth99-fl.bad { box-shadow: 0 0 0 2px #ff6961 !important; }
+  & .auth99-go { width: 100% !important; height: 54px !important; margin: 6px 0 0 !important; border: 0 !important; border-radius: 27px !important; background: #fff !important; color: #000 !important; font-size: 17px !important; font-weight: 600 !important; }
+  & .auth99-sw { min-height: 44px; margin: 14px auto 0 !important; font-size: 15px !important; }
+  & .auth99-sw b { text-decoration: none !important; color: var(--app-brand) !important; font-weight: 600 !important; }
+  & .auth99-legal { margin: 4px 0 0 !important; font-size: 12px !important; line-height: 1.4 !important; text-align: center; color: var(--app-muted) !important; }
+}
+html.app-android:not(.app-tv) body .auth99 :is(.auth99-top, .auth99-oa) ~ .gl-none { display: none; }
+/* ---- welcome and language ---- */
+html.app-android:not(.app-tv) dialog.app-welcome {
+  & .welcome-intro .brand-mark { inset: 0 0 auto !important; top: calc(50% - 118px) !important; width: min(210px, 54vw) !important; animation: gl-mark .7s cubic-bezier(.2,1.1,.4,1) both; }
+  & .welcome-intro h1#welcomeTitle { inset: auto 0 calc(96px + 9svh) !important; }
+  & .welcome-start, & .welcome-footer button { display: flex !important; align-items: center; justify-content: center; gap: 8px; min-height: 56px !important; border-radius: 28px !important; background: #fff !important; color: #000 !important; }
+  & .welcome-start svg, & .welcome-footer button svg { width: 19px; height: 19px; }
+  & .welcome-prefs-body h2 { font-size: 34px !important; font-weight: 800 !important; letter-spacing: -.025em !important; }
+  & .welcome-prefs fieldset { border: 0 !important; border-radius: 22px !important; background: #1a1a1c !important; overflow: hidden; }
+  & .welcome-option { min-height: 56px !important; padding-inline: 18px !important; border-radius: 0 !important; background: none !important; font-size: 17px !important; }
+  & .welcome-option:has(input:checked) { background: rgb(255 255 255 / .07) !important; }
+  & .welcome-radio { border: 0 !important; background: none !important; color: transparent !important; }
+  & .welcome-option:has(:checked) .welcome-radio { color: #4da3ff !important; background: none !important; }
+  & .welcome-radio svg { width: 21px; height: 21px; stroke-width: 2.6; }
+  & .welcome-back { border: 0 !important; background: none !important; }
+}
+@keyframes gl-mark { from { opacity: 0; scale: .9; } }
+@media (prefers-reduced-motion: reduce) { .welcome-intro .brand-mark { animation: none !important; } }
+
+/* ---- the highlight: pure CSS, so it can never drift from its tab ---- */
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar#tabbar.nb102 > .nb102-pill { display: none !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102::after {
+  content: "" !important; display: block !important; position: absolute !important; z-index: 0; top: 4px; left: 0; width: calc((100% - 60px) / 5); height: 50px; padding: 0 3px; box-sizing: border-box; border-radius: 25px;
+  background: rgb(255 255 255 / .12) content-box !important; opacity: 0; pointer-events: none; transform: translateX(calc(100% * var(--gl-tab, 0))); transition: transform .34s cubic-bezier(.3,1.1,.4,1), opacity .2s; clip-path: inset(0 3px round 25px);
+  -webkit-mask: none !important; mask: none !important; border: 0 !important; box-shadow: none !important;
+}
+
+/* Global breathing space below the fixed #hdr logo/actions across Browse, New, Library, Community & catalog pages */
+html.app-android:not(.app-tv):not([data-r105="home"]):not([data-r105="watch"]):not([data-r105="title"]) body #app#app#app > .wrap.page,
+html.app-android:not(.app-tv) body #app#app#app > .gl-explore,
+html.app-android:not(.app-tv) body #app#app#app > .gcm,
+html.app-android:not(.app-tv) body #app#app#app > .gl-lib,
+html.app-android:not(.app-tv) body #app#app#app > .gl-new,
+html.app-android:not(.app-tv) body #app#app#app > .gl-cal {
+  padding-top: calc(78px + max(var(--sat, env(safe-area-inset-top, 0px)), 28px)) !important;
+}
+html.app-android:not(.app-tv):not([data-r105="home"]):not(.app-player-fs) body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: max(var(--sat, env(safe-area-inset-top, 0px)), 28px);
+  background: var(--app-canvas, #000000);
+  z-index: 58;
+  pointer-events: none;
+}
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102[data-gl-tab]::after { opacity: 1; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 { overflow: visible !important; isolation: isolate; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102::before { z-index: -1; }
+@media (prefers-reduced-motion: reduce) { html.app-android body #tabbar#tabbar.tabbar.nb102::after { transition: none; } }
+
+html.app-android:not(.app-tv) body #hdr#hdr.hdr { transition: transform .26s cubic-bezier(.3,.8,.3,1) !important; }
+html.app-android:not(.app-tv) body #hdr#hdr.hdr.gl-away:not(.gl-open) { transform: translateY(calc(-100% - 24px)) !important; }
+html.app-android:not(.app-tv) body:has(.gl-explore, .gcm) #hdr#hdr#hdr.hdr.hdr:not(.gl-open), html.app-android[data-r105="title"]:not(.app-tv) body #hdr#hdr#hdr.hdr.hdr:not(.gl-open) { transform: none !important; }
+/* Title page: the header stays (it carries Back), so once scrolled it gets a solid canvas with a short soft tail;
+   episode titles and stills no longer slide visibly under the icons. */
+html.app-android[data-r105="title"]:not(.app-tv) body #hdr#hdr#hdr.hdr.scrolled::before { inset: 0 0 -26px !important; height: auto !important; background: linear-gradient(to bottom, var(--app-canvas, #000) 0, var(--app-canvas, #000) 76%, transparent 100%) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; -webkit-mask: none !important; mask: none !important; opacity: 1 !important; }
+/* Explorar: the header and the sort bar are one solid block, so posters never show above it */
+html.app-android:not(.app-tv) body:has(.gl-explore, .gcm) #hdr#hdr#hdr.hdr.scrolled::before { inset: 0 0 -26px !important; height: auto !important; background: linear-gradient(180deg, var(--app-canvas) 0%, var(--app-canvas) 76%, transparent 100%) !important; -webkit-backdrop-filter: blur(22px) saturate(1.6) !important; backdrop-filter: blur(22px) saturate(1.6) !important; -webkit-mask: none !important; mask: none !important; opacity: 1 !important; }
+
+/* TABLET-FIT (2 Dec 2026, DIS-01): tablets (600-1023 px layout, incl. landscape rendered at 1000 px) get exactly the phone's bar:
+   the website's tablet rules centred it with left:50% + translateX(-50%) while this sheet pins left/right, pushing it half off-screen,
+   and they swapped the search button for four extra tabs that overflowed the pill. */
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 { transform: none !important; translate: none !important; width: auto !important; max-width: 460px !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > .t58-hide:not(:last-child) { display: none !important; }
+html.app-android:not(.app-tv) body #tabbar#tabbar.tabbar.nb102 > .tb68-hide { display: flex !important; order: 99 !important; } /* the round search button sits last, in the slot the pill leaves free, as on phones */
+html.app-android:not(.app-tv) body #app .hero .dots { left: 0 !important; right: 0 !important; transform: none !important; width: auto !important; justify-content: center !important; }
+/* TABLET-FIT: the quick-view art is 2:1 with a height cap; on a wide card the cap shrank its width too (504 px art in a 760 px card) */
+html.app-android:not(.app-tv) body .qv97-art { width: 100% !important; justify-self: stretch !important; }
+/* TABLET-FIT rails (3 Dec 2026, owner video): Home rows were sized as a share of the screen width (posters 48vw, wide cards 64vw,
+   ranking 62-66vw, picks 100vw - 56px), which on a tablet or a phone in landscape made every card half the screen or more.
+   From 600 px the rows keep phone-like card sizes and show more cards across instead. */
+@media (min-width: 600px) {
+  html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > [data-r="search"] {
+    display: flex !important;
+    flex: 0 0 52px !important;
+    width: 52px !important;
+    height: 52px !important;
+    min-width: 0 !important;
+    margin: 0 0 0 8px !important;
+    border-radius: 50% !important;
+  }
+  html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > [data-r="search"] > :is(i, span, svg:not(.gl-ic)) {
+    display: none !important;
+  }
+  html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102::after {
+    width: calc((100% - 60px) / 5);
+  }
+  html.app-android:not(.app-tv) {
+    --tablet-poster: clamp(126px, 14vw, 176px);
+    --tablet-wide-card: clamp(214px, 25vw, 316px);
+    --tablet-grid-poster: 132px;
+  }
+  html.app-android[data-gl-cards="compact"]:not(.app-tv) {
+    --tablet-poster: clamp(110px, 12vw, 146px);
+    --tablet-wide-card: clamp(188px, 21vw, 264px);
+    --tablet-grid-poster: 114px;
+  }
+  html.app-android[data-gl-cards="large"]:not(.app-tv) {
+    --tablet-poster: clamp(156px, 17vw, 213px);
+    --tablet-wide-card: clamp(244px, 28vw, 370px);
+    --tablet-grid-poster: 170px;
+  }
+  html.app-android:not(.app-tv) body #app#app#app#app > .sec .rail.rail:not(.wide) { grid-auto-columns: var(--tablet-poster) !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app > .sec .rail.rail.wide { grid-auto-columns: var(--tablet-wide-card) !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app > .sec .rail.rail.wide > a.lc.lc { flex: none !important; width: auto !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app > .sec.hr-top .rail.rail:not(.wide) { grid-auto-columns: clamp(180px, 24vw, 280px) !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app > .sec.hr-pick .rail.rail:not(.wide) { grid-auto-columns: clamp(250px, 30vw, 380px) !important; }
+  /* "Most watched": the No. 1 card and the ranking list sit side by side instead of a screen-filling card over a screen-wide list */
+  html.app-android:not(.app-tv) body #app#app#app#app > .hr-top .ch { display: grid !important; grid-template-columns: minmax(0, clamp(240px, 32vw, 420px)) minmax(0, 1fr) !important; gap: 20px !important; align-items: center !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app > .hr-top .ch > .ch-1 { width: auto !important; max-width: none !important; margin: 0 !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app > .hr-top .ch > .rail.ch-cols { grid-auto-columns: 100% !important; min-width: 0 !important; margin: 0 !important; padding-inline: 0 !important; }
+  html.app-android:not(.app-tv) body #app#app#app#app > .hr-top .ch > .rail.ch-cols > .ch-col { width: auto !important; }
+  html.app-android:not(.app-tv) body #app#app#app :is(.xp-grid, .grid:has(> a.pc), .l62-grid) {
+    grid-template-columns: repeat(auto-fill, minmax(var(--tablet-grid-poster), 1fr)) !important;
+  }
+  html.app-android:not(.app-tv) body #app#app#app .lx-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important;
+  }
+  html.app-android:not(.app-tv) body #app .rail.xp-tiles.xp-tiles {
+    grid-auto-columns: clamp(140px, 22vw, 232px) !important;
+  }
+}

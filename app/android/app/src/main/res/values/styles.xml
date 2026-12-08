@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Near-black window, matching the website's boot screen, so there is never a white flash. -->
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#0A0A0A</item>
+        <item name="colorPrimaryDark">#0A0A0A</item>
+        <item name="colorAccent">#EFEFEF</item>
+        <item name="android:windowBackground">@drawable/launch_screen</item>
+        <item name="android:statusBarColor">#0A0A0A</item>
+        <item name="android:navigationBarColor">#0A0A0A</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="AppTheme.Player" parent="AppTheme">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

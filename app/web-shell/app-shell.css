@@ -1,0 +1,312 @@
+/* RE:OTAKU Android app shell: only what a phone app needs on top of the site's own styles (no redesign). */
+html.app-android { -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+html.app-android a, html.app-android button { -webkit-touch-callout: none; }
+/* the WebView sits between the status bar and the navigation bar (native insets), so the page needs no extra
+   safe-area padding of its own */
+
+/* website-only items: the app blocks pop-ups itself (no ad-blocker extension to suggest), and it is not a
+   website to copy the address of */
+html.app-android .st2-ab,html.app-android #homeCopyDomain{display:none!important}
+/* the website footer (legal links, keyboard hint) has no place in the app */
+html.app-android footer.foot,html.app-android .skip{display:none!important}
+
+/* live chat: message actions only on the message you tap, as a small pill; pinning is for moderators, not in the app */
+html.app-android .cr53-act{display:none!important}
+html.app-android .cr53.act-open .cr53-act{display:flex!important;align-items:center;gap:2px;align-self:start;height:auto;width:auto;padding:3px;margin-top:4px;border-radius:999px!important}
+html.app-android .cr53-act [data-a="pin"],html.app-android .cm53-tb[data-t="pins"],html.app-android .cm53-mod{display:none!important}
+html.app-android .cr53.act-open{background:rgba(255,255,255,.04);border-radius:14px}
+
+
+html.app-android { --app-motion: cubic-bezier(.23,1,.32,1); }
+html.app-android .rp :is(.rp-top,.rp-mid,.rp-bot,.rp-scrim,.rp-intro,.rp-nextep) {
+  transition: opacity 180ms var(--app-motion);
+}
+html.app-android .rp :is(.rp-top,.rp-bot) { transform: none; }
+html.app-android .rp .rp-b {
+  min-width: 44px;
+  min-height: 44px;
+  transition: transform 100ms var(--app-motion);
+}
+html.app-android .rp .rp-b:active { transform: scale(.97); transition-duration: 160ms; }
+html.app-android .rp .rp-b:hover { background: rgba(30,30,34,.38); }
+html.app-android .rp .rp-bar { min-height: 26px; }
+html.app-android .rp .rp-bar::before,
+html.app-android .rp :is(.rp-fill,.rp-buf) { height: 5px; transition: none; }
+html.app-android .rp-subs { transition: none; }
+html.app-android .rp-err { display: grid; place-content: center; justify-items: center; gap: 12px; }
+html.app-android .rp-err .rp-msg { position: static; padding: 0; transform: none; margin: 0; }
+
+/* Android setup uses the same surfaces and controls across all three screens. */
+html.app-android {
+  --setup-surface: #000;
+  --setup-field: #151515;
+  --setup-line: #303030;
+  --setup-ink: #f5f5f5;
+  --setup-muted: #aaa;
+  --setup-control: #eee;
+  --setup-control-ink: #101010;
+  --setup-gutter: 20px;
+}
+html.app-android .ob64 .ob64-sheet { background: var(--setup-surface) !important; }
+html.app-android .ob64 .ob64-go { background: var(--setup-control); color: var(--setup-control-ink); }
+html.app-android dialog.app-welcome {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  display: block;
+  background: var(--setup-surface);
+  color: var(--setup-ink);
+  overflow: hidden;
+  transition: none;
+}
+.app-welcome::backdrop { background: var(--setup-surface); }
+.app-welcome [hidden] { display: none !important; }
+.welcome-art, .welcome-scrim {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.welcome-art { object-fit: cover; object-position: 50% 37%; }
+.welcome-scrim {
+  background: linear-gradient(180deg,rgba(18,18,22,.64),transparent 24%,transparent 44%,rgba(18,18,22,.53) 73%,var(--setup-surface) 100%);
+}
+.welcome-intro { position: absolute; inset: 0; text-align: center; }
+.welcome-brand {
+  position: absolute;
+  inset: clamp(26px, 5vh, 48px) 0 auto;
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: .24em;
+}
+.welcome-intro h1#welcomeTitle {
+  position: absolute;
+  inset: auto 0 clamp(106px, 17vh, 168px);
+  margin: 0;
+  color: var(--setup-ink);
+  text-shadow: 0 3px 28px rgba(26,10,17,.62);
+  pointer-events: none;
+}
+.welcome-intro h1 span {
+  display: inline-block;
+  padding: .08em .08em .16em;
+  font: 500 clamp(72px, 22vw, 122px)/.95 "Dancing Script", cursive;
+  animation: welcome-write 920ms var(--app-motion) both;
+}
+.welcome-intro h1 span:lang(ja) { font: 500 clamp(45px, 14vw, 72px)/1.15 "Noto Serif CJK JP", serif; }
+@keyframes welcome-write {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0); }
+}
+.welcome-motion {
+  position: absolute;
+  top: clamp(16px, 4vh, 40px);
+  right: 18px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 50%;
+  background: rgba(18,18,22,.68);
+  color: white;
+  cursor: pointer;
+}
+.welcome-start,.welcome-footer button {
+  border: 0;
+  min-height: 54px;
+  border-radius: 999px;
+  padding: 0 20px;
+  display: grid;
+  place-items: center;
+  font: 600 17px/1.2 var(--f, system-ui);
+  letter-spacing: -.01em;
+  background: var(--setup-control);
+  color: var(--setup-control-ink);
+  cursor: pointer;
+  transition: transform 100ms var(--app-motion);
+}
+.welcome-start:active,.welcome-footer button:active { transform: scale(.97); transition-duration: 160ms; }
+.welcome-start {
+  position: absolute;
+  inset: auto 0 18px;
+  width: min(calc(100% - 2 * var(--setup-gutter)), 520px);
+  margin: auto;
+}
+html.app-android dialog.app-welcome.choosing-language { background: var(--setup-surface); }
+.welcome-language { position: absolute; inset: 0; color: var(--setup-ink); }
+.welcome-language, .welcome-intro { animation: setup-enter 180ms var(--app-motion) both; }
+@keyframes setup-enter { from { opacity: .45; } to { opacity: 1; } }
+.welcome-back {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255,255,255,.08);
+  color: var(--setup-ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 1;
+}
+.welcome-prefs {
+  width: min(100%, 560px);
+  margin-inline: auto;
+  position: absolute;
+  inset: 72px 0 0;
+  display: grid;
+  grid-template-rows: minmax(0,1fr) auto;
+  padding: 0 var(--setup-gutter);
+}
+.welcome-prefs-body { overflow: auto; overscroll-behavior: contain; padding-block: 4px 12px; }
+.welcome-prefs-body h2 {
+  margin: 14px 0 18px;
+  color: var(--setup-ink);
+  font: 600 30px/1.1 var(--f, system-ui);
+  letter-spacing: -.03em;
+}
+.welcome-prefs-body h2:focus { outline: none; }
+.welcome-prefs fieldset {
+  border: 1px solid var(--setup-line);
+  border-radius: 16px;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  background: var(--setup-field);
+}
+.welcome-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding-inline: 16px;
+  min-height: 54px;
+  gap: 12px;
+  font: 560 15px/1.25 var(--f, system-ui);
+  cursor: pointer;
+}
+.welcome-option:first-child { border-radius: 15px 15px 0 0; }
+.welcome-option:last-child { border-radius: 0 0 15px 15px; }
+.welcome-option + .welcome-option { border-top: 1px solid var(--setup-line); }
+.welcome-option input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.welcome-option:has(input:checked) { background: #2c2c32; }
+.welcome-option:has(input:active) { background: #37373f; }
+.welcome-option:has(input:focus-visible) { outline: 2px solid var(--setup-control); outline-offset: -2px; }
+.welcome-radio {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border: 1px solid #686870;
+  border-radius: 50%;
+  color: transparent;
+}
+.welcome-option:has(:checked) .welcome-radio {
+  border-color: var(--setup-control);
+  background: var(--setup-control);
+  color: var(--setup-control-ink);
+}
+.welcome-option:has(:checked) > span[lang] { font-weight: 720; }
+.welcome-footer {
+  padding: 12px 0 18px;
+  background: var(--setup-surface);
+}
+.welcome-footer button {
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  column-gap: 8px;
+}
+.welcome-footer button > span:first-child { grid-column: 2; }
+.welcome-selected-name {
+  justify-self: end;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: #44444c;
+  font-size: 12px;
+  font-weight: 500;
+}
+@media (prefers-reduced-motion: reduce) {
+  .welcome-intro h1 span, .welcome-language, .welcome-intro { animation: none; }
+  .welcome-start,.welcome-footer button { transition: none; }
+  .welcome-start:active,.welcome-footer button:active { transform: none; }
+}
+
+.app-language-row {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: inherit;
+}
+.app-language-row > span { font-weight: 650; }
+.app-language-list { display: grid; border-radius: 14px; overflow: hidden; background: rgba(255,255,255,.04); }
+.app-language-list button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: 0 16px;
+  font: inherit;
+  font-size: 16px;
+  text-align: start;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-top: 1px solid rgba(255,255,255,.07);
+}
+.app-language-list button:first-child { border-top: 0; }
+.app-language-list button:active { background: rgba(255,255,255,.06); }
+.app-language-list button[aria-checked="true"] { font-weight: 650; }
+.app-language-list button[aria-checked="true"]::after {
+  content: "";
+  width: 16px; height: 9px;
+  border: solid currentColor;
+  border-width: 0 0 2.5px 2.5px;
+  transform: translateY(-3px) rotate(-45deg);
+}
+.app-language-go { margin-top: 4px; min-height: 48px; border: 0; border-radius: 14px; background: #fff; color: #0b0b0d; font: inherit; font-size: 16px; font-weight: 700; }
+.app-language-go:active { transform: scale(.98); }
+
+/* PRESS: every tappable control answers the finger at once. :where() keeps specificity at one pseudo-class, so any
+   designed :active state wins; the player keeps its own feedback. */
+:where(html.app-android) :where(button, [role=button], [role=tab], [role=radio], [role=switch], a[href], summary, label[for]):where(:not(:disabled, .rp *, input[type=range])):active { opacity: .72; }
+@media (prefers-reduced-motion: no-preference) { :where(html.app-android) :where(button, [role=button], a.btn):where(:not(:disabled, .rp *)):active { scale: .97; } }
+/* No celebratory motion on action buttons in the app: the button's own on/off state is the feedback. */
+html.app-android :is(.pr98, .k-bell svg, .k-star svg, .k-eye svg, .k-share svg, .k-tap svg) { animation: none !important; }
+html.app-android .done98 { display: none !important; }
+html.app-android button, html.app-android a, html.app-android [role=button], html.app-android [role=tab], html.app-android [role=switch] { touch-action: manipulation; }
+html[data-gl-nocast="1"] .rp-cast { display: none !important; }
+/* Prevent "Community" / long tab labels from truncating to "Communi..." on 411px phones */
+html.app-android:not(.app-tv) body #tabbar.tabbar.nb102 > :is(a, button) > span {
+  max-width: 100% !important;
+  font-size: 9.2px !important;
+  letter-spacing: -.025em !important;
+  padding: 0 1px !important;
+}
+/* Clean full-bleed player inside Android native Picture-in-Picture window */
+html.app-pip #hdr, html.app-pip #tabbar, html.app-pip .wx106-bar, html.app-pip #wt, html.app-pip .side, html.app-pip .rp-top, html.app-pip .rp-mid, html.app-pip .rp-bot, html.app-pip .rp-intro, html.app-pip .rp-nextep { display: none !important; }
+html.app-pip, html.app-pip body, html.app-pip #app, html.app-pip #watch, html.app-pip .rp { position: fixed !important; inset: 0 !important; width: 100vw !important; height: 100vh !important; margin: 0 !important; padding: 0 !important; border-radius: 0 !important; overflow: hidden !important; }
+html.app-pip:not(.native-exo-on), html.app-pip:not(.native-exo-on) body, html.app-pip:not(.native-exo-on) #app, html.app-pip:not(.native-exo-on) #watch, html.app-pip:not(.native-exo-on) .rp { background: #000 !important; }
+/* Profile watch recap chips */
+.pr-recap { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 16px; }
+.pr-rchip { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 999px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.1); font-size: 12.5px; font-weight: 600; color: rgba(255,255,255,.9); }
+.pr-rchip em { font-style: normal; color: rgba(255,255,255,.55); font-weight: 500; }

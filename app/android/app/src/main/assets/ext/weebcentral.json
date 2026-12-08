@@ -1,0 +1,12 @@
+{
+  "id": "weebcentral",
+  "name": "WeebCentral",
+  "author": "RE:OTAKU (parsing adapted from Synthetiq-HQ synthetiq-manga-sources)",
+  "description": "Complete English chapter lists from WeebCentral, for series MangaDex cannot carry.",
+  "version": "1.0.2",
+  "type": "manga-provider",
+  "language": "javascript",
+  "lang": "en",
+  "payloadURI": "weebcentral.js",
+  "permissions": { "hosts": ["weebcentral.com", "*.weebcentral.com", "*.lowee.us", "*.lowee.space", "*.compsci88.com", "*.planeptune.us", "*.lastation.us"] }
+}

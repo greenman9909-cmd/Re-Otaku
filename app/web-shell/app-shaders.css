@@ -1,0 +1,214 @@
+/* RE:OTAKU Native Player Settings Panel (Matches Images 4–9: Settings, Looks, Quality, Sound/EQ, Subtitle Appearance, Upscaler) */
+:root { --rp-vfilter: none; }
+.rp video { filter: var(--rp-vfilter, none); }
+
+/* Unified crisp solid obsidian panel surface in portrait (zero bleed-through from watch pills below) */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-panel.rp-panel {
+  width: min(336px, calc(100vw - 20px)) !important;
+  background: #18181d !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 20px !important;
+  padding: 12px 12px 14px !important;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.82) !important;
+  color: #fff !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp.rp-banner.panel:not(.fs) .rp-panel.rp-panel {
+  position: fixed !important;
+  top: auto !important;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px)) !important;
+  left: 10px !important;
+  right: 10px !important;
+  width: auto !important;
+  max-width: 390px !important;
+  max-height: 70svh !important;
+  margin-inline: auto !important;
+  padding: 14px 14px 16px !important;
+  border-radius: 22px !important;
+  background: #18181d !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp.rp-banner.panel:not(.fs) .rp-panel.rp-panel::before {
+  display: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel > header {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 2px 4px 10px !important;
+  margin: 0 !important;
+  border: 0 !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel > header b {
+  flex: 1 !important;
+  font-size: 16.5px !important;
+  font-weight: 700 !important;
+  color: #fff !important;
+  letter-spacing: -.015em !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel > header button {
+  width: 30px !important;
+  height: 30px !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  color: rgba(255, 255, 255, 0.78) !important;
+  display: grid !important;
+  place-items: center !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel > header button:active {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+/* Main Settings menu rows — Image 4 crisp icon + label + muted value + chevron, zero heavy boxes */
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel .rp-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 1px !important;
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel .rp-list + .rp-list {
+  margin-top: 8px !important;
+  padding-top: 8px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.09) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel .rp-list > button {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  min-height: 41px !important;
+  padding: 6px 8px !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 11px !important;
+  background: transparent !important;
+  color: #fff !important;
+  text-align: left !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel .rp-list > button::before {
+  display: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel .rp-list > button:active {
+  background: rgba(255, 255, 255, 0.09) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel[data-view="main"] .rp-list > button > i.rp-ri,
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel .rp-list > button > i.rp-ri {
+  display: inline-grid !important;
+  place-items: center !important;
+  width: 22px !important;
+  height: 22px !important;
+  flex: 0 0 22px !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  color: rgba(255, 255, 255, 0.88) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel .rp-list > button > i.rp-ri svg {
+  width: 19px !important;
+  height: 19px !important;
+  stroke-width: 1.8 !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel .rp-list > button > span {
+  flex: 1 1 auto !important;
+  font-size: 14.5px !important;
+  font-weight: 550 !important;
+  color: #fff !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel .rp-list > button > em {
+  font-size: 13.5px !important;
+  font-weight: 450 !important;
+  color: rgba(255, 255, 255, 0.56) !important;
+  font-style: normal !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-panel.rp-panel .rp-list > button > svg:last-child {
+  width: 14px !important;
+  height: 14px !important;
+  color: rgba(255, 255, 255, 0.42) !important;
+  margin-left: -2px !important;
+}
+
+/* Shared FX subview primitives */
+.fx-body { display: flex; flex-direction: column; gap: 10px; padding: 2px 2px 4px; }
+.fx-sep { height: 1px; background: rgba(255, 255, 255, 0.09); margin: 4px 0; }
+.fx-chk { font-style: normal; color: #ff9f0a; font-weight: 700; font-size: 15px; flex: none; }
+.fx-note { margin: 4px 2px 0; font-size: 11.5px; line-height: 1.42; color: rgba(255, 255, 255, 0.52); }
+.fx-reset-link { align-self: flex-start; border: 0; background: none; padding: 6px 2px 2px; color: #ff9f0a; font-size: 13px; font-weight: 600; cursor: pointer; }
+
+/* Image 5: Looks 2x4 thumbnail preset grid + 7 clean sliders */
+.fx-look-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 6px; }
+.fx-look-tile { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0; border: 0; background: none; color: rgba(255, 255, 255, 0.65); cursor: pointer; }
+.fx-look-tile.on { color: #fff; font-weight: 700; }
+.fx-look-th { width: 100%; aspect-ratio: 16 / 9; border-radius: 7px; background: linear-gradient(135deg, #2f3344, #1c1d24) center / cover no-repeat; border: 1.5px solid rgba(255, 255, 255, 0.14); display: block; }
+.fx-look-tile.on .fx-look-th { border-color: #fff; box-shadow: 0 0 0 1px #fff; }
+.fx-look-tile small { font-size: 11px; line-height: 1.15; }
+
+.fx-sliders { display: flex; flex-direction: column; gap: 9px; }
+.fx-sl { display: flex; flex-direction: column; gap: 4px; }
+.fx-sl span { display: flex; justify-content: space-between; align-items: center; font-size: 13px; }
+.fx-sl b { font-weight: 600; color: #fff; }
+.fx-sl em { font-style: normal; font-size: 12.5px; color: rgba(255, 255, 255, 0.56); font-variant-numeric: tabular-nums; }
+.fx-sl input[type="range"] { width: 100%; accent-color: #fff; height: 3px; margin: 3px 0; cursor: pointer; }
+
+/* Image 6: Quality rows + HD badge + Data Saver toggle */
+.fx-q-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; padding: 8px 6px; border: 0; border-radius: 10px; background: none; color: #fff; text-align: left; cursor: pointer; }
+.fx-q-row:active { background: rgba(255, 255, 255, 0.08); }
+.fx-q-row b { display: flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #fff; }
+.fx-q-row small { display: block; margin-top: 2px; font-size: 12px; color: rgba(255, 255, 255, 0.54); }
+.fx-q-bdg { font-style: normal; padding: 1px 5px; border-radius: 4px; background: rgba(255, 255, 255, 0.16); color: #fff; font-size: 10px; font-weight: 700; letter-spacing: .03em; }
+.fx-saver-row { display: flex; align-items: center; gap: 10px; padding: 4px 4px 2px; }
+.fx-saver-ic { color: rgba(255, 255, 255, 0.85); display: grid; place-items: center; }
+.fx-saver-row > div { flex: 1; min-width: 0; }
+.fx-saver-row b { display: block; font-size: 14.5px; font-weight: 650; }
+.fx-saver-row small { display: block; font-size: 11.5px; color: rgba(255, 255, 255, 0.54); }
+.fx-switch { position: relative; width: 42px; height: 24px; border-radius: 999px; border: 0; background: rgba(255, 255, 255, 0.22); padding: 2px; cursor: pointer; transition: background 150ms; flex: none; }
+.fx-switch span { display: block; width: 20px; height: 20px; border-radius: 50%; background: #fff; transition: transform 150ms cubic-bezier(.22,1,.36,1); }
+.fx-switch.on { background: #ff9f0a; }
+.fx-switch.on span { transform: translateX(18px); }
+
+/* Image 7: Sound presets + 10-band vertical Equaliser */
+.fx-pills { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+.fx-pills::-webkit-scrollbar { display: none; }
+.fx-pill { flex: 1 0 auto; padding: 7px 11px; border-radius: 9px; border: 0; background: rgba(255, 255, 255, 0.09); color: rgba(255, 255, 255, 0.82); font-size: 12.5px; font-weight: 600; cursor: pointer; }
+.fx-pill.on { background: #fff; color: #0b0b0d; font-weight: 700; }
+.fx-eq-head { display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; }
+.fx-eq-head em { font-style: normal; color: rgba(255, 255, 255, 0.56); font-size: 12.5px; }
+.fx-eq-bars { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 2px; height: 84px; align-items: center; padding: 6px 2px 2px; }
+.fx-eq-col { display: flex; align-items: center; justify-content: center; height: 100%; }
+.fx-eq-col input[type="range"] { width: 72px; transform: rotate(-90deg); accent-color: #fff; cursor: pointer; margin: 0; }
+
+/* Image 8: Subtitle appearance live preview + 5 Aa tiles + rows */
+.fx-sub-prev { position: relative; height: 92px; border-radius: 12px; background: linear-gradient(135deg, #2d2926, #18171c) center / cover no-repeat; display: flex; align-items: flex-end; justify-content: center; padding: 10px 12px; text-align: center; overflow: hidden; }
+.fx-sub-prev::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 25%, rgba(0,0,0,.52)); }
+.fx-sub-prev span { position: relative; z-index: 1; line-height: 1.28; }
+.fx-sub-tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.fx-sub-tile { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0; border: 0; background: none; color: rgba(255, 255, 255, 0.65); cursor: pointer; }
+.fx-sub-tile.on { color: #fff; font-weight: 700; }
+.fx-sub-tile span { width: 100%; aspect-ratio: 1 / 1; border-radius: 10px; background: rgba(255, 255, 255, 0.14); border: 1.5px solid transparent; display: grid; place-items: center; font-size: 16px; font-weight: 700; color: #fff; }
+.fx-sub-tile.on span { border-color: #fff; }
+.fx-aa-standard { background: rgba(15, 16, 20, 0.85) !important; }
+.fx-aa-outline { -webkit-text-stroke: 2px #000; paint-order: stroke fill; }
+.fx-aa-shadow { text-shadow: 0 2px 5px #000, 0 0 3px #000; }
+.fx-aa-yellow { color: #ffe45c !important; -webkit-text-stroke: 2px #000; paint-order: stroke fill; }
+.fx-aa-thick { font-weight: 900 !important; -webkit-text-stroke: 3px #000; paint-order: stroke fill; }
+.fx-sub-tile small { font-size: 10.5px; }
+
+.fx-rows { display: flex; flex-direction: column; gap: 2px; }
+.fx-row { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 38px; padding: 4px 4px; border: 0; border-radius: 9px; background: none; color: #fff; text-align: left; cursor: pointer; }
+.fx-row:active { background: rgba(255, 255, 255, 0.08); }
+.fx-row span { flex: 1; font-size: 14px; font-weight: 600; }
+.fx-row em { display: inline-flex; align-items: center; gap: 6px; font-style: normal; font-size: 13px; color: rgba(255, 255, 255, 0.56); }
+.fx-row i { font-style: normal; color: rgba(255, 255, 255, 0.42); font-size: 16px; }
+.fx-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+
+/* Image 9: Upscaler (Anime4K) rows */
+.fx-up-list { display: flex; flex-direction: column; gap: 2px; }
+.fx-up-row { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 40px; padding: 6px 8px; border: 1px solid transparent; border-radius: 10px; background: none; color: #fff; text-align: left; cursor: pointer; }
+.fx-up-row.on { background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.35); }
+.fx-up-row b { font-size: 14px; font-weight: 650; white-space: nowrap; }
+.fx-up-row span { flex: 1; text-align: right; font-size: 12.5px; color: rgba(255, 255, 255, 0.55); }
+
+/* Settings route card fallback */
+.shd-settings { display: flex; flex-direction: column; gap: 12px; }
+.shd-card { background: #14151c; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; padding: 14px; }
+.shd-card-h { margin-bottom: 10px; }
+.shd-card-h b { font-size: 15px; font-weight: 700; }

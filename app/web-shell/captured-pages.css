@@ -1,0 +1,24 @@
+html.captured-own-nav .captured-page-frame {
+  margin-top: var(--captured-header-height, 62px) !important;
+  height: var(--captured-frame-height, calc(100dvh - 80px)) !important;
+}
+
+#app:has(> .captured-page-frame) {
+  padding: 0 !important;
+  max-width: none !important;
+}
+
+.captured-page-frame {
+  display: block;
+  width: 100%;
+  margin-top: var(--captured-header-height, 62px);
+  height: var(--captured-frame-height, calc(100dvh - 142px));
+  border: 0;
+  background: #08080b;
+  color-scheme: dark;
+}
+
+body:has(.captured-page-frame) .foot,
+body:has(.captured-page-frame) #toTop {
+  display: none !important;
+}

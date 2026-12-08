@@ -1,0 +1,283 @@
+/* RE:OTAKU cinema */
+html.app-android:not(.app-tv) body #app#app#app#app .rp > video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; z-index: 1; background: transparent !important; } html.app-android:not(.app-tv) body #app#app#app .rp.rp-cover > video { object-fit: cover !important; } .rp-held { z-index: 1; } .rp-dim { position: absolute; z-index: 1; inset: 0; background: #000; opacity: var(--dim, 0); pointer-events: none; }
+/* controls: nothing but the glyphs, over a soft scrim */
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-mid .rp-b { background: none !important; border: 0 !important; box-shadow: none !important; filter: drop-shadow(0 2px 14px rgb(0 0 0 / .65)); } html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-mid .rp-pp svg { width: 46px !important; height: 46px !important; } html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-mid .rp-b:active { scale: .86; }
+html.app-android:not(.app-tv) body #app#app#app#app .rp .rp-scrim { z-index: 1; background: linear-gradient(rgb(0 0 0 / .58), rgb(0 0 0 / .3) 32%, rgb(0 0 0 / .34) 56%, rgb(0 0 0 / .84)) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-spin.playback-rebuffer { opacity: 0 !important; } html.app-android:not(.app-tv) body #app#app#app#app#app .rp.started.wait.playing .rp-spin.playback-rebuffer { opacity: 1 !important; }
+.rp-hud { position: absolute; z-index: 30; left: 50%; top: 9%; translate: -50% 0; min-width: 52px; padding: 10px 16px; border-radius: 24px; display: flex; align-items: center; justify-content: center; gap: 12px; background: rgb(20 20 22 / .72); box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .25); color: #fff; opacity: 0; transition: opacity .2s; pointer-events: none; font-size: 18px; } .rp-hud.on { opacity: 1; } .rp-hud svg { width: 24px; height: 24px; } .rp-hud i { display: block; position: relative; width: 120px; height: 6px; border-radius: 3px; background: rgb(255 255 255 / .22); overflow: hidden; rotate: 0deg; } .rp-hud i u { position: absolute; left: 0; bottom: 0; top: 0; width: 100%; height: 100% !important; background: #fff; transform-origin: 0 50%; }
+
+/* the timeline: the opening and the credits are highlighted in crisp red */
+.rp { --c-in: #ff3b30; --c-out: #ff453a; }
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-bar.rp-pro { height: 34px !important; min-height: 34px !important; touch-action: none; overflow: visible; }
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-bar.rp-pro::before, html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-bar.rp-pro > :is(.rp-buf, .rp-fill, .rp-mk, .rp-bub) { display: none !important; }
+.rp-line { position: absolute; left: 0; right: 0; top: 50%; height: 6px; translate: 0 -50%; transition: height .26s cubic-bezier(.2, .9, .25, 1.15); pointer-events: none; } .rp-grab .rp-line { height: 14px; }
+.rp-seg { position: absolute; top: 0; bottom: 0; border-radius: 3px; overflow: hidden; background: rgb(255 255 255 / .28); transition: border-radius .26s, scale .22s cubic-bezier(.2, .9, .25, 1.15); } .rp-grab .rp-seg { border-radius: 7px; } .rp-seg.hot { scale: 1 1.22; }
+.rp-seg u { position: absolute; inset: 0; transform: scaleX(0); transform-origin: 0 50%; text-decoration: none; } .rp-seg .b { background: rgb(255 255 255 / .2); } .rp-seg .p { background: #fff; }
+.rp-seg.intro { background: color-mix(in srgb, var(--c-in) 72%, #000); } .rp-seg.outro { background: color-mix(in srgb, var(--c-out) 72%, #000); } .rp-seg.intro .p { background: var(--c-in); } .rp-seg.outro .p { background: var(--c-out); }
+.rp-lab { position: absolute; bottom: calc(100% + 7px); translate: -50% 0; font: 650 12px/1 var(--sf, system-ui); font-style: normal; letter-spacing: 0; white-space: nowrap; text-shadow: 0 1px 6px rgb(0 0 0 / .8); transition: opacity .2s; opacity: .95; } .rp-lab.intro { color: var(--c-in); } .rp-lab.outro { color: var(--c-out); } .rp-grab .rp-lab { opacity: 0; } .rp:not(.fs, .rp-expanded) .rp-lab { display: none; }
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-bar.rp-pro .rp-knob { z-index: 3; width: 4px !important; height: 18px !important; margin: -9px 0 0 -2px !important; border-radius: 2px !important; background: #fff !important; box-shadow: 0 0 0 2px rgb(0 0 0 / .4) !important; transform: none !important; transition: height .26s cubic-bezier(.2, .9, .25, 1.15), margin .26s cubic-bezier(.2, .9, .25, 1.15) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app .rp .rp-bar.rp-pro.rp-grab .rp-knob { height: 34px !important; margin-top: -17px !important; }
+.rp-peek { position: absolute; z-index: 6; bottom: 44px; width: 176px; translate: -50% 0; display: grid; justify-items: center; gap: 8px; opacity: 0; scale: .9; transform-origin: 50% 100%; transition: opacity .16s, scale .22s cubic-bezier(.2, .9, .25, 1.15); pointer-events: none; } .rp-grab .rp-peek { opacity: 1; scale: 1; }
+.rp-peek canvas { width: 176px; height: 99px; border-radius: 16px; background: #0c0c0e; box-shadow: 0 0 0 1.5px rgb(255 255 255 / .85), 0 16px 40px rgb(0 0 0 / .6); display: none; } .rp-peek.pic canvas { display: block; }
+.rp-peek span { display: flex; align-items: center; gap: 9px; min-height: 36px; padding: 0 15px; border-radius: 18px; background: rgb(22 22 25 / .86); box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .28); color: #fff; white-space: nowrap; } .rp-peek b { font: 700 17px/1 var(--sf, system-ui); font-variant-numeric: tabular-nums; letter-spacing: -.01em; } .rp-peek i { font: 650 14px/1 var(--sf, system-ui); font-style: normal; } .rp-peek i.intro { color: var(--c-in); } .rp-peek i.outro { color: var(--c-out); } .rp-peek small { font: 600 14px/1 var(--sf, system-ui); opacity: .75; } .rp-peek :is(i, small)[hidden] { display: none; }
+@container (max-height: 260px) { .rp-peek { width: 132px; bottom: 36px; gap: 5px; } .rp-peek canvas { width: 132px; height: 74px; border-radius: 13px; } .rp-peek span { min-height: 30px; padding: 0 12px; border-radius: 15px; } .rp-peek b { font-size: 15px; } }
+html.app-android body .rp.scrub .rp-mid { opacity: 0 !important; transition: opacity .15s; }
+html.app-android body #app#app .rp .rp-again { position: absolute; z-index: 7; left: 12px; top: 10px; min-height: 32px; padding: 0 13px; border: 0; border-radius: 16px; background: rgb(16 16 20 / .72); box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .24); color: #fff; font: 600 12px/1 var(--sf, system-ui); transition: opacity .35s; } html.app-android body #app#app .rp .rp-again.off { opacity: 0; }
+html.app-android body #app#app#app .rp.scrub :is(.rp-mid, .rp-subs, .rp-row, .rp-banner-links, .rp-top, .rp-intro, .rp-nextep, .rp-again) { opacity: 0 !important; transition: opacity .15s; }
+html.app-android body #app#app#app .rp.scrub :is(.rp-title, .rp-actions, .rp-banner-links, .rp-info, .rp-chapters) { opacity: 0 !important; transition: opacity .15s; }
+html.app-android:not(.app-tv) body #app#app#app#app .rp.rp-banner.fs :is(.rp-title, .rp-actions) { translate: 0 -14px; }
+
+/* ---- Player overlay, premium pass (2026-11-30): glass transport, one neutral seek bar, round thumb ---- */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-scrim { background: linear-gradient(180deg, rgb(0 0 0 / .55) 0%, rgb(0 0 0 / .12) 28%, rgb(0 0 0 / .12) 52%, rgb(0 0 0 / .82) 100%) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-mid { gap: 34px !important; align-items: center; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-mid .rp-b { color: #fff !important; opacity: 1 !important; display: grid; place-items: center; border-radius: 50% !important; background: rgb(0 0 0 / .34) !important; -webkit-backdrop-filter: blur(16px) saturate(1.5); backdrop-filter: blur(16px) saturate(1.5); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .16), 0 6px 24px rgb(0 0 0 / .3); transition: transform .14s cubic-bezier(.3, .8, .3, 1), background .14s; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-mid .rp-pp { width: 64px !important; height: 64px !important; background: rgb(0 0 0 / .42) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-mid :is(.rp-skb, .rp-skf) { width: 48px !important; height: 48px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-mid .rp-pp svg { width: 30px !important; height: 30px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-mid :is(.rp-skb, .rp-skf) svg { width: 26px !important; height: 26px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-mid .rp-b:active { transform: scale(.9); background: rgb(255 255 255 / .22) !important; }
+html.gl-lite body #app#app#app#app#app#app .rp .rp-mid .rp-b:not(#a#b#c#d#e#f) { background: rgb(20 20 22 / .62) !important; }
+/* seek bar: neutral track, white progress, chapter gaps kept */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-line { height: 4px !important; transition: height .15s; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-bar:active .rp-line, html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp.scrub .rp-line { height: 7px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-seg { background: rgb(255 255 255 / .22) !important; border-radius: 3px !important; overflow: hidden; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-seg.intro { background: color-mix(in srgb, var(--c-in) 72%, #000) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-seg.outro { background: color-mix(in srgb, var(--c-out) 72%, #000) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-seg u.b { background: rgb(255 255 255 / .38) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-seg u.p { background: #fff !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-seg.intro u.p { background: var(--c-in) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-seg.outro u.p { background: var(--c-out) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-knob { width: 14px !important; height: 14px !important; border-radius: 50% !important; background: #fff !important; box-shadow: 0 0 0 4px rgb(255 255 255 / .18), 0 2px 8px rgb(0 0 0 / .5) !important; margin: -7px 0 0 -7px !important; }
+/* bottom row: steady digits, even icons */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-time { font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; letter-spacing: .01em; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-time small { opacity: .62; font-weight: 500; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-row .rp-actions .rp-b svg { width: 22px !important; height: 22px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-row .rp-actions .gl-aud { font-size: 12px; font-weight: 700; letter-spacing: .04em; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-bar.rp-pro.rp-grab .rp-knob { width: 18px !important; height: 18px !important; margin: -9px 0 0 -9px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-mid .rp-b { filter: none !important; }
+/* top-position captions would sit on the title/Chapters row while the controls are up: they step above the seek bar instead */
+html.app-android[data-gl-subpos="top"]:not(.app-tv) body #app#app#app#app#app#app .rp.rp-banner:not(.fs):is(.ui, .upaused, .panel) .rp-subs { top: auto !important; bottom: 70px !important; }
+/* SUB-SYNC: position comes from Settings › Subtitles (data-gl-subpos) only, so the player's own offsets would stack */
+html.app-android body #app#app#app#app#app#app .rp[data-sp] .rp-subs { transform: none !important; }
+/* style panel: header stays solid while the options scroll beneath it */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp .rp-panel > header { position: sticky; top: 0; z-index: 3; background: inherit; padding-bottom: 8px; }
+/* a fullscreen side panel would hide the right half of the caption: captions use the space left of it */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .rp.fs.panel .rp-subs { right: 40% !important; }
+/* CC shows its state: filled when subtitles are showing (incl. hardsub), dimmed when off */
+html.app-android body #app#app#app#app#app#app .rp .rp-row .rp-actions .rp-cc { border-radius: 12px !important; transition: background .15s, color .15s, opacity .15s; opacity: .62; }
+html.app-android body #app#app#app#app#app#app .rp .rp-row .rp-actions .rp-cc.on { opacity: 1 !important; }
+html.app-android body #app#app#app#app#app#app .rp .rp-row .rp-actions .rp-cc.on svg rect { fill: #fff; stroke: #fff; }
+html.app-android body #app#app#app#app#app#app .rp .rp-row .rp-actions .rp-cc.on svg path { stroke: #0b0b0d; }
+/* subtitle panel: hardsub lives below the languages, with a one-line explanation */
+html.app-android body #app .rp-panel .rp-hard { margin-top: 10px; }
+html.app-android body #app .rp-panel .rp-hard small { display: block; padding: 4px 16px 12px; font-size: 13px; line-height: 1.35; color: rgb(255 255 255 / .55); }
+
+/* PLAYER-31 (owner 2026-12-01: "the player UI burns — we need our own identity"): clean, monochrome, cinema-like.
+   Shade only where text sits (top and bottom), the picture stays clear in the middle; centre controls are bare white
+   icons with a soft shadow, no grey discs; the top right is icons, not words. */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-scrim:not(#z#y#x#w#v#u) { background: linear-gradient(180deg, rgb(0 0 0 / .6) 0%, rgb(0 0 0 / .14) 24%, rgb(0 0 0 / 0) 40%, rgb(0 0 0 / 0) 56%, rgb(0 0 0 / .22) 70%, rgb(0 0 0 / .78) 100%) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-mid:not(#z#y#x#w#v#u) { gap: clamp(36px, 13vw, 72px) !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-mid .rp-b:not(#z#y#x#w#v#u) { background: none !important; box-shadow: none !important; border: 0 !important; width: 56px !important; height: 56px !important; filter: drop-shadow(0 2px 12px rgb(0 0 0 / .55)) !important; transition: transform .12s ease, opacity .12s ease !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-mid .rp-pp:not(#z#y#x#w#v#u) { width: 76px !important; height: 76px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-mid .rp-pp:not(#z#y#x#w#v#u) svg { width: 46px !important; height: 46px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-mid :is(.rp-skb, .rp-skf):not(#z#y#x#w#v#u) svg { width: 32px !important; height: 32px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-mid .rp-b:not(#z#y#x#w#v#u):active { transform: scale(.88); opacity: .7; background: none !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-banner-links:not(#z#y#x#w#v#u) { gap: 4px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-banner-links:not(#z#y#x#w#v#u) > button { width: 42px !important; height: 42px !important; min-width: 0 !important; padding: 0 !important; display: grid !important; place-items: center; border-radius: 50% !important; background: none !important; color: #fff !important; font-size: 0 !important; filter: drop-shadow(0 1px 6px rgb(0 0 0 / .5)); }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-banner-links:not(#z#y#x#w#v#u) > button[hidden] { display: none !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-banner-links:not(#z#y#x#w#v#u) > button svg { width: 22px !important; height: 22px !important; }
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-banner-links:not(#z#y#x#w#v#u) > button:active { background: rgb(255 255 255 / .14) !important; }
+
+/* Keep the portrait player in document flow. */
+@media (orientation: portrait) {
+  html.app-android:not(.app-tv) body #app #watch .player:not(:has(.rp.fs, .rp-expanded)) { position: relative !important; top: auto !important; z-index: auto !important; background: #000; }
+}
+@media (orientation: portrait) {
+  html.app-android:not(.app-tv) body:has(#watch) #hdr#hdr#hdr#hdr#hdr.hdr.scrolled:not(.gl-open) { transform: translateY(calc(-100% - 30px)) !important; }
+}
+
+
+/* Portrait ambient glow removed (4.2.2): keep watch canvas pure OLED black with zero milky halo around the player. */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app #watch.ambient-local:not(:has(.rp.fs,.rp-expanded)) {
+  position: relative;
+  background-image: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app #watch.ambient-local:not(:has(.rp.fs,.rp-expanded))::before {
+  display: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app #watch.ambient-local:not(:has(.rp.fs,.rp-expanded)) > * {
+  position: relative;
+  z-index: 1;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app #watch.ambient-local:not(:has(.rp.fs,.rp-expanded)) .player.watch-ambient,
+html.app-android.native-exo-on:not(.app-tv) body #app#app#app#app#app#app#app #watch .player {
+  box-shadow: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app #watch.ambient-local:not(:has(.rp.fs,.rp-expanded)) .wctrl106 {
+  background-color: transparent !important;
+  border-radius: 0;
+}
+
+/* PAUSE-LOOK (owner, 2 Dec 2026): avoid permanent filter layer during active playback; only apply when paused on non-ExoPlayer video */
+html.app-android:not(.app-tv):not(.native-exo-on) body #app .rp video { transition: transform .35s cubic-bezier(.22, .8, .24, 1); transform-origin: 50% 50%; }
+html.app-android:not(.app-tv):not(.native-exo-on) body #app .rp.upaused:not(.playing) video { transform: scale(.93); filter: grayscale(1) brightness(.82); }
+@media (prefers-reduced-motion: reduce) { html.app-android:not(.app-tv) body #app .rp.upaused:not(.playing) video { transform: none; } }
+/* the player's Audio (Japonés / Inglés) button and menu are gone (owner: unresponsive, duplicated): SUB / DUB under the player does it */
+html.app-android:not(.app-tv) body .rp .rp-b.gl-aud.gl-aud:not(#z#y#x#w#v#u), html.app-android:not(.app-tv) body .rp .gl-audm:not(#z#y#x#w#v#u) { display: none !important; }
+
+/* taps between the centre buttons reach the picture (tap to hide the controls) */
+html body .rp .rp-mid { pointer-events: none; }
+html body .rp .rp-mid > * { pointer-events: auto; }
+
+/* Portrait player sheet (Subtitles/Audio/Quality): lift .player stacking context above sibling watch sections */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app #watch .player:has(.rp-panel:not([hidden])) {
+  position: relative !important;
+  z-index: 9998 !important;
+  overflow: visible !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app #watch .player .rp:has(.rp-panel:not([hidden])) {
+  contain: none !important;
+  overflow: visible !important;
+}
+
+/* Native Media3 ExoPlayer surface punch-through on Android Mobile:
+   Keep ONLY the video viewport transparent (including body, body::before, #bh, #player, .watch, and .player.art41 wrappers!)
+   with unbeatable specificity (:not(#z#y#x#w#v#u)) so NO theme, oled, bh-off, or :has(#app .watch) rule can ever paint black
+   over the hardware TextureView behind WebView. */
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u),
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body #app#app#app#app#app#app#app,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body #app#app#app#app#app#app#app > .wrap.page,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body #app#app#app#app#app#app#app .watch,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body #app#app#app#app#app#app#app #watch,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body #app#app#app#app#app#app#app #watch .player,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body #app#app#app#app#app#app#app #watch .player.art41,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body #app#app#app#app#app#app#app #watch #player,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body #app#app#app#app#app#app#app #watch .player #player,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body #app#app#app#app#app#app#app #watch .player .rp,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body #app#app#app#app#app#app#app .rt-watch-player,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body #app#app#app#app#app#app#app .rt-watch-player .rp {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) body::before,
+html.app-android.native-exo-on:not(.app-tv):not(#z#y#x#w#v#u) #bh {
+  content: none !important;
+  display: none !important;
+  background: transparent !important;
+  opacity: 0 !important;
+}
+html.app-android.native-exo-on:not(.app-tv) body #app#app#app#app#app#app#app #watch .player .rp video {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+html.app-android.native-exo-on:not(.app-tv) #watch.ambient-local::before {
+  display: none !important;
+}
+html.app-android.native-exo-on:not(.app-tv) #watch > div:first-child > :not(.player) {
+  background: transparent !important;
+}
+html.app-android[data-r105="watch"]:not(.app-tv) body:not(:has(.rp.fs, .rp.rp-expanded))::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: max(var(--sat, env(safe-area-inset-top, 0px)), 28px);
+  background: #000000;
+  z-index: 59;
+  pointer-events: none;
+}
+html.app-player-fs:not(.app-tv) body #hdr#hdr#hdr#hdr#hdr#hdr#hdr,
+html.app-android:not(.app-tv) body:has(.rp.fs, .rp.rp-expanded) #hdr#hdr#hdr#hdr#hdr#hdr#hdr {
+  display: none !important;
+}
+html.app-player-fs:not(.app-tv) body #app#app#app#app#app#app#app > .wrap.page {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+html.app-player-fs:not(.app-tv) body #app#app#app#app#app#app#app #watch .player,
+html.app-player-fs:not(.app-tv) body #app#app#app#app#app#app#app #watch #player,
+html.app-player-fs:not(.app-tv) body #app#app#app#app#app#app#app #watch .player .rp,
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app #watch .player .rp.rp-expanded,
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app #watch .player .rp.fs {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: none !important;
+  max-height: none !important;
+  border-radius: 0 !important;
+  z-index: 9999 !important;
+}
+
+/* Portrait Mobile 4.2.2 Polish:
+   1) Prevent bottom control bar crowding & clipped duration ("21:56 / 23") on 360-430px portrait screens.
+   2) Prevent UP NEXT card from overlapping Skip Outro or center transport buttons in portrait inline mode. */
+@media (max-width: 540px) {
+  html.app-android:not(.app-tv) body #app#app#app#app .rp:not(.fs, .rp-expanded) .rp-row {
+    gap: 4px !important;
+  }
+  html.app-android:not(.app-tv) body #app#app#app#app .rp:not(.fs, .rp-expanded) .rp-time {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+    font-size: 12px !important;
+  }
+  html.app-android:not(.app-tv) body #app#app#app#app .rp:not(.fs, .rp-expanded) .rp-actions {
+    gap: 1px !important;
+    flex-shrink: 0 !important;
+  }
+  html.app-android:not(.app-tv) body #app#app#app#app .rp:not(.fs, .rp-expanded) .rp-actions .rp-b {
+    width: 34px !important;
+    height: 36px !important;
+    min-width: 34px !important;
+    padding: 0 !important;
+  }
+  html.app-android:not(.app-tv) body #app#app#app#app .rp:not(.fs, .rp-expanded) .rp-actions .rp-b svg {
+    width: 19px !important;
+    height: 19px !important;
+  }
+  html.app-android:not(.app-tv) body #app#app#app#app .rp:not(.fs, .rp-expanded) .rp-actions :is(.rp-vol, .rp-fitbtn, .rp-nextep, .rp-epnext) {
+    display: none !important;
+  }
+  html.app-android:not(.app-tv) body #app#app#app#app .rp:not(.fs, .rp-expanded).upnext .rp-skips {
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  html.app-android:not(.app-tv) body #app#app#app#app .rp:not(.fs, .rp-expanded) .rp-up {
+    right: 10px !important;
+    bottom: 50px !important;
+    padding: 6px 8px 6px 12px !important;
+    gap: 8px !important;
+    max-width: calc(100% - 20px) !important;
+    transform: scale(0.88);
+    transform-origin: right bottom;
+  }
+  html.app-android:not(.app-tv) body #app#app#app#app .rp:not(.fs, .rp-expanded).ui .rp-up {
+    bottom: 54px !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+  html.app-android:not(.app-tv) body #app#app#app .watch .wx106-catalog .wx106-row {
+    gap: 6px !important;
+  }
+  html.app-android:not(.app-tv) body #app#app#app .watch .wx106-catalog .wx106-row > :is(button, a, .dl107-btn) {
+    padding-inline: 11px !important;
+    font-size: 13px !important;
+    white-space: nowrap !important;
+  }
+}
+
+/* Watch player header metadata: keep movie year/runtime/rating + description right under the player, not buried at the bottom */
+html body #app .watch.watch--movie #wt.wt42 .wt-m {
+  display: block !important;
+  margin: 2px 0 8px !important;
+  font-size: 13px !important;
+  color: rgba(255, 255, 255, 0.62) !important;
+}
+html body #app .watch.watch--movie:has(#wt.wt42 .wt-s) #wi .watch-series-synopsis {
+  display: none !important;
+}

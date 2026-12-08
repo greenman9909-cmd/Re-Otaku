@@ -6,21 +6,24 @@ A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows,
 <p align="center">
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/latest"><img alt="Download" src="https://img.shields.io/badge/get%20the%20app-releases-111114?style=flat-square"></a>
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/greenman9909-cmd/Re-Otaku?style=flat-square&label=release&color=111114"></a>
-  <img alt="Platforms" src="https://img.shields.io/badge/Android%207%2B%20%C2%B7%20Android%20TV-3ddc84?style=flat-square">
+  <img alt="Platforms" src="https://img.shields.io/badge/Android%207%2B%20%C2%B7%20Android%20TV%20%C2%B7%20iOS%20IPA-3ddc84?style=flat-square">
+  <a href="LICENSE"><img alt="Open-Core License" src="https://img.shields.io/badge/Open--Core-Source--Available-111114?style=flat-square"></a>
   <a href="https://discord.gg/khRHZhKzeU"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865f2?style=flat-square&logo=discord&logoColor=white"></a>
   <a href="https://ko-fi.com/maximilian54"><img alt="Support on Ko-fi" src="https://img.shields.io/badge/Ko--fi-support-ff5e5b?style=flat-square&logo=kofi&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="https://d3rw4zdulobnt0.cloudfront.net/">Website</a> &nbsp;·&nbsp;
-  <a href="https://d3rw4zdulobnt0.cloudfront.net/download/">Download</a> &nbsp;·&nbsp;
-  <a href="https://d3rw4zdulobnt0.cloudfront.net/changelog/">Change Logs</a> &nbsp;·&nbsp;
-  <a href="https://d3rw4zdulobnt0.cloudfront.net/reviews/">Reviews</a> &nbsp;·&nbsp;
-  <a href="https://d3rw4zdulobnt0.cloudfront.net/ios/">iOS</a> &nbsp;·&nbsp;
+  <a href="https://reotaku.com/">Website</a> &nbsp;·&nbsp;
+  <a href="https://reotaku.com/download/">Download</a> &nbsp;·&nbsp;
+  <a href="DESIGN_GUIDE.md">Design Guide</a> &nbsp;·&nbsp;
+  <a href="ARCHITECTURE.md">Architecture &amp; Add-ons</a> &nbsp;·&nbsp;
+  <a href="https://reotaku.com/changelog/">Change Logs</a> &nbsp;·&nbsp;
+  <a href="https://reotaku.com/ios/">iOS</a> &nbsp;·&nbsp;
   <a href="https://discord.gg/khRHZhKzeU">Discord</a> &nbsp;·&nbsp;
-  <a href="https://ko-fi.com/maximilian54">Ko-fi</a> &nbsp;·&nbsp;
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
 </p>
+
+> **Open-Core Source Code Notice:** RE:OTAKU is now open-sourced for community auditing, inspiration, forks, and contributions (maintained at a steady pace). **Private media sources, external API keys, and internal security modules are intentionally not included in this repository to prevent DMCA takedowns.** Explore the full client shell in [`app/`](app/), read the [RE:OTAKU Design Guide](DESIGN_GUIDE.md), or connect your own legal media provider / compatible `manifest.json` add-on via [`ARCHITECTURE.md`](ARCHITECTURE.md).
 
 <p align="center">
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-Film-1080p.mp4"><img src="media/reotaku-4.2.6-build.webp" width="860" alt="RE:OTAKU 4.2.6 launch film: agent cursors build the real Android TV and phone home screens from scratch" /></a>
@@ -55,13 +58,21 @@ RE:OTAKU brings **Anime, Movies, TV Shows, Turkish Dramas, real 4K UHD (2160p) c
 | --- | --- | --- |
 | Android phone &amp; tablet | [Android APK (v4.2.6)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/reotaku-android.apk) | 19.1 MB |
 | Android TV | [Android TV APK (v4.2.6)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/reotaku-tv.apk) | 2.7 MB |
+| iPhone / iPad (Sideload Beta) | [iOS Unsigned IPA (v4.2.6)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/reotaku-ios.ipa) | 4.9 MB |
 | Other compatible Android devices | [Universal APK (v3.0.12)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-universal.apk) | 68.9 MiB |
 
-Sizes refer to the versions linked above. [The website](https://d3rw4zdulobnt0.cloudfront.net/download/) has installation steps, FAQs, TV instructions and community reviews; every release is also listed in [Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases).
+Sizes refer to the versions linked above. [reotaku.com/download](https://reotaku.com/download/) has installation steps, FAQs, TV instructions and community reviews; every release is also listed in [Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases).
 
-On a phone, download the APK and open it. Android may ask you to allow installs from your browser or file manager. On TV, open [the TV download page](https://d3rw4zdulobnt0.cloudfront.net/tv/) in Downloader and pick the TV build. Install updates over the same package to keep your local library, history, and settings intact.
+On a phone, download the APK and open it. Android may ask you to allow installs from your browser or file manager. On TV, open [reotaku.com/tv](https://reotaku.com/tv/) in Downloader and pick the TV build. On iOS, sideload `reotaku-ios.ipa` via AltStore, SideStore, or Sideloadly. Install updates over the same package to keep your local library, history, and settings intact.
 
-> **On iPhone or iPad?** iOS is in development. TestFlight and launch news are posted in the [Discord server](https://discord.gg/khRHZhKzeU).
+## Open-Core Source Code &amp; Design System
+
+Developers can inspect, fork, learn from, and contribute to the RE:OTAKU client:
+
+- **[`app/`](app/):** Full Android Phone &amp; Android TV host (`WebActivity`, `TvPlayer` Media3 ExoPlayer, `AudioSyncAligner` DSP audio synchronization, `LanCastBridge`, `ExtensionHost`, `web-shell/`, `tv-shell/`, and `rust/subtitle-sync/` Rust WASM subtitle engine).
+- **[`DESIGN_GUIDE.md`](DESIGN_GUIDE.md):** Complete **RE:OTAKU Design** system — OLED pure-black color ladder, `Geist` typography, 60 FPS low-RAM GPU budgeting, Android TV 10-foot D-pad focus choreography, and transparent native video punch-through.
+- **[`ARCHITECTURE.md`](ARCHITECTURE.md):** System architecture, local Gradle compile steps, and how to plug in your own legal media provider or compatible `manifest.json` add-on.
+- **[`LICENSE`](LICENSE):** Source-Available license (free to read, audit, build, and get inspired by; RE:OTAKU brand/trademark reserved; private media sources excluded to prevent DMCA takedowns).
 
 ## A closer look (RE:OTAKU 4.2.6)
 

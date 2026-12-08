@@ -1,0 +1,86 @@
+/* ==== Biblioteca ==== */
+.gl-lib { padding: 84px 0 120px; -webkit-user-select: none; user-select: none; }
+.gl-lib button { font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.gl-lib > header { display: flex; align-items: center; justify-content: space-between; padding: 0 20px; margin-bottom: 14px; }
+html.app-android body #app .gl-lib h1 { margin: 0 !important; font-size: 34px !important; line-height: 1.1 !important; font-weight: 800 !important; letter-spacing: -.025em !important; color: var(--app-ink) !important; }
+.gl-lib-more, .gl-lib-sort { flex: 0 0 46px; width: 46px; height: 46px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center; background: var(--app-surface-raised); color: var(--app-ink); }
+.gl-lib-more { flex-basis: 40px; width: 40px; height: 40px; }
+.gl-lib-more svg, .gl-lib-sort svg { width: 22px; height: 22px; }
+.gl-lib-sort[hidden], .gl-lib-pills[hidden] { display: none; }
+.gl-lib-tabs { display: flex; margin: 0 20px 12px; padding: 3px; border-radius: 22px; background: rgb(120 120 128 / .24); }
+.gl-lib-tabs button { flex: 1; min-width: 0; height: 40px; padding: 0 4px; border: 0; border-radius: 19px; background: none; color: var(--app-ink); font-size: 15px; font-weight: 550; white-space: nowrap; }
+.gl-lib em { font-style: normal; }
+.gl-lib-tabs em, .gl-lib-pills em { margin-left: 6px; opacity: .55; font-size: 13px; font-weight: 500; }
+html.app-android body #app .gl-lib-tabs button[aria-selected="true"], html.app-android body #app .gl-lib-pills button[aria-selected="true"] { background: #fff !important; color: #000 !important; }
+.gl-lib-tools { display: flex; gap: 10px; margin: 0 20px 12px; }
+.gl-lib-tools label { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 15px; border-radius: 23px; background: var(--app-surface-raised); color: var(--app-muted); }
+.gl-lib-tools label svg { width: 19px; height: 19px; flex: none; }
+html.app-android body #app .gl-lib-tools input { flex: 1; min-width: 0; height: 100%; padding: 0 !important; border: 0 !important; background: none !important; outline: 0; box-shadow: none !important; color: var(--app-ink) !important; font-size: 16px !important; -webkit-user-select: text; user-select: text; }
+.gl-lib-pills { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 0 20px; margin-bottom: 16px; }
+.gl-lib-pills::-webkit-scrollbar { display: none; }
+.gl-lib-pills button { flex: none; height: 38px; padding: 0 15px; border: 0; border-radius: 19px; background: var(--app-surface-raised); color: var(--app-ink); font-size: 14.5px; font-weight: 550; }
+.gl-lc { -webkit-touch-callout: none; }
+.gl-lc-f { display: flex; justify-content: center; gap: 9px; min-height: 16px; font-size: 12px; line-height: 16px; color: rgb(255 255 255 / .9); }
+.gl-lc-f i { font-style: normal; color: #ffd45e; font-weight: 600; }
+.gl-lc-bar { position: absolute; z-index: 2; inset: auto 0 0; height: 3px; background: rgb(255 255 255 / .22); }
+.gl-lc-bar i { display: block; height: 100%; background: #fff; }
+.gl-lc-pick { display: none; position: absolute; z-index: 3; top: 8px; right: 8px; width: 30px; height: 30px; border-radius: 50%; border: 2px solid #fff; background: rgb(0 0 0 / .35); place-items: center; color: transparent; }
+.gl-lc-pick svg { width: 18px; height: 18px; stroke-width: 3; }
+html.gl-picking .gl-lc .xpc-b { display: none; }
+html.gl-picking .gl-lc .gl-lc-pick { display: grid; }
+html.gl-picking .gl-lc { transition: scale .18s; }
+html.gl-picking .gl-lc.picked { scale: .94; }
+html.gl-picking .gl-lc.picked::after { box-shadow: inset 0 0 0 3px #4da3ff; }
+html.gl-picking .gl-lc.picked .gl-lc-pick { background: #4da3ff; border-color: #4da3ff; color: #fff; }
+html.app-android.gl-picking body #tabbar#tabbar#tabbar#tabbar { visibility: hidden !important; }
+.gl-pickbar { position: fixed; z-index: 900; left: 16px; right: 16px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); max-width: 460px; margin-inline: auto; height: 62px; padding: 0 8px; border-radius: 31px; display: flex; align-items: center; justify-content: space-between; background: color-mix(in srgb, var(--app-surface) 78%, transparent); -webkit-backdrop-filter: blur(26px) saturate(1.45); backdrop-filter: blur(26px) saturate(1.45); border: 1px solid var(--gl-edge); box-shadow: 0 10px 30px rgb(0 0 0 / .4); color: var(--app-ink); animation: gl-sheet .26s cubic-bezier(.23,1,.32,1) both; }
+.gl-pickbar b { font-size: 15.5px; font-weight: 600; }
+.gl-pickbar button { height: 46px; padding: 0 18px; border: 0; border-radius: 23px; background: none; color: var(--app-ink); font: 600 15.5px/1 inherit; font-family: inherit; }
+.gl-pickbar [data-do] { background: #fff; color: #000; }
+.gl-pickbar [data-do]:disabled { opacity: .35; }
+html.app-android body #app .gl-lib-body h2 { margin: 22px 20px 10px !important; font-size: 19px !important; font-weight: 700 !important; color: var(--app-ink) !important; }
+html.app-android body #app .gl-lib-body h2:first-child { margin-top: 6px !important; }
+.gl-lib-hist { display: grid; gap: 14px; padding: 0 20px; }
+.gl-hr { display: grid; grid-template-columns: 42% minmax(0, 1fr); gap: 14px; align-items: center; color: var(--app-ink); text-decoration: none; }
+.gl-hr:active { scale: .985; transition: scale .12s; }
+.gl-hr-art { position: relative; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: var(--app-surface); }
+.gl-hr-art img { width: 100%; height: 100%; object-fit: cover; }
+.gl-hr-art > i { position: absolute; inset: auto 9px 8px; height: 3px; border-radius: 2px; background: rgb(255 255 255 / .34); overflow: hidden; }
+.gl-hr-art em { display: block; height: 100%; background: #fff; }
+.gl-hr-t b { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin-bottom: 3px; font-size: 15.5px; line-height: 1.25; font-weight: 620; }
+.gl-hr-t small { display: block; color: var(--app-muted); font-size: 13px; line-height: 1.4; }
+.gl-lib-empty { padding: 56px 32px; text-align: center; color: var(--app-muted); font-size: 15px; }
+.gl-lib-empty b { display: block; margin-bottom: 6px; color: var(--app-ink); font-size: 20px; font-weight: 700; }
+.gl-lib-empty a { display: inline-flex; align-items: center; height: 48px; margin-top: 18px; padding: 0 24px; border-radius: 24px; background: #fff; color: #000; font-weight: 600; text-decoration: none; }
+/* simple sheets */
+.gl-menu { padding-bottom: 24px; }
+.gl-menu button { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 54px; padding: 0 12px; border: 0; border-radius: 16px; background: none; color: var(--app-ink); font-size: 16.5px; text-align: left; font-family: inherit; }
+.gl-menu button:active { background: rgb(120 120 128 / .22); }
+.gl-menu button span { flex: 1; }
+.gl-menu button :is(svg, i) { width: 22px; height: 22px; font-size: 22px; color: var(--app-secondary-ink); }
+.gl-menu button[aria-pressed="true"] { font-weight: 600; } .gl-menu button[aria-pressed="true"] svg { color: #4da3ff; }
+.gl-menu hr { height: .5px; margin: 6px 12px; border: 0; background: var(--app-outline); }
+html[data-gl-blur] body .gl-hr-art img { filter: blur(16px) !important; }
+body:has(.gl-lib) .foot, body:has(.gl-lib) #toTop { display: none !important; }
+@media (max-width: 380px) { .gl-pickbar b { font-size: 14px; } .gl-pickbar button { padding: 0 14px; font-size: 14.5px; } }
+
+.gl-history-row { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 6px; }
+.gl-history-row button { width: 44px; min-height: 44px; color: var(--app-secondary-ink); background: transparent; border: 0; font-size: 22px; }
+.gl-lib-body > [data-clear-history] { margin-inline: 20px; }
+
+/* Phone cards put the title under the poster, so the progress line belongs to the poster's bottom edge, not the card's. */
+html.app-android:not(.app-tv) body #app#app .gl-lc .gl-lc-bar { inset: 0 0 auto; height: auto; aspect-ratio: 2 / 3; background: none; border-radius: 18px; overflow: hidden; pointer-events: none; }
+html.app-android:not(.app-tv) body #app#app .gl-lc .gl-lc-bar::before { content: ""; position: absolute; inset: auto 0 0; height: 4px; background: rgb(255 255 255 / .22); }
+html.app-android:not(.app-tv) body #app#app .gl-lc .gl-lc-bar i { position: absolute; left: 0; bottom: 0; height: 4px; border-radius: 0 2px 2px 0; }
+html.app-android:not(.app-tv) body #app#app .gl-lc .gl-lc-f { justify-content: flex-end; font-size: 13px; color: var(--app-ink-2, rgb(235 235 245 / .56)); }
+/* History tab: "Clear history" was an unstyled text button floating above the list. */
+html.app-android:not(.app-tv) body #app#app .gl-lib-body > [data-clear-history] { display: flex; align-items: center; margin: 4px 20px -4px auto; min-height: 36px; padding: 0 16px; border: 1px solid rgb(255 255 255 / .1); border-radius: 999px; background: rgb(255 255 255 / .06); color: #ff6961; font-size: 14px; font-weight: 600; }
+html.app-android:not(.app-tv) body #app#app .gl-lib-body > [data-clear-history]:active { background: rgb(255 105 97 / .14); }
+html.app-android:not(.app-tv) body #app#app .gl-lib-body > [data-clear-history] { position: relative; overflow: hidden; user-select: none; -webkit-user-select: none; touch-action: none; }
+html.app-android:not(.app-tv) body #app#app .gl-lib-body > [data-clear-history] > span { position: relative; z-index: 1; }
+html.app-android:not(.app-tv) body #app#app .gl-lib-body > [data-clear-history]::before { content: ""; position: absolute; inset: 0; background: rgb(255 105 97 / .28); transform: scaleX(0); transform-origin: 0 50%; transition: transform .2s ease; }
+html.app-android:not(.app-tv) body #app#app .gl-lib-body > [data-clear-history].holding::before { transform: scaleX(1); transition: transform 1.2s linear; }
+html.app-android:not(.app-tv) body #app#app .gl-lib-body > [data-clear-history].done { color: #fff; background: #ff6961; transition: background .2s, color .2s; }
+
+/* History > Manga (owner, 2 Dec 2026) */
+html.app-android .gl-hist-manga { margin: 28px 16px 12px; font-size: 20px; font-weight: 700; color: #fff; }

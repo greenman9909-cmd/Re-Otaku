@@ -1,13 +1,29 @@
-Copyright (c) 2026 RE:OTAKU. Todos los derechos reservados.
+RE:OTAKU Open-Core & Source-Available License
 
-Este repositorio y el APK distribuido desde él son propiedad de su autor.
+Copyright (c) 2026 RE:OTAKU. All rights reserved.
 
-No se concede ninguna licencia, expresa o implícita, sobre el código, los recursos, el diseño,
-los textos ni los binarios. En particular queda prohibido:
+Permission is granted to view, study, fork, modify, and build the source code
+contained in this public repository for personal use, education, research,
+security auditing, and community contributions (pull requests), subject to the
+following conditions:
 
-1. Redistribuir el APK o cualquier copia modificada, total o parcial.
-2. Reempaquetar, desempaquetar, descompilar, traducir o crear obras derivadas.
-3. Usar el nombre, el logotipo o la identidad visual de RE:OTAKU.
-4. Publicar el APK en tiendas, espejos, foros o repositorios de terceros sin permiso escrito.
+1. Attribution & Ownership
+   The original copyright notice, authorship metadata, and this license file
+   must be retained in all copies or substantial portions of the software.
 
-El uso de la aplicación se concede únicamente como aplicación terminada, para uso personal.
+2. Brand, Trademark & Direct UI Cloning
+   The "RE:OTAKU" name, official brand mark, icons, and official release
+   signatures remain the exclusive property of the RE:OTAKU project. You may
+   draw inspiration from the RE:OTAKU Design system (see DESIGN_GUIDE.md) and
+   build your own original interface or forks, but you may not redistribute
+   an end-to-end commercial clone or impersonate official RE:OTAKU releases.
+
+3. Excluded Modules
+   Private media source modules, third-party API credentials, signing keys,
+   and internal security/anti-abuse modules are intentionally omitted from
+   this repository to comply with copyright / DMCA policies.
+
+4. No Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.

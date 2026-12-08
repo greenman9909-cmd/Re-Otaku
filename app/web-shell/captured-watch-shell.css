@@ -1,0 +1,159 @@
+#app:has(> .captured-episode-frame) {
+  padding: 0;
+}
+
+.captured-episode-frame {
+  display: block;
+  width: 100%;
+  margin-top: var(--captured-header-height, 62px);
+  height: var(--captured-frame-height, calc(100dvh - 142px));
+  border: 0;
+  background: #08080a;
+}
+
+body:has(.captured-episode-frame) .foot {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  html.app-android:not(.app-tv) #hero:has(#hc:empty) .still {
+    background: linear-gradient(180deg, #08080b80, transparent 34%, #08080b33 66%, #08080b),
+                url("/home-chitose.webp") center 22% / cover no-repeat !important;
+  }
+}
+
+@media (max-width: 820px) {
+  html.app-android:not(.app-tv) body #hdr.hdr {
+    --captured-nav-fg: #eeedf1;
+    --captured-nav-bg: #0e0e10;
+    color: var(--captured-nav-fg);
+    padding-inline: 12px;
+    gap: 4px;
+    background: var(--captured-nav-bg);
+    box-shadow: none;
+    border-color: transparent;
+    backdrop-filter: none;
+  }
+
+  html.app-android:not(.app-tv)[data-r105="home"] body #hdr.hdr:not(.scrolled) {
+    background: linear-gradient(180deg, #070709bd, #07070900) !important;
+    color: #fff;
+    backdrop-filter: none !important;
+  }
+
+  html.app-android:not(.app-tv) #hdr .brand {
+    display: inline-flex !important;
+    align-items: center;
+    flex: none;
+    gap: 7px;
+    width: auto !important;
+    min-width: 0;
+    color: inherit !important;
+  }
+
+  html.app-android:not(.app-tv) #hdr .brand > * {
+    display: none !important;
+  }
+
+  html.app-android:not(.app-tv) #hdr .brand::before {
+    content: "";
+    display: block;
+    width: 22px;
+    height: 22px;
+    background: currentColor;
+    mask: url("/captured-navbar-mark.png") center / contain no-repeat;
+  }
+
+  html.app-android:not(.app-tv) #hdr .brand::after {
+    content: "RE:OTAKU";
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: .015em;
+    white-space: nowrap;
+  }
+
+  html.app-android:not(.app-tv) #hdr .hr {
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    margin-inline-start: auto;
+  }
+
+  html.app-android:not(.app-tv) #hdr :is(#appCommandButton,.tb68-search) {
+    display: none !important;
+  }
+
+  html.app-android:not(.app-tv) #hdr :is(#hChat,#hSync,#hBell,#menuBtn) {
+    display: inline-grid !important;
+    place-items: center;
+    width: clamp(30px, 9vw, 40px);
+    min-width: 0;
+    height: 40px;
+    padding: 0;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 50%;
+    box-shadow: none !important;
+    color: inherit;
+  }
+
+  html.app-android:not(.app-tv) #hdr :is(#hChat,#hSync,#hBell,#menuBtn):active {
+    background: #ffffff20 !important;
+    transform: scale(.9);
+  }
+
+  html.app-android:not(.app-tv) #hdr #hBell .nbadge {
+    inset: 1px 0 auto auto;
+    min-width: 15px;
+    height: 15px;
+    padding: 0 3px;
+    border: 0;
+    border-radius: 999px;
+    background: #ff3b5c;
+    box-shadow: 0 0 0 2px var(--captured-nav-bg);
+    font-size: 9.5px;
+    line-height: 15px;
+  }
+
+  html.app-android:not(.app-tv) body #hdr.hdr .hr > a.btn[href="#/login"] {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: auto !important;
+    height: 36px !important;
+    margin-inline-start: 4px;
+    padding: 0 12px !important;
+    border: 0;
+    border-radius: 999px !important;
+    color: #0e0e10 !important;
+    background: #eeedf1 !important;
+    font-size: 13.5px !important;
+    font-weight: 650;
+    white-space: nowrap;
+  }
+
+  html.app-android:not(.app-tv) #hdr .hr > a[href="#/login"] svg {
+    display: none;
+  }
+
+  html.app-android:not(.app-tv) #hdr .hr > .hme {
+    display: inline-flex !important;
+    margin-inline-start: 4px;
+  }
+}
+
+@media (max-width: 350px) {
+  html.app-android:not(.app-tv) #hdr .brand {
+    gap: 4px;
+  }
+
+  html.app-android:not(.app-tv) #hdr .brand::before {
+    width: 17px;
+    height: 17px;
+  }
+
+  html.app-android:not(.app-tv) #hdr .brand::after {
+    font-size: 14px;
+  }
+}

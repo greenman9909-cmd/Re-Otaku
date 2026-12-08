@@ -1,0 +1,397 @@
+Espacio|Space|スペース|Espaço|Espace|Spazio|Leer
+Limpiar|Clear|消去|Limpar|Effacer|Cancella|Löschen
+Nuevas esta temporada|New this season|今期の新作|Novas da temporada|Nouveautés de la saison|Novità di stagione|Neu diese Saison
+Películas para esta noche|Movies for tonight|今夜の映画|Filmes para hoje|Films pour ce soir|Film per stasera|Filme für heute
+Nuevo episodio|New episode|新エピソード|Novo episódio|Nouvel épisode|Nuovo episodio|Neue Folge
+Series nuevas|New shows|新シリーズ|Séries novas|Nouvelles séries|Nuove serie|Neue Serien
+De tu lista|From your list|マイリストから|Da sua lista|De votre liste|Dalla tua lista|Aus deiner Liste
+Mi lista|My list|マイリスト|Minha lista|Ma liste|La mia lista|Meine Liste
+En mi lista|On my list|追加済み|Na minha lista|Dans ma liste|Nella lista|Auf der Liste
+Pendientes|Planned|視聴予定|Pendentes|À voir|Da vedere|Geplant
+Nada por aquí todavía.|Nothing here yet.|まだありません。|Nada por aqui ainda.|Rien pour l’instant.|Ancora niente.|Noch nichts hier.
+No se pudo cargar. Comprueba tu conexión.|Couldn’t load. Check your connection.|読み込めません。接続を確認してください。|Não carregou. Verifique a conexão.|Échec. Vérifiez la connexion.|Errore. Controlla la connessione.|Fehler. Prüfe die Verbindung.
+Escribe un título|Type a title|タイトルを入力|Digite um título|Saisissez un titre|Scrivi un titolo|Titel eingeben
+No hay resultados.|No results.|結果なし。|Sem resultados.|Aucun résultat.|Nessun risultato.|Keine Treffer.
+Resultados|Results|結果|Resultados|Résultats|Risultati|Ergebnisse
+Relacionados|Related|関連作品|Relacionados|Liés|Correlati|Verwandt
+Te puede gustar|You may like|おすすめ|Você pode gostar|Vous aimerez|Potrebbe piacerti|Könnte dir gefallen
+Quitado de tu lista|Removed from your list|リストから削除|Removido da lista|Retiré de la liste|Rimosso dalla lista|Entfernt
+Añadido a tu lista|Added to your list|リストに追加|Adicionado à lista|Ajouté à la liste|Aggiunto alla lista|Hinzugefügt
+Continuar episodio|Continue episode|続きから|Continuar episódio|Reprendre épisode|Continua episodio|Weiter mit Folge
+Siguiente episodio|Next episode|次のエピソード|Próximo episódio|Épisode suivant|Prossimo episodio|Nächste Folge
+Saltar intro|Skip intro|イントロをスキップ|Pular abertura|Passer l’intro|Salta sigla|Intro überspringen
+Prueba otro episodio o vuelve más tarde.|Try another episode or come back later.|別の回をお試しください。|Tente outro episódio.|Essayez un autre épisode.|Prova un altro episodio.|Versuche eine andere Folge.
+Volver|Back|戻る|Voltar|Retour|Indietro|Zurück
+No se pudo cargar el vídeo.|Couldn’t load the video.|動画を読み込めません。|Não foi possível carregar o vídeo.|Vidéo indisponible.|Impossibile caricare il video.|Video konnte nicht geladen werden.
+Desactivados|Off|オフ|Desativadas|Désactivés|Disattivati|Aus
+Tamaño de los subtítulos|Subtitle size|字幕サイズ|Tamanho das legendas|Taille des sous-titres|Dimensione sottotitoli|Untertitelgröße
+Fondo de los subtítulos|Subtitle background|字幕の背景|Fundo das legendas|Fond des sous-titres|Sfondo sottotitoli|Untertitelhintergrund
+Audio preferido|Preferred audio|優先音声|Áudio preferido|Audio préféré|Audio preferito|Bevorzugter Ton
+Idioma de doblaje|Default dub audio|デフォルト吹替音声|Idioma de dublagem|Langue de doublage|Lingua doppiaggio|Standard-Synchronisation
+Contenido en inicio|Home catalog|ホーム表示|Catálogo inicial|Contenu d'accueil|Catalogo iniziale|Startseiten-Katalog
+Solo Anime|Anime only|アニメのみ|Somente Anime|Anime uniquement|Solo Anime|Nur Anime
+Cine y Series|Movies & Series|映画とドラマ|Filmes e Séries|Films et Séries|Film e Serie|Filme & Serien
+Importar MyAnimeList|Import MyAnimeList|MyAnimeListをインポート|Importar MyAnimeList|Importer MyAnimeList|Importa MyAnimeList|MyAnimeList importieren
+Usuario público o XML|Public username or XML|公開ユーザー名またはXML|Usuário público ou XML|Nom d'utilisateur public ou XML|Nome utente pubblico o XML|Öffentlicher Benutzername oder XML
+Biblioteca local · AniList y MAL disponibles|Local library · AniList & MAL available|ローカルライブラリ・AniListとMAL対応|Biblioteca local · AniList e MAL disponíveis|Bibliothèque locale · AniList et MAL disponibles|Libreria locale · AniList e MAL disponibili|Lokale Bibliothek · AniList & MAL verfügbar
+Saltar la intro automáticamente|Skip intro automatically|イントロを自動スキップ|Pular abertura automaticamente|Passer l’intro automatiquement|Salta sigla automaticamente|Intro automatisch überspringen
+Rendimiento|Performance|パフォーマンス|Desempenho|Performances|Prestazioni|Leistung
+Automático|Automatic|自動|Automático|Automatique|Automatico|Automatisch
+Ligero|Light|軽量|Leve|Léger|Leggero|Leicht
+Completo|Full|フル|Completo|Complet|Completo|Voll
+Pulsa otra vez para borrar|Press again to delete|もう一度押すと削除|Pressione de novo para apagar|Appuyez encore pour effacer|Premi ancora per cancellare|Zum Löschen erneut drücken
+Versión|Version|バージョン|Versão|Version|Versione|Version
+Próximamente|Coming soon|近日公開|Em breve|Bientôt|Prossimamente|Demnächst
+Joyas ocultas|Hidden gems|隠れた名作|Joias escondidas|Pépites|Gemme nascoste|Geheimtipps
+Géneros|Genres|ジャンル|Gêneros|Genres|Generi|Genres
+Destacado|Featured|注目|Destaque|À la une|In evidenza|Empfohlen
+Detalles|Details|詳細|Detalhes|Détails|Dettagli|Details
+Top 10|Top 10|トップ10|Top 10|Top 10|Top 10|Top 10
+Japonés|Japanese|日本語|Japonês|Japonais|Giapponese|Japanisch
+Inglés|English|英語|Inglês|Anglais|Inglese|Englisch
+original|original|オリジナル|original|original|originale|Original
+doblaje|dub|吹替|dublagem|doublage|doppiaggio|Synchro
+Audio|Audio|音声|Áudio|Audio|Audio|Audio
+Este episodio no tiene doblaje|This episode has no dub|吹替はありません|Este episódio não tem dublagem|Pas de doublage pour cet épisode|Episodio senza doppiaggio|Keine Synchro für diese Folge
+Personajes y voces|Characters & voices|キャラクターと声優|Personagens e vozes|Personnages et voix|Personaggi e voci|Figuren & Stimmen
+Principal|Main|メイン|Principal|Principal|Principale|Hauptfigur
+Secundario|Supporting|サブ|Coadjuvante|Secondaire|Secondario|Nebenfigur
+Voz japonesa|Japanese voice|日本語の声|Voz japonesa|Voix japonaise|Voce giapponese|Japanische Stimme
+Voz inglesa|English voice|英語の声|Voz inglesa|Voix anglaise|Voce inglese|Englische Stimme
+Permite instalar apps desde RE:OTAKU y vuelve a pulsar Descargar.|Allow installing apps from RE:OTAKU, then press Download again.|RE:OTAKUからのインストールを許可して、もう一度押してください。|Permita instalar apps do RE:OTAKU e tente de novo.|Autorisez l’installation depuis RE:OTAKU, puis réessayez.|Consenti l’installazione da RE:OTAKU e riprova.|Installation von RE:OTAKU erlauben und erneut versuchen.
+Ahora no|Not now|あとで|Agora não|Plus tard|Non ora|Nicht jetzt
+no disponible|not available|なし|indisponível|indisponible|non disponibile|nicht verfügbar
+Actualizando RE:OTAKU…|Updating RE:OTAKU…|RE:OTAKUを更新中…|Atualizando o RE:OTAKU…|Mise à jour de RE:OTAKU…|Aggiornamento di RE:OTAKU…|RE:OTAKU wird aktualisiert…
+Sonidos de la interfaz|Interface sounds|操作音|Sons da interface|Sons de l’interface|Suoni dell’interfaccia|Oberflächentöne
+
+Apariencia|Appearance|外観|Aparência|Apparence|Aspetto|Darstellung
+Tema|Theme|テーマ|Tema|Thème|Tema|Design
+Color de la app|App colour|アプリの色|Cor do app|Couleur de l’application|Colore dell’app|App-Farbe
+Personaliza tu tele|Make it yours|テレビをカスタマイズ|Personalize sua TV|Personnalisez votre télé|Personalizza la TV|Fernseher anpassen
+Reproducción y preferencias|Playback and preferences|再生と設定|Reprodução e preferências|Lecture et préférences|Riproduzione e preferenze|Wiedergabe und Einstellungen
+Idioma de subtítulos|Subtitle language|字幕言語|Idioma das legendas|Langue des sous-titres|Lingua dei sottotitoli|Untertitelsprache
+Azul|Blue|青|Azul|Bleu|Blu|Blau
+Menta|Mint|ミント|Menta|Menthe|Menta|Minze
+Rosa|Rose|ピンク|Rosa|Rose|Rosa|Rosa
+Violeta|Violet|紫|Violeta|Violet|Viola|Violett
+Ámbar|Amber|アンバー|Âmbar|Ambre|Ambra|Bernstein
+
+Tema y color|Theme and colour|テーマと色|Tema e cor|Thème et couleur|Tema e colore|Design und Farbe
+Audio y vídeo|Audio and video|音声と映像|Áudio e vídeo|Audio et vidéo|Audio e video|Audio und Video
+Idioma y tamaño|Language and size|言語とサイズ|Idioma e tamanho|Langue et taille|Lingua e dimensioni|Sprache und Größe
+Idioma y rendimiento|Language and performance|言語とパフォーマンス|Idioma e desempenho|Langue et performances|Lingua e prestazioni|Sprache und Leistung
+Historial y versión|History and version|履歴とバージョン|Histórico e versão|Historique et version|Cronologia e versione|Verlauf und Version
+Tus datos|Your data|あなたのデータ|Seus dados|Vos données|I tuoi dati|Deine Daten
+Reproducción|Playback|再生|Reprodução|Lecture|Riproduzione|Wiedergabe
+General|General|一般|Geral|Général|Generale|Allgemein
+
+Prepara tu tele|Set up your TV|テレビの設定|Configure sua TV|Configurez votre télé|Configura la TV|Fernseher einrichten
+Traer mi biblioteca|Bring your library|ライブラリの取り込み|Importar biblioteca|Importer ma bibliothèque|Importa la libreria|Bibliothek importieren
+Empezar|Get started|始める|Começar|Commencer|Inizia|Loslegen
+Configurar mi TV|TV setup|テレビの設定|Configurar TV|Configurer ma télé|Configura TV|TV einrichten
+Importar|Import|インポート|Importar|Importer|Importa|Importieren
+Auto|Auto|自動|Auto|Auto|Auto|Auto
+Predeterminado|Default|標準|Padrão|Par défaut|Predefinito|Standard
+Escribe el usuario de una lista pública de AniList.|Type the username of a public AniList list.|公開中の AniList ユーザー名を入力してください。|Digite o usuário de uma lista pública do AniList.|Saisissez le pseudo d’une liste AniList publique.|Scrivi l’utente di una lista AniList pubblica.|Gib den Namen einer öffentlichen AniList-Liste ein.
+Elige la exportación XML de MyAnimeList.|Choose your MyAnimeList XML export.|MyAnimeList の XML エクスポートを選んでください。|Escolha a exportação XML do MyAnimeList.|Choisissez l’export XML de MyAnimeList.|Scegli l’esportazione XML di MyAnimeList.|Wähle den MyAnimeList-XML-Export.
+Importadas|Imported|取り込み済み|Importadas|Importées|Importate|Übernommen
+Escribe el nombre de usuario.|Type the username.|ユーザー名を入力してください。|Digite o nome de usuário.|Saisissez le pseudo.|Scrivi il nome utente.|Gib den Benutzernamen ein.
+Comprueba que la lista sea pública.|Check that the list is public.|リストが公開されているか確認してください。|Verifique se a lista é pública.|Vérifiez que la liste est publique.|Controlla che la lista sia pubblica.|Prüfe, ob die Liste öffentlich ist.
+La lista es demasiado grande.|The list is too large.|リストが大きすぎます。|A lista é grande demais.|La liste est trop grande.|La lista è troppo grande.|Die Liste ist zu groß.
+Descomprime el XML antes de importarlo.|Unzip the XML before importing it.|XML を解凍してから取り込んでください。|Descompacte o XML antes de importar.|Décompressez le XML avant de l’importer.|Decomprimi l’XML prima di importarlo.|Entpacke die XML-Datei vor dem Import.
+El archivo es demasiado grande.|The file is too large.|ファイルが大きすぎます。|O arquivo é grande demais.|Le fichier est trop volumineux.|Il file è troppo grande.|Die Datei ist zu groß.
+Elige una exportación XML de MyAnimeList.|Choose a MyAnimeList XML export.|MyAnimeList の XML エクスポートを選んでください。|Escolha uma exportação XML do MyAnimeList.|Choisissez un export XML de MyAnimeList.|Scegli un’esportazione XML di MyAnimeList.|Wähle einen MyAnimeList-XML-Export.
+Guía del mando|Remote guide|リモコンガイド|Guia do controle|Guide de la télécommande|Guida al telecomando|Fernbedienungs-Hilfe
+Mahou Shoujo|Magical Girl|魔法少女|Garota mágica|Magical girl|Majokko|Magical Girl
+Pulsa OK para escribir|Press OK to type|OK で入力|Pressione OK para digitar|Appuyez sur OK pour écrire|Premi OK per scrivere|OK drücken zum Tippen
+Aún no disponible|Not available yet|まだ配信されていません|Ainda não disponível|Pas encore disponible|Non ancora disponibile|Noch nicht verfügbar
+Fondo|Background|背景|Fundo|Fond|Sfondo|Hintergrund
+Pizarra|Slate|スレート|Ardósia|Ardoise|Ardesia|Schiefer
+Medianoche|Midnight|ミッドナイト|Meia-noite|Minuit|Mezzanotte|Mitternacht
+Océano|Ocean|オーシャン|Oceano|Océan|Oceano|Ozean
+Bosque|Forest|フォレスト|Floresta|Forêt|Foresta|Wald
+Brasa|Ember|エンバー|Brasa|Braise|Brace|Glut
+Sakura|Sakura|桜|Sakura|Sakura|Sakura|Sakura
+Aurora|Aurora|オーロラ|Aurora|Aurore|Aurora|Polarlicht
+Pulsa + en cualquier serie para guardarla, o trae tu lista desde AniList con el botón de arriba a la izquierda.|Press + on any series to save it, or bring your list from AniList with the button at the top left.|作品の＋で保存、または左上のボタンで AniList から取り込めます。|Aperte + em qualquer série para salvar, ou traga sua lista do AniList pelo botão no canto superior esquerdo.|Appuyez sur + sur une série pour l’enregistrer, ou importez votre liste AniList avec le bouton en haut à gauche.|Premi + su una serie per salvarla, o importa la lista da AniList con il pulsante in alto a sinistra.|Drück + bei einer Serie zum Speichern oder hol deine AniList-Liste über den Knopf oben links.
+
+Sinopsis|Synopsis|あらすじ|Sinopse|Synopsis|Trama|Handlung
+Quitado de A continuación|Removed from Up next|「次へ」から削除しました|Removido de A seguir|Retiré de À suivre|Rimosso da Il prossimo|Aus Als Nächstes entfernt
+Más recientes|Newest first|新しい順|Mais recentes|Plus récents|Più recenti|Neueste zuerst
+Desde el principio|From the start|最初から|Do início|Depuis le début|Dall'inizio|Von Anfang an
+Grosor de subtítulos|Subtitle weight|字幕の太さ|Espessura das legendas|Graisse des sous-titres|Spessore sottotitoli|Untertitelstärke
+Altura de subtítulos|Subtitle height|字幕の位置|Altura das legendas|Hauteur des sous-titres|Altezza sottotitoli|Untertitelhöhe
+Negrita|Bold|太字|Negrito|Gras|Grassetto|Fett
+Extra|Extra bold|極太|Extra|Extra gras|Extra|Extrafett
+Abajo|Low|下|Baixo|Bas|Bassa|Unten
+Media|Middle|中|Média|Milieu|Media|Mitte
+Alta|High|上|Alta|Haut|Alta|Oben
+Siguiente|Next|次へ|Próximo|Suivant|Prossimo|Als Nächstes
+Quedan %s min|%s min left|残り%s分|Faltam %s min|Encore %s min|Mancano %s min|Noch %s Min.
+Miniaturas al buscar|Seek previews|シーク中のプレビュー|Prévias ao avançar|Aperçus pendant la recherche|Anteprime durante la ricerca|Vorschau beim Spulen
+Fuente de subtítulos|Subtitle font|字幕フォント|Fonte das legendas|Police des sous-titres|Carattere sottotitoli|Untertitelschrift
+Color de subtítulos|Subtitle colour|字幕の色|Cor das legendas|Couleur des sous-titres|Colore sottotitoli|Untertitelfarbe
+Sans|Sans serif|ゴシック|Sem serifa|Sans serif|Senza grazie|Serifenlos
+Informal|Casual|カジュアル|Casual|Décontractée|Informale|Locker
+Manuscrita|Script|手書き風|Manuscrita|Manuscrite|Corsivo|Schreibschrift
+Versalitas|Small caps|スモールキャップ|Versaletes|Petites capitales|Maiuscoletto|Kapitälchen
+Blanco|White|白|Branco|Blanc|Bianco|Weiß
+Amarillo|Yellow|黄|Amarelo|Jaune|Giallo|Gelb
+Cian|Cyan|シアン|Ciano|Cyan|Ciano|Cyan
+Verde|Green|緑|Verde|Vert|Verde|Grün
+Un cartel en pantalla|A sign on screen|画面上の看板|Uma placa na tela|Un panneau à l’écran|Un cartello sullo schermo|Ein Schild im Bild
+Así se verán tus subtítulos.|This is how your subtitles will look.|字幕はこのように表示されます。|Assim ficarão suas legendas.|Voici à quoi ressembleront vos sous-titres.|Ecco come appariranno i sottotitoli.|So sehen deine Untertitel aus.
+Vista previa|Preview|プレビュー|Pré-visualização|Aperçu|Anteprima|Vorschau
+Elige un avatar|Choose an avatar|アバターを選ぶ|Escolha um avatar|Choisissez un avatar|Scegli un avatar|Wähle einen Avatar
+Avatar actualizado|Avatar updated|アバターを更新しました|Avatar atualizado|Avatar mis à jour|Avatar aggiornato|Avatar aktualisiert
+Ciencia ficción|Sci-fi|SF|Ficção científica|Science-fiction|Fantascienza|Science-Fiction
+Recuentos de la vida|Slice of life|日常|Cotidiano|Tranche de vie|Slice of life|Alltag
+Reproduciendo con doblaje|Playing the dub|吹替で再生しています|Reproduzindo dublado|Lecture en VF|Riproduzione doppiata|Synchronfassung wird abgespielt
+Seguir viendo|Continue watching|続きを見る|Continuar assistindo|Reprendre|Continua a guardare|Weiterschauen
+te quedan %s min|%s min left|残り%s分|faltam %s min|encore %s min|mancano %s min|noch %s Min.
+Sigue con el episodio|Up next: episode|次は第|A seguir: episódio|À suivre : épisode|Prossimo: episodio|Als Nächstes: Folge
+Este televisor|This TV|このテレビ|Esta TV|Ce téléviseur|Questa TV|Dieser Fernseher
+Tu perfil|Your profile|プロフィール|Seu perfil|Votre profil|Il tuo profilo|Dein Profil
+Sin conectar a AniList|Not connected to AniList|AniList未接続|Sem conexão com o AniList|Non connecté à AniList|Non collegato ad AniList|Nicht mit AniList verbunden
+Series en tu lista|Shows in your list|リストの作品|Séries na sua lista|Séries dans votre liste|Serie nella tua lista|Serien in deiner Liste
+Vistas hace poco|Watched lately|最近見た作品|Vistas recentemente|Vues récemment|Viste di recente|Zuletzt gesehen
+Sincronización|Sync|同期|Sincronização|Synchronisation|Sincronizzazione|Synchronisierung
+Activa|On|オン|Ativa|Activée|Attiva|An
+Pausada|Paused|一時停止|Pausada|En pause|In pausa|Pausiert
+Para un maratón corto|Short binges|一気見できる短編|Para maratonar rápido|Pour un marathon court|Per una maratona breve|Für einen kurzen Marathon
+Clásicos que no fallan|Classics that never miss|外さない名作|Clássicos que não falham|Des classiques infaillibles|Classici che non deludono|Klassiker, die immer gehen
+Temporadas|Seasons|シーズン|Temporadas|Saisons|Stagioni|Staffeln
+Leyendo biblioteca…|Reading library…|ライブラリを読み込み中…|Lendo biblioteca…|Lecture de la bibliothèque…|Lettura della libreria…|Bibliothek wird gelesen…
+El archivo supera los 5 MB.|The file is larger than 5 MB.|ファイルが5MBを超えています。|O arquivo tem mais de 5 MB.|Le fichier dépasse 5 Mo.|Il file supera i 5 MB.|Die Datei ist größer als 5 MB.
+sin coincidencia|no match|一致なし|sem correspondência|aucune correspondance|nessuna corrispondenza|kein Treffer
+No se pudieron cargar los subtítulos. Vuelve a activarlos para reintentar.|Subtitles could not load. Turn them on again to retry.|字幕を読み込めませんでした。もう一度オンにしてください。|Não foi possível carregar as legendas. Ative de novo para tentar.|Impossible de charger les sous-titres. Réactivez-les pour réessayer.|Impossibile caricare i sottotitoli. Riattivali per riprovare.|Untertitel konnten nicht geladen werden. Zum erneuten Versuch wieder einschalten.
+Pista|Track|トラック|Faixa|Piste|Traccia|Spur
+Más idiomas|More languages|その他の言語|Mais idiomas|Plus de langues|Altre lingue|Weitere Sprachen
+Contorno|Outline|縁取り|Contorno|Contour|Contorno|Kontur
+Fino|Thin|細い|Fino|Fin|Sottile|Dünn
+Grueso|Thick|太い|Grosso|Épais|Spesso|Dick
+Extra grueso|Extra thick|極太|Extra grosso|Très épais|Extra spesso|Extra dick
+Pulsa Atrás otra vez para salir del episodio|Press Back again to leave the episode|もう一度「戻る」を押すとエピソードを終了します|Pressione Voltar de novo para sair do episódio|Appuyez à nouveau sur Retour pour quitter l’épisode|Premi di nuovo Indietro per uscire dall’episodio|Drücke erneut Zurück, um die Folge zu verlassen
+Pulsa Atrás otra vez para salir de RE:OTAKU|Press Back again to exit RE:OTAKU|もう一度「戻る」を押すとRE:OTAKUを終了します|Pressione Voltar de novo para sair do RE:OTAKU|Appuyez à nouveau sur Retour pour quitter RE:OTAKU|Premi di nuovo Indietro per uscire da RE:OTAKU|Drücke erneut Zurück, um RE:OTAKU zu beenden
+Fuente|Source|ソース|Fonte|Source|Fonte|Quelle
+Fuentes|Sources|ソース|Fontes|Sources|Fonti|Quellen
+Buscando en tus addons…|Searching your addons…|アドオンを検索中…|Buscando nos seus addons…|Recherche dans vos addons…|Cerco nei tuoi addon…|Suche in deinen Add-ons …
+Diseño|Design|デザイン|Design|Design|Design|Design
+Clásico|Classic|クラシック|Clássico|Classique|Classico|Klassisch
+Nuevo|New|新着|Novo|Nouveau|Nuovo|Neu
+Novedades|New releases|新着|Novidades|Nouveautés|Novità|Neuheiten
+Zoom al enfocar|Zoom on focus|フォーカス時に拡大|Zoom ao focar|Zoom à la sélection|Zoom alla selezione|Zoom bei Auswahl
+Calendario|Calendar|カレンダー|Calendário|Calendrier|Calendario|Kalender
+Cine y TV|Movies & TV|映画・TV|Filmes e TV|Films et TV|Film e TV|Filme & TV
+Esta semana|This week|今週|Esta semana|Cette semaine|Questa settimana|Diese Woche
+Series turcas|Turkish Series|トルコドラマ|Séries turcas|Séries turques|Serie turche|Türkische Serien
+Series turcas hoy|Turkish today|新着トルコドラマ|Séries turcas hoje|Séries turques du jour|Serie turche oggi|Türkisch heute
+Películas populares|Popular movies|人気の映画|Filmes populares|Films populaires|Film popolari|Beliebte Filme
+Series de TV populares|Popular TV shows|人気のTVシリーズ|Séries de TV populares|Séries TV populaires|Serie TV popolari|Beliebte TV-Serien
+Películas de anime|Anime movies|アニメ映画|Filmes de anime|Films d’anime|Film anime|Anime-Filme
+Series TV|TV shows|TVシリーズ|Séries TV|Séries TV|Serie TV|TV-Serien
+Contenido solo para adultos|Adults-only content|18歳以上向けコンテンツ|Conteúdo para adultos|Contenu réservé aux adultes|Contenuto solo per adulti|Inhalte nur für Erwachsene
+Esta sección está aislada del inicio, la búsqueda, tu biblioteca y el historial. Confirma que tienes 18 años o más para continuar.|This section is isolated from Home, Search, Library and History. Confirm you are 18+ to continue.|このセクションはホーム・検索・ライブラリ・履歴から完全に分離されています。18歳以上であることを確認してください。|Esta seção é isolada do Início, Busca, Biblioteca e Histórico. Confirme que tem 18 anos ou mais.|Cette section est isolée de l’accueil, de la recherche, de la bibliothèque et de l’historique. Confirmez avoir 18 ans ou plus.|Questa sezione è isolata da Home, Ricerca, Libreria e Cronologia. Conferma di avere almeno 18 anni.|Dieser Bereich ist von Start, Suche, Bibliothek und Verlauf getrennt. Bestätige, dass du mindestens 18 bist.
+Confirmar 18+|Confirm 18+|18歳以上を確認|Confirmar 18+|Confirmer 18+|Conferma 18+|18+ bestätigen
+Cancelar|Cancel|キャンセル|Cancelar|Annuler|Annulla|Abbrechen
+Velocidad|Speed|再生速度|Velocidade|Vitesse|Velocità|Geschwindigkeit
+Pista original|Original track|オリジナルトラック|Faixa original|Piste originale|Traccia originale|Originalspur
+No se pudo cargar el doblaje externo.|Could not load external dub.|外部吹替を読み込めませんでした。|Não foi possível carregar a dublagem externa.|Impossible de charger le doublage externe.|Impossibile caricare il doppiaggio esterno.|Externe Synchro konnte nicht geladen werden.
+Fuentes integradas de RE:OTAKU, doblajes, red anti-bloqueo y add-ons.|Built-in RE:OTAKU sources, dubs, anti-block network and add-ons.|RE:OTAKU内蔵ソース、吹替、アンチブロックDNS、アドオン。|Fontes integradas do RE:OTAKU, dublagens, rede anti-bloqueio e add-ons.|Sources intégrées RE:OTAKU, doublages, réseau anti-blocage et add-ons.|Fonti integrate RE:OTAKU, doppiaggi, rete anti-blocco e add-on.|Integrierte RE:OTAKU-Quellen, Synchros, Anti-Block-DNS und Add-ons.
+Catálogo principal: Anime multi-audio, películas 4K UHD y series TV.|Main catalog: multi-audio anime, 4K UHD movies and TV series.|メインカタログ：マルチ音声アニメ、4K UHD映画、TVシリーズ。|Catálogo principal: animes multi-áudio, filmes 4K UHD e séries.|Catalogue principal : anime multi-audio, films 4K UHD et séries TV.|Catalogo principale: anime multi-audio, film 4K UHD e serie TV.|Hauptkatalog: Multi-Audio-Anime, 4K-UHD-Filme und Serien.
+Abrir 4K UHD|Open 4K UHD|4K UHDを開く|Abrir 4K UHD|Ouvrir 4K UHD|Apri 4K UHD|4K UHD öffnen
+Dramas y últimos episodios turcos integrados con subtítulos.|Built-in Turkish dramas and latest episodes with subtitles.|字幕付きトルコドラマと最新話。|Dramas turcos integrados e últimos episódios com legendas.|Drames turcs intégrés et derniers épisodes sous-titrés.|Serie turche integrate e ultimi episodi con sottotitoli.|Integrierte türkische Serien und neueste Folgen mit Untertiteln.
+Explorar series turcas|Browse Turkish series|トルコドラマを見る|Explorar séries turcas|Explorer les séries turques|Esplora serie turche|Türkische Serien ansehen
+Doblaje Español Latino y Castellano directo en el menú Audio del reproductor.|Spanish Latino & Castilian dubs inside the player Audio menu.|プレイヤーの音声メニューからスペイン語吹替を切替。|Dublagem em espanhol latino e castelhano no menu de Áudio.|Doublages espagnol latino et castillan dans le menu Audio.|Doppiaggio spagnolo latino e castigliano nel menu Audio.|Spanische Synchro direkt im Audio-Menü des Players.
+Doblaje brasileño 1080p con salto de intro/outro en el reproductor.|1080p Brazilian Portuguese dub with intro/outro skip in player.|1080pブラジルポルトガル語吹替（スキップ対応）。|Dublagem em português (Brasil) 1080p com pulo de abertura.|Doublage portugais (Brésil) 1080p avec saut d’intro.|Doppiaggio portoghese (Brasile) 1080p con salto sigla.|1080p Brasilianische Synchro mit Intro-Skip im Player.
+Pista de audio Hindi disponible con cambio instantáneo en el reproductor.|Hindi audio track with instant switching inside the player.|プレイヤー内で即切替できるヒンディー語音声。|Faixa de áudio em hindi com troca instantânea no player.|Piste audio hindi avec changement instantané dans le lecteur.|Traccia audio hindi con cambio istantaneo nel player.|Hindi-Tonspur mit Sofortwechsel im Player.
+Opcional (apagado por defecto). Actívalo solo si tu ISP bloquea fuentes.|Optional (off by default). Enable only if your ISP blocks sources.|任意（初期状態オフ）。ISPによる制限時のみ有効化してください。|Opcional (desligado por padrão). Ative apenas se houver bloqueio.|Optionnel (désactivé par défaut). Activez seulement si bloqué.|Opzionale (disattivato di default). Attiva solo in caso di blocco.|Optional (standardmäßig aus). Nur bei ISP-Sperren aktivieren.
+Usa add-ons de protocolo RE:OTAKU Add-on como respaldo cuando esté activado.|Use RE:OTAKU Add-on-protocol add-ons as backup when enabled.|有効時にRE:OTAKU Add-onアドオンをバックアップとして使用します。|Use add-ons RE:OTAKU Add-on como alternativa quando ativado.|Utilise les add-ons RE:OTAKU Add-on en secours si activé.|Usa gli add-on RE:OTAKU Add-on come alternativa se attivato.|Nutzt RE:OTAKU Add-on-Add-ons als Backup, wenn aktiviert.
+Sección aislada del inicio, búsqueda, biblioteca e historial.|Isolated section kept separate from Home, Search, Library and History.|ホーム・検索・ライブラリ・履歴から分離されたセクション。|Seção isolada do Início, Busca, Biblioteca e Histórico.|Section isolée de l’accueil, recherche, bibliothèque et historique.|Sezione isolata da Home, Ricerca, Libreria e Cronologia.|Von Start, Suche, Bibliothek und Verlauf getrennter Bereich.
+Motor y caché|Engine & cache|エンジンとキャッシュ|Motor e cache|Moteur et cache|Motore e cache|Engine & Cache
+Limpiar caché en disco|Clear disk cache|ディスクキャッシュを消去|Limpar cache em disco|Vider le cache disque|Pulisci cache su disco|Disk-Cache leeren
+Limpiar caché|Clear cache|キャッシュを消去|Limpar cache|Vider le cache|Pulisci cache|Cache leeren
+Caché borrada|Cache cleared|キャッシュを消去しました|Cache limpo|Cache vidé|Cache pulita|Cache geleert
+Desactivar|Turn off|オフにする|Desativar|Désactiver|Disattiva|Ausschalten
+Activo|Active|有効|Ativo|Actif|Attivo|Aktiv
+Desactivado|Off|オフ|Desativado|Désactivé|Disattivato|Aus
+Activado · Pulsar para apagar|On · Press to turn off|オン・押してオフ|Ativado · Pressione para desligar|Activé · Appuyez pour désactiver|Attivo · Premi per disattivare|An · Drücken zum Ausschalten
+Desactivado · Pulsar para activar|Off · Press to turn on|オフ・押してオン|Desativado · Pressione para ativar|Désactivé · Appuyez pour activer|Disattivo · Premi per attivare|Aus · Drücken zum Einschalten
+Abrir 18+|Open 18+|18+を開く|Abrir 18+|Ouvrir 18+|Apri 18+|18+ öffnen
+Confirmar 18+ para abrir|Confirm 18+ to open|18歳以上を確認して開く|Confirmar 18+ para abrir|Confirmer 18+ pour ouvrir|Conferma 18+ per aprire|18+ zum Öffnen bestätigen
+Idioma y sonidos|Language & sounds|言語と操作音|Idioma e sons|Langue et sons|Lingua e suoni|Sprache & Töne
+Disco|Disk|ディスク|Disco|Disque|Disco|Speicher
+4K Verificado|4K Verified|4K確認済み|4K Verificado|4K Vérifié|4K Verificato|4K Verifiziert
+Cargando|Loading|読み込み中|Carregando|Chargement|Caricamento|Lädt
+Reparto|Cast|キャスト|Elenco|Distribution|Cast|Besetzung
+Película|Movie|映画|Filme|Film|Film|Film
+Continuar|Continue|続ける|Continuar|Continuer|Continua|Fortsetzen
+Original|Original|オリジナル|Original|Original|Originale|Original
+Hardsubs|Hardsubs (Burned-in)|ハードサブ|Hardsubs|Sous-titres incrustés|Hardsub|Hardsubs
+Contenido 18+ (Aislado)|18+ Content (Isolated)|18+コンテンツ（分離）|Conteúdo 18+ (Isolado)|Contenu 18+ (Isolé)|Contenuti 18+ (Isolati)|18+ Inhalte (Isoliert)
+Subtítulos con Rust WASM O(log n) y caché en disco:|Rust WASM O(log n) subtitles & disk cache:|Rust WASM O(log n)字幕とディスクキャッシュ:|Legendas Rust WASM O(log n) e cache em disco:|Sous-titres Rust WASM O(log n) et cache disque :|Sottotitoli Rust WASM O(log n) e cache su disco:|Rust WASM O(log n) Untertitel & Disk-Cache:
+Estado del motor y fuentes externas opcionales.|Engine status and optional external sources.|エンジン状態と外部ソース設定。|Status do motor e fontes externas opcionais.|État du moteur et sources externes optionnelles.|Stato motore e fonti esterne opzionali.|Engine-Status und optionale externe Quellen.
+Fuentes integradas activadas para RE:OTAKU TV|Built-in sources activated for RE:OTAKU TV|RE:OTAKU TV 内蔵ソース有効|Fontes integradas ativadas para RE:OTAKU TV|Sources intégrées activées pour RE:OTAKU TV|Fonti integrate attivate per RE:OTAKU TV|Integrierte Quellen für RE:OTAKU TV aktiviert
+Catálogo, multi-audio, doblajes y subtítulos gestionados de forma privada y automática.|Catalog, multi-audio, dubs and subtitles managed privately and automatically.|カタログ、マルチ音声、吹替、字幕は自動でプライベート管理されます。|Catálogo, multi-áudio, dublagens e legendas gerenciados automaticamente.|Catalogue, multi-audio, doublages et sous-titres gérés automatiquement.|Catalogo, multi-audio, doppiaggi e sottotitoli gestiti automaticamente.|Katalog, Multi-Audio, Synchro und Untertitel automatisch privat verwaltet.
+Ninguna fuente externa activa|No external sources active|外部ソースは有効ではありません|Nenhuma fonte externa ativa|Aucune source externe active|Nessuna fonte esterna attiva|Keine externen Quellen aktiv
+Fuentes externas activas:|Active external sources:|有効な外部ソース:|Fontes externas ativas:|Sources externes actives :|Fonti esterne attive:|Aktive externe Quellen:
+Fuentes externas|External sources|外部ソース|Fontes externas|Sources externes|Fonti esterne|Externe Quellen
+Ninguna activa|None active|なし|Nenhuma ativa|Aucune active|Nessuna attiva|Keine aktiv
+Ninguna fuente externa activa. Puedes activar add-ons opcionales aquí.|No external sources active. You can enable optional add-ons here.|外部ソースはありません。必要に応じてアドオンを有効化できます。|Nenhuma fonte externa ativa. Você pode ativar add-ons opcionais aqui.|Aucune source externe active. Vous pouvez activer des add-ons ici.|Nessuna fonte esterna attiva. Puoi attivare gli add-on qui.|Keine externen Quellen aktiv. Optionale Add-ons hier aktivieren.
+DNS Anti-bloqueo|Anti-block DNS|アンチブロックDNS|DNS Anti-bloqueio|DNS Anti-blocage|DNS Anti-blocco|Anti-Block-DNS
+Red y Fuentes|Network & Sources|ネットワークとソース|Rede e Fontes|Réseau et Sources|Rete e Fonti|Netzwerk & Quellen
+Cuenta y Datos|Account & Data|アカウントとデータ|Conta e Dados|Compte et Données|Account e Dati|Konto & Daten
+Fluidez y baja memoria|Smoothness & low memory|快適動作と省メモリ|Fluidez e baixa memória|Fluidité et mémoire|Fluidità e memoria|Flüssigkeit & Speicher
+Fuentes y privacidad|Sources & privacy|ソースとプライバシー|Fontes e privacidade|Sources et confidentialité|Fonti e privacy|Quellen & Datenschutz
+Perfil de rendimiento|Performance profile|パフォーマンス設定|Perfil de desempenho|Profil de performance|Profilo prestazioni|Leistungsprofil
+Fondos dinámicos|Dynamic backgrounds|動的背景|Fundos dinâmicos|Arrière-plans dynamiques|Sfondi dinamici|Dynamische Hintergründe
+Precarga de películas|Movie pre-warming|映画の事前読み込み|Pré-carregar filmes|Préchargement films|Precaricamento film|Film-Vorladen
+Liberar|Free up|解放|Liberar|Libérer|Libera|Leeren
+Motor|Engine|エンジン|Motor|Moteur|Motore|Engine
+Integradas activadas|Built-in active|内蔵有効|Integradas ativas|Intégrées actives|Integrate attive|Integrierte aktiv
+Desbloqueado|Unlocked|解除済み|Desbloqueado|Déverrouillé|Sbloccato|Entsperrt
+Bloqueado|Locked|ロック中|Bloqueado|Verrouillé|Bloccato|Gesperrt
+Buscar / Importar MAL|Look up / Import MAL|MAL を検索・取込|Buscar / Importar MAL|Chercher / Importer MAL|Cerca / Importa MAL|MAL suchen / importieren
+Usuario público de MyAnimeList|Public MyAnimeList username|公開 MyAnimeList ユーザー名|Usuário público do MyAnimeList|Pseudo public MyAnimeList|Utente pubblico MyAnimeList|Öffentlicher MyAnimeList-Name
+Escribe un usuario público de MyAnimeList para buscar e importar su lista.|Type a public MyAnimeList username to look up and import their list.|公開 MyAnimeList ユーザー名を入力してリストを取り込みます。|Digite um usuário público do MyAnimeList para importar a lista.|Saisissez un pseudo public MyAnimeList pour importer sa liste.|Scrivi un utente pubblico MyAnimeList per importare la lista.|Gib einen öffentlichen MyAnimeList-Namen ein, um die Liste zu importieren.
+AniList y MyAnimeList listos en esta TV|AniList & MyAnimeList ready on this TV|AniList・MyAnimeList 連携対応|AniList e MyAnimeList prontos nesta TV|AniList et MyAnimeList prêts sur cette TV|AniList e MyAnimeList pronti su questa TV|AniList & MyAnimeList auf diesem TV bereit
+Disponible|Available|利用可能|Disponível|Disponible|Disponibile|Verfügbar
+Usuario / XML|Username / XML|ユーザー名 / XML|Usuário / XML|Pseudo / XML|Utente / XML|Benutzer / XML
+Viendo|Watching|視聴中|Assistindo|En cours|In corso|Am Schauen
+Completados|Completed|視聴済み|Concluídos|Terminés|Completati|Abgeschlossen
+Pausados|Paused|一時停止|Pausados|En pause|In pausa|Pausiert
+Top MAL / Valoradas|Top Rated / MAL|高評価 / MAL|Mais bem avaliados|Mieux notés|Più votati|Top bewertet
+Clásicos|Classics|名作クラシック|Clássicos|Classiques|Classici|Klassiker
+Maratón corto|Short binges|一気見短編|Maratona curta|Marathon court|Maratona breve|Kurzer Marathon
+Animación|Animation|アニメーション|Animação|Animation|Animazione|Animation
+AniList y MyAnimeList|AniList & MyAnimeList|AniList・MyAnimeList|AniList e MyAnimeList|AniList et MyAnimeList|AniList e MyAnimeList|AniList & MyAnimeList
+Preparando vídeo…|Preparing video…|動画を準備中…|Preparando vídeo…|Préparation de la vidéo…|Preparazione video…|Video wird vorbereitet…
+Conectando fuente…|Connecting stream…|ストリーム接続中…|Conectando fonte…|Connexion du flux…|Connessione flusso…|Stream wird verbunden…
+Cargando reproductor…|Loading player…|プレイヤー読込中…|Carregando player…|Chargement lecteur…|Caricamento player…|Player wird geladen…
+Pulsa + en cualquier serie o película para guardarla, o importa desde AniList o MyAnimeList.|Press + on any show or movie to save it, or import from AniList or MyAnimeList.|作品の＋で保存、または AniList / MyAnimeList から取り込めます。|Aperte + para salvar, ou importe do AniList ou MyAnimeList.|Appuyez sur + pour enregistrer, ou importez d’AniList ou MyAnimeList.|Premi + per salvare, o importa da AniList o MyAnimeList.|Drücke + zum Speichern oder importiere von AniList oder MyAnimeList.
+Reproduciendo|Now playing|再生中|Reproduzindo|Lecture en cours|In riproduzione|Wiedergabe
+Preparando transmisión…|Preparing stream…|ストリームを準備中…|Preparando transmissão…|Préparation du flux…|Preparazione streaming…|Stream wird vorbereitet…
+Iniciando reproducción…|Starting playback…|再生を開始中…|Iniciando reprodução…|Démarrage de la lecture…|Avvio riproduzione…|Wiedergabe wird gestartet…
+Este episodio aún no se ha emitido. Vuelve cuando se estrene.|This episode has not aired yet. Check back after release.|このエピソードはまだ放送されていません。配信後にお試しください。|Este episódio ainda não foi ao ar. Volte após o lançamento.|Cet épisode n’est pas encore diffusé. Revenez après sa sortie.|Questo episodio non è ancora uscito. Torna dopo la messa in onda.|Diese Folge wurde noch nicht ausgestrahlt. Schau nach Release wieder vorbei.
+Este episodio todavía no está disponible en las fuentes. Prueba otro episodio o reintenta más tarde.|This episode is not available from sources yet. Try another episode or retry later.|このエピソードはまだソースにありません。別の話か後ほどお試しください。|Este episódio ainda não está disponível nas fontes. Tente outro episódio ou mais tarde.|Cet épisode n’est pas encore disponible. Essayez un autre épisode ou réessayez plus tard.|Questo episodio non è ancora disponibile. Prova un altro episodio o riprova più tardi.|Diese Folge ist noch nicht verfügbar. Versuche eine andere Folge oder später erneut.
+No se pudo iniciar la reproducción.|Could not start playback.|再生を開始できませんでした。|Não foi possível iniciar a reprodução.|Impossible de démarrer la lecture.|Impossibile avviare la riproduzione.|Wiedergabe konnte nicht gestartet werden.
+La fuente tardó demasiado en responder. Pulsa Reintentar o prueba otro episodio.|The stream took too long to respond. Press Retry or try another episode.|応答に時間がかかりすぎました。再試行するか別の話をお試しください。|A fonte demorou demais para responder. Tente novamente ou escolha outro episódio.|La source a mis trop de temps à répondre. Réessayez ou changez d’épisode.|La sorgente ha impiegato troppo tempo. Riprova o scegli un altro episodio.|Die Quelle hat zu lange gebraucht. Drücke Erneut versuchen oder wähle eine andere Folge.
+Barra lateral|Sidebar|サイドバー|Barra lateral|Barre latérale|Barra laterale|Seitenleiste
+Sin conexión|No connection|オフライン|Sem conexão|Hors ligne|Nessuna connessione|Keine Verbindung
+Bloqueo de red / ISP|Network / ISP block|ネットワーク・ISP制限|Bloqueio de rede / ISP|Blocage réseau / FAI|Blocco rete / ISP|Netzwerk- / ISP-Sperre
+Error de reproducción|Playback error|再生エラー|Erro de reprodução|Erreur de lecture|Errore di riproduzione|Wiedergabefehler
+Activar DNS Anti-bloqueo|Enable Anti-block DNS|回避DNSを有効にする|Ativar DNS Anti-bloqueio|Activer DNS Anti-blocage|Attiva DNS Anti-blocco|Anti-Block-DNS aktivieren
+DNS Anti-bloqueo activado|Anti-block DNS enabled|回避DNSを有効にしました|DNS Anti-bloqueio ativado|DNS Anti-blocage activé|DNS Anti-blocco attivo|Anti-Block-DNS aktiviert
+Desfase de subtítulos|Subtitle offset|字幕のずれ|Atraso das legendas|Décalage des sous-titres|Ritardo dei sottotitoli|Untertitelversatz
+Adelantar subtítulos (-0.5 s)|Earlier subtitles (-0.5 s)|字幕を早める (-0.5秒)|Adiantar legendas (-0.5 s)|Avancer les sous-titres (-0.5 s)|Anticipa sottotitoli (-0.5 s)|Untertitel vorziehen (-0.5 s)
+Retrasar subtítulos (+0.5 s)|Later subtitles (+0.5 s)|字幕を遅らせる (+0.5秒)|Atrasar legendas (+0.5 s)|Retarder les sous-titres (+0.5 s)|Ritarda sottotitoli (+0.5 s)|Untertitel verzögern (+0.5 s)
+Restablecer sincronización|Reset sync|同期をリセット|Redefinir sincronização|Réinitialiser la sync|Ripristina sync|Sync zurücksetzen
+Adelantar audio (-0.5 s)|Earlier audio (-0.5 s)|音声を早める (-0.5秒)|Adiantar áudio (-0.5 s)|Avancer l'audio (-0.5 s)|Anticipa audio (-0.5 s)|Audio vorziehen (-0.5 s)
+Retrasar audio (+0.5 s)|Later audio (+0.5 s)|音声を遅らせる (+0.5秒)|Atrasar áudio (+0.5 s)|Retarder l'audio (+0.5 s)|Ritarda audio (+0.5 s)|Audio verzögern (+0.5 s)
+Sincronizando audio|Syncing audio|音声を同期中|Sincronizando áudio|Synchronisation audio|Sincronizzazione audio|Audio wird synchronisiert
+Escudo de marca|Watermark shield|ロゴカバー|Proteção de marca|Masque de marque|Copertura logo|Logo-Blende
+Derecha|Right|右|Direita|Droite|Destra|Rechts
+Izquierda|Left|左|Esquerda|Gauche|Sinistra|Links
+Créditos|Outro|エンディング|Créditos|Générique|Titoli di coda|Abspann
+Intro|Intro|オープニング|Abertura|Intro|Sigla|Intro
+Comprueba tu conexión Wi-Fi o cable de red e inténtalo de nuevo.|Check your Wi-Fi or Ethernet connection and try again.|Wi-Fiまたは有線接続を確認して再試行してください。|Verifique sua conexão Wi-Fi ou cabo e tente novamente.|Vérifiez votre connexion Wi-Fi ou Ethernet et réessayez.|Controlla la connessione Wi-Fi o via cavo e riprova.|Prüfe deine WLAN- oder LAN-Verbindung und versuche es erneut.
+Nuevos|New|新着|Novidades|Nouveautés|Novità|Neu
+Todo lo nuevo|All new|すべて新着|Tudo novo|Toutes les nouveautés|Tutte le novità|Alles neu
+Nuevas películas|New movies|新作映画|Novos filmes|Nouveaux films|Nuovi film|Neue Filme
+Nuevas series TV|New TV series|新作ドラマ|Novas séries|Nouvelles séries|Nuove serie|Neue Serien
+Anime nuevo|New anime|新作アニメ|Novos animes|Nouveaux anime|Nuovi anime|Neue Anime
+Cuenta y sincronización|Account & sync|アカウントと同期|Conta e sincronização|Compte et synchronisation|Account e sincronizzazione|Konto & Sync
+Sin conectar|Not connected|未接続|Não conectado|Non connecté|Non connesso|Nicht verbunden
+Solo lectura sin contraseña|Read-only without password|パスワードなしで読み込み|Somente leitura sem senha|Lecture seule sans mot de passe|Solo lettura senza password|Nur Lesen ohne Passwort
+Personaliza tu perfil|Customize your profile|プロフィールをカスタマイズ|Personalize seu perfil|Personnalisez votre profil|Personalizza il profilo|Profil anpassen
+Sincronizar ahora|Sync now|今すぐ同期|Sincronizar agora|Synchroniser maintenant|Sincronizza ora|Jetzt synchronisieren
+Cerrar cuenta|Sign out|サインアウト|Sair da conta|Déconnexion|Disconnetti|Abmelden
+En lista|In list|リスト|Na lista|Dans la liste|In lista|In Liste
+Tendencias Anime|Trending Anime|人気アニメ|Anime em alta|Anime tendances|Anime di tendenza|Anime-Trends
+Sagas de Anime|Anime Sagas|アニメシリーズ|Sagas de Anime|Sagas d’anime|Saghe Anime|Anime-Sagas
+Español Latino|Spanish Latino|スペイン語(ラテン)|Espanhol Latino|Espagnol Latino|Spagnolo Latino|Spanisch (Lat.)
+Anime|Anime|アニメ|Anime|Anime|Anime|Anime
+Sagas y Colecciones|Sagas & Collections|サーガ＆コレクション|Sagas e Coleções|Sagas et Collections|Saghe e Collezioni|Sagas & Sammlungen
+Sagas de Cine|Movie Sagas|映画サーガ|Sagas de Cinema|Sagas Cinéma|Saghe Cinema|Film-Sagas
+Todas las Sagas|All Sagas|すべてのサーガ|Todas as Sagas|Toutes les Sagas|Tutte le Saghe|Alle Sagas
+Orden cronológico|Chronological order|時系列順|Ordem cronológica|Ordre chronologique|Ordine cronologico|Chronologische Reihenfolge
+18+ (Aislado)|18+ (Isolated)|18+（隔離）|18+ (Isolado)|18+ (Isolé)|18+ (Isolato)|18+ (Isoliert)
+Anime top|Top Anime|人気アニメ|Top Anime|Top Anime|Top Anime|Top-Anime
+Corto|Short|ショート|Curta|Court-métrage|Corto|Kurzfilm
+4K UHD Cinema|4K UHD Cinema|4K UHD シネマ|Cinema 4K UHD|Cinéma 4K UHD|Cinema 4K UHD|4K UHD Kino
+Obsidian Cinema · Tema y color|Obsidian Cinema · Theme & color|Obsidian Cinema・テーマとカラー|Obsidian Cinema · Tema e cor|Obsidian Cinema · Thème et couleur|Obsidian Cinema · Tema e colore|Obsidian Cinema · Design & Farbe
+4K · Calidad · Audio · Precarga|4K · Quality · Audio · Preload|4K・画質・音声・先読み|4K · Qualidade · Áudio · Pré-carga|4K · Qualité · Audio · Préchargement|4K · Qualità · Audio · Precarica|4K · Qualität · Audio · Vorladen
+Hardsubs · 12 idiomas · Vista previa|Hardsubs · 12 languages · Preview|ハードサブ・12言語・プレビュー|Hardsubs · 12 idiomas · Prévia|Hardsubs · 12 langues · Aperçu|Hardsub · 12 lingue · Anteprima|Hardsubs · 12 Sprachen · Vorschau
+Ligero · Anti-lag activo|Lite · Anti-lag active|軽量・アンチラグ有効|Leve · Anti-lag ativo|Léger · Anti-lag actif|Leggero · Anti-lag attivo|Leicht · Anti-Lag aktiv
+60 FPS · Anti-lag y caché|60 FPS · Anti-lag & cache|60 FPS・アンチラグとキャッシュ|60 FPS · Anti-lag e cache|60 FPS · Anti-lag et cache|60 FPS · Anti-lag e cache|60 FPS · Anti-Lag & Cache
+Fuentes integradas · Privacidad|Built-in sources · Privacy|内蔵ソース・プライバシー|Fontes integradas · Privacidade|Sources intégrées · Confidentialité|Fonti integrate · Privacy|Integrierte Quellen · Datenschutz
+Idioma · Sonidos · Mando|Language · Sounds · Remote|言語・サウンド・リモコン|Idioma · Sons · Controle|Langue · Sons · Télécommande|Lingua · Suoni · Telecomando|Sprache · Töne · Fernbedienung
+AniList · MyAnimeList · Historial|AniList · MyAnimeList · History|AniList・MyAnimeList・履歴|AniList · MyAnimeList · Histórico|AniList · MyAnimeList · Historique|AniList · MyAnimeList · Cronologia|AniList · MyAnimeList · Verlauf
+Español (España)|Spanish (Spain)|スペイン語（スペイン）|Espanhol (Espanha)|Espagnol (Espagne)|Spagnolo (Spagna)|Spanisch (Spanien)
+Caché|Cache|キャッシュ|Cache|Cache|Cache|Cache
+Error DNS|DNS Error|DNSエラー|Erro de DNS|Erreur DNS|Errore DNS|DNS-Fehler
+Español Latino (Dub)|Latin Spanish (Dub)|スペイン語・中南米（吹替）|Espanhol Latino (Dub)|Espagnol latino (Doublage)|Spagnolo latino (Dub)|Spanisch Lateinamerika (Dub)
+Español Castellano (Dub)|Castilian Spanish (Dub)|スペイン語・スペイン（吹替）|Espanhol Castelhano (Dub)|Espagnol castillan (Doublage)|Spagnolo castigliano (Dub)|Spanisch Spanien (Dub)
+Português (Brasil) (Dub)|Portuguese (Brazil) (Dub)|ポルトガル語・ブラジル（吹替）|Português (Brasil) (Dub)|Portugais (Brésil) (Doublage)|Portoghese (Brasile) (Dub)|Portugiesisch (Brasilien) (Dub)
+Hindi (Dub)|Hindi (Dub)|ヒンディー語（吹替）|Hindi (Dub)|Hindi (Doublage)|Hindi (Dub)|Hindi (Dub)
+La fuente tardó demasiado en responder. Si tu ISP bloquea las fuentes, activa DNS Anti-bloqueo o pulsa Reintentar.|The source took too long to respond. If your ISP blocks sources, turn on Anti-block DNS or press Retry.|ソースの応答がタイムアウトしました。ISPによる制限がある場合はブロック回避DNSを有効にするか再試行してください。|A fonte demorou muito para responder. Se sua operadora bloqueia fontes, ative o DNS Anti-bloqueio ou pressione Tentar novamente.|La source a mis trop de temps à répondre. Si votre FAI bloque les sources, activez le DNS Anti-blocage ou appuyez sur Réessayer.|La fonte ha impiegato troppo tempo a rispondere. Se il tuo ISP blocca le fonti, attiva DNS Anti-blocco o premi Riprova.|Die Quelle hat zu lange gebraucht. Falls dein Anbieter blockiert, aktiviere Anti-Block-DNS oder wähle Erneut versuchen.
+Demasiadas solicitudes en este momento. Espera unos segundos y pulsa Reintentar.|Too many requests right now. Wait a few seconds and press Retry.|リクエストが集中しています。数秒待ってから再試行してください。|Muitas solicitações no momento. Aguarde alguns segundos e pressione Tentar novamente.|Trop de requêtes en ce moment. Patientez quelques secondes et appuyez sur Réessayer.|Troppe richieste in questo momento. Attendi qualche secondo e premi Riprova.|Zu viele Anfragen gerade. Warte kurz und versuche es erneut.
+La conexión con el servidor falló. Si tu ISP bloquea las fuentes, activa DNS Anti-bloqueo y reintenta.|Connection to the server failed. If your ISP blocks sources, turn on Anti-block DNS and retry.|サーバーへの接続に失敗しました。ISPがブロックしている場合はブロック回避DNSを有効にして再試行してください。|Falha na conexão com o servidor. Se sua operadora bloqueia fontes, ative o DNS Anti-bloqueio e tente novamente.|Échec de la connexion au serveur. Si votre FAI bloque les sources, activez le DNS Anti-blocage et réessayez.|Connessione al server non riuscita. Se il tuo ISP blocca le fonti, attiva DNS Anti-blocco e riprova.|Verbindung zum Server fehlgeschlagen. Falls dein Anbieter blockiert, aktiviere Anti-Block-DNS und versuche es erneut.
+Reuniendo tus historias…|Gathering your stories…|あなたの作品を集めています…|Reunindo suas histórias…|Récupération de vos titres…|Raccolta dei tuoi titoli…|Deine Titel werden gesammelt…
+Tu biblioteca está lista|Your library is ready|ライブラリの準備ができました|Sua biblioteca está pronta|Votre bibliothèque est prête|La tua libreria è pronta|Deine Bibliothek ist bereit
+Ver mi biblioteca|View my library|ライブラリを見る|Ver minha biblioteca|Voir ma bibliothèque|Vedi la mia libreria|Meine Bibliothek ansehen
+Explorar · buscar|Browse · search|ブラウズ・検索|Explorar · buscar|Explorer · rechercher|Esplora · cerca|Durchsuchen · Suchen
+Seleccionar · controles del vídeo|Select · video controls|決定・動画コントロール|Selecionar · controles do vídeo|Sélectionner · contrôles vidéo|Seleziona · controlli video|Auswählen · Videosteuerung
+Con controles abiertos: buscar en el vídeo|With controls open: seek video|コントロール表示中：シーク|Com controles abertos: avançar/voltar|Contrôles ouverts : avancer/reculer|Con controlli aperti: scorri il video|Bei offenen Steuerelementen: spulen
+Cerrar · volver|Close · back|閉じる・戻る|Fechar · voltar|Fermer · retour|Chiudi · indietro|Schließen · Zurück
+Orden cronológico · 13 películas|Chronological order · 13 movies|時系列順・全13作|Ordem cronológica · 13 filmes|Ordre chronologique · 13 films|Ordine cronologico · 13 film|Chronologische Reihenfolge · 13 Filme
+Dark Knight · Arkham · Gotham · 10 películas|Dark Knight · Arkham · Gotham · 10 movies|ダークナイト・アーカム・ゴッサム・全10作|Dark Knight · Arkham · Gotham · 10 filmes|Dark Knight · Arkham · Gotham · 10 films|Dark Knight · Arkham · Gotham · 10 film|Dark Knight · Arkham · Gotham · 10 Filme
+Trilogía Tony Stark · 3 películas|Tony Stark Trilogy · 3 movies|トニー・スターク三部作・全3作|Trilogia Tony Stark · 3 filmes|Trilogie Tony Stark · 3 films|Trilogia Tony Stark · 3 film|Tony-Stark-Trilogie · 3 Filme
+Serie original + Guerra Sangrienta · 5 entregas|Original series + Blood War · 5 entries|旧作＋千年血戦篇・全5作|Série original + Guerra Sangrenta · 5 títulos|Série originale + Guerre Sanglante · 5 opus|Serie originale + Guerra Sanguinaria · 5 titoli|Originalserie + Blood War · 5 Teile
+Raimi · Amazing · MCU · Spider-Verse · 10 películas|Raimi · Amazing · MCU · Spider-Verse · 10 movies|ライミ・アメイジング・MCU・スパイダーバース・全10作|Raimi · Amazing · MCU · Aranhaverso · 10 filmes|Raimi · Amazing · MCU · Spider-Verse · 10 films|Raimi · Amazing · MCU · Spider-Verse · 10 film|Raimi · Amazing · MCU · Spider-Verse · 10 Filme
+Liga de la Justicia · Superman · 8 películas|Justice League · Superman · 8 movies|ジャスティス・リーグ・スーパーマン・全8作|Liga da Justiça · Superman · 8 filmes|Justice League · Superman · 8 films|Justice League · Superman · 8 film|Justice League · Superman · 8 Filme
+Orden cronológico galáctico · 8 títulos|Galactic chronological order · 8 titles|銀河時系列順・全8作|Ordem cronológica galáctica · 8 títulos|Ordre chronologique galactique · 8 titres|Ordine cronologico galattico · 8 titoli|Galaktische Chronologie · 8 Titel
+Línea temporal completa · 7 arcos|Complete timeline · 7 arcs|完全時系列・全7章|Linha do tempo completa · 7 arcos|Chronologie complète · 7 arcs|Cronologia completa · 7 archi|Komplette Zeitlinie · 7 Arcs
+Kimetsu no Yaiba · 5 arcos|Kimetsu no Yaiba · 5 arcs|鬼滅の刃・全5章|Kimetsu no Yaiba · 5 arcos|Kimetsu no Yaiba · 5 arcs|Kimetsu no Yaiba · 5 archi|Kimetsu no Yaiba · 5 Arcs
+Orden cronológico · 3 entregas|Chronological order · 3 entries|時系列順・全3作|Ordem cronológica · 3 títulos|Ordre chronologique · 3 opus|Ordine cronologico · 3 titoli|Chronologische Reihenfolge · 3 Teile
+DB · Z · Super · Broly · 4 entregas|DB · Z · Super · Broly · 4 entries|DB・Z・超・ブロリー・全4作|DB · Z · Super · Broly · 4 títulos|DB · Z · Super · Broly · 4 opus|DB · Z · Super · Broly · 4 titoli|DB · Z · Super · Broly · 4 Teile
+Naruto + Shippuden · 2 series|Naruto + Shippuden · 2 series|ナルト＋疾風伝・全2作|Naruto + Shippuden · 2 séries|Naruto + Shippuden · 2 séries|Naruto + Shippuden · 2 serie|Naruto + Shippuden · 2 Serien
+Temporadas 1 a 7 · 7 entregas|Seasons 1 to 7 · 7 entries|第1〜7期・全7作|Temporadas 1 a 7 · 7 títulos|Saisons 1 à 7 · 7 opus|Stagioni 1–7 · 7 titoli|Staffeln 1 bis 7 · 7 Teile
+Capítulos 1 a 4 · 4 películas|Chapters 1 to 4 · 4 movies|第1〜4章・全4作|Capítulos 1 a 4 · 4 filmes|Chapitres 1 à 4 · 4 films|Capitoli 1–4 · 4 film|Kapitel 1 bis 4 · 4 Filme
+Familia y velocidad · 10 películas|Family & speed · 10 movies|ファミリー＆スピード・全10作|Família e velocidade · 10 filmes|Famille et vitesse · 10 films|Famiglia e velocità · 10 film|Familie & Geschwindigkeit · 10 Filme
+Ethan Hunt · 7 películas|Ethan Hunt · 7 movies|イーサン・ハント・全7作|Ethan Hunt · 7 filmes|Ethan Hunt · 7 films|Ethan Hunt · 7 film|Ethan Hunt · 7 Filme
+Isla Nublar · 6 películas|Isla Nublar · 6 movies|イスラ・ヌブラル・全6作|Ilha Nublar · 6 filmes|Isla Nublar · 6 films|Isla Nublar · 6 film|Isla Nublar · 6 Filme
+Jack Sparrow · 5 películas|Jack Sparrow · 5 movies|ジャック・スパロウ・全5作|Jack Sparrow · 5 filmes|Jack Sparrow · 5 films|Jack Sparrow · 5 film|Jack Sparrow · 5 Filme
+Clásicos esenciales · 10 películas|Essential classics · 10 movies|必見の名作・全10作|Clássicos essenciais · 10 filmes|Classiques essentiels · 10 films|Classici essenziali · 10 film|Zeitlose Klassiker · 10 Filme
+Tierra Media cronológica · 6 películas|Chronological Middle-earth · 6 movies|中つ国時系列順・全6作|Terra-média cronológica · 6 filmes|Terre du Milieu chronologique · 6 films|Terra di Mezzo cronologica · 6 film|Mittelerde chronologisch · 6 Filme
+Hogwarts completo · 8 películas|Complete Hogwarts · 8 movies|ホグワーツ全作・全8作|Hogwarts completo · 8 filmes|Poudlard complet · 8 films|Hogwarts completo · 8 film|Komplettes Hogwarts · 8 Filme
+Colección esencial · 7 películas|Essential collection · 7 movies|名作コレクション・全7作|Coleção essencial · 7 filmes|Collection essentielle · 7 films|Collezione essenziale · 7 film|Essenzielle Sammlung · 7 Filme
+El Universo Cinematográfico de Marvel en orden cronológico de la historia, desde Capitán América hasta Endgame y No Way Home.|The Marvel Cinematic Universe in chronological story order, from Captain America to Endgame and No Way Home.|キャプテン・アメリカからエンドゲーム、ノー・ウェイ・ホームまでMCUを物語の時系列順で網羅。|O Universo Cinematográfico da Marvel em ordem cronológica da história, de Capitão América a Ultimato e Sem Volta para Casa.|L’Univers Cinématographique Marvel dans l’ordre chronologique, de Captain America à Endgame et No Way Home.|Il Marvel Cinematic Universe in ordine cronologico, da Captain America a Endgame e No Way Home.|Das Marvel Cinematic Universe in chronologischer Reihenfolge, von Captain America bis Endgame und No Way Home.
+La colección definitiva del Caballero Oscuro: la trilogía Dark Knight, The Batman, Joker, Assault on Arkham, Under the Red Hood y los clásicos de Gotham.|The definitive Dark Knight collection: the Dark Knight trilogy, The Batman, Joker, Assault on Arkham, Under the Red Hood, and Gotham classics.|ダークナイト三部作、ザ・バットマン、ジョーカーなど闇の騎士の決定版コレクション。|A coleção definitiva do Cavaleiro das Trevas: trilogia Dark Knight, The Batman, Coringa, Assault on Arkham, Under the Red Hood e clássicos de Gotham.|La collection ultime du Chevalier Noir : la trilogie Dark Knight, The Batman, Joker, Assault on Arkham, Under the Red Hood et les classiques de Gotham.|La collezione definitiva del Cavaliere Oscuro: trilogia Dark Knight, The Batman, Joker, Assault on Arkham, Under the Red Hood e i classici di Gotham.|Die ultimative Dark-Knight-Sammlung: Dark-Knight-Trilogie, The Batman, Joker, Assault on Arkham, Under the Red Hood und Gotham-Klassiker.
+La trilogía completa de Tony Stark desde la cueva en Afganistán hasta Extremis y el legado de Iron Man.|The complete Tony Stark trilogy from the cave in Afghanistan to Extremis and the Iron Man legacy.|アフガニスタンの洞窟からエクストリミス、アイアンマンの遺産まで描くトニー・スターク三部作。|A trilogia completa de Tony Stark, da caverna no Afeganistão até Extremis e o legado do Homem de Ferro.|La trilogie complète de Tony Stark, de la grotte en Afghanistan jusqu’à Extremis et l’héritage d’Iron Man.|La trilogia completa di Tony Stark dalla grotta in Afghanistan fino a Extremis e all’eredità di Iron Man.|Die komplette Tony-Stark-Trilogie von der Höhle in Afghanistan bis Extremis und dem Vermächtnis von Iron Man.
+El recorrido completo de Ichigo Kurosaki en orden cronológico: la serie clásica y las cuatro partes de Thousand-Year Blood War.|Ichigo Kurosaki’s complete journey in chronological order: the classic series and all four parts of Thousand-Year Blood War.|黒崎一護の物語を時系列順で完全網羅：旧作シリーズと千年血戦篇の全4クール。|A jornada completa de Ichigo Kurosaki em ordem cronológica: a série clássica e as quatro partes de Thousand-Year Blood War.|Le parcours complet d’Ichigo Kurosaki dans l’ordre chronologique : la série classique et les quatre parties de Thousand-Year Blood War.|Il percorso completo di Ichigo Kurosaki in ordine cronologico: la serie classica e le quattro parti di Thousand-Year Blood War.|Ichigo Kurosakis komplette Reise in chronologischer Reihenfolge: die klassische Serie und alle vier Teile von Thousand-Year Blood War.
+Todas las eras del trepamuros en orden: la trilogía de Sam Raimi, The Amazing Spider-Man, la trilogía del MCU y el Spider-Verse.|Every era of the web-slinger in order: Sam Raimi’s trilogy, The Amazing Spider-Man, the MCU trilogy, and the Spider-Verse.|サム・ライミ版、アメイジング、MCU版、スパイダーバースまで全時代を順番に網羅。|Todas as eras do herói em ordem: a trilogia de Sam Raimi, O Espetacular Homem-Aranha, a trilogia do MCU e o Aranhaverso.|Toutes les ères du tisseur dans l’ordre : la trilogie Sam Raimi, The Amazing Spider-Man, la trilogie MCU et le Spider-Verse.|Tutte le ere dell’arrampicamuri in ordine: la trilogia di Sam Raimi, The Amazing Spider-Man, la trilogia MCU e lo Spider-Verse.|Alle Ären von Spider-Man in Reihenfolge: Sam Raimis Trilogie, The Amazing Spider-Man, die MCU-Trilogie und das Spider-Verse.
+El arco cinematográfico de DC: Man of Steel, Batman v Superman, el corte de Zack Snyder y la era Gotham.|The DC cinematic arc: Man of Steel, Batman v Superman, Zack Snyder’s Cut, and the Gotham era.|マン・オブ・スティール、バットマン vs スーパーマン、スナイダーカットとゴッサム時代を描くDC映画サーガ。|O arco cinematográfico da DC: O Homem de Aço, Batman vs Superman, o corte de Zack Snyder e a era Gotham.|L’arc cinématographique DC : Man of Steel, Batman v Superman, le Snyder Cut et l’ère Gotham.|L’arco cinematografico DC: L’Uomo d’Acciaio, Batman v Superman, la Snyder Cut e l’era Gotham.|Der DC-Filmbogen: Man of Steel, Batman v Superman, der Zack-Snyder-Cut und die Gotham-Ära.
+La galaxia muy, muy lejana en orden cronológico de la historia: precuelas, Rogue One, trilogía original y The Mandalorian.|A galaxy far, far away in chronological story order: prequels, Rogue One, the original trilogy, and The Mandalorian.|プリクエル、ローグ・ワン、旧三部作、マンダロリアンまで遠い銀河の物語を時系列順で。|A galáxia muito, muito distante em ordem cronológica: prelúdios, Rogue One, trilogia original e The Mandalorian.|La galaxie très lointaine dans l’ordre chronologique : prélogie, Rogue One, trilogie originale et The Mandalorian.|La galassia lontana lontana in ordine cronologico: prequel, Rogue One, trilogia originale e The Mandalorian.|Die weit entfernte Galaxis in chronologischer Reihenfolge: Prequels, Rogue One, Originaltrilogie und The Mandalorian.
+Shingeki no Kyojin en orden exacto de visualización desde la caída de Shiganshina hasta los capítulos finales.|Attack on Titan in exact watch order from the fall of Shiganshina to the final chapters.|シガンシナ陥落から完結編まで、『進撃の巨人』を正確な視聴順で。|Shingeki no Kyojin na ordem exata, da queda de Shiganshina até os capítulos finais.|L’Attaque des Titans dans l’ordre exact, de la chute de Shiganshina aux chapitres finaux.|L’Attacco dei Giganti nell’ordine esatto, dalla caduta di Shiganshina ai capitoli finali.|Attack on Titan in exakter Reihenfolge, vom Fall Shiganshinas bis zu den letzten Kapiteln.
+El viaje completo de Tanjiro Kamado: desde la Selección Final y el Tren Infinito hasta el Entrenamiento de los Pilares.|Tanjiro Kamado’s complete journey: from Final Selection and Mugen Train to Hashira Training.|最終選別、無限列車編から柱稽古編まで竈門炭治郎の旅路を完全網羅。|A jornada completa de Tanjiro Kamado: da Seleção Final e Trem Infinito ao Treinamento dos Hashiras.|Le voyage complet de Tanjiro Kamado : de la Sélection Finale et le Train de l’Infini à l’Entraînement des Piliers.|Il viaggio completo di Tanjiro Kamado: dalla Selezione Finale e il Treno Mugen all’Allenamento dei Pilastri.|Tanjiro Kamados gesamte Reise: von der Finalen Auslese und Mugen Train bis zum Hashira-Training.
+La historia de hechicería desde la precuela Jujutsu Kaisen 0 y la temporada 1 hasta el Incidente de Shibuya.|The sorcery saga from the Jujutsu Kaisen 0 prequel and Season 1 through the Shibuya Incident.|前日譚『呪術廻戦 0』と第1期から渋谷事変まで描く呪術の物語。|A história de feitiçaria, do prelúdio Jujutsu Kaisen 0 e temporada 1 até o Incidente de Shibuya.|L’histoire de l’exorcisme, du préquel Jujutsu Kaisen 0 et la saison 1 jusqu’au Drame de Shibuya.|La storia della stregoneria, dal prequel Jujutsu Kaisen 0 e stagione 1 fino all’Incidente di Shibuya.|Die Geschichte der Flüche, vom Prequel Jujutsu Kaisen 0 und Staffel 1 bis zum Shibuya-Vorfall.
+Stats HUD|Stats HUD|統計HUD|HUD de estatísticas|HUD des statistiques|HUD statistiche|Statistik-HUD
+El camino completo de Goku desde la búsqueda original de las Bolas de Dragón hasta Dragon Ball Super y Broly.|Goku's complete journey, from the original Dragon Ball hunt to Dragon Ball Super and Broly.|最初のドラゴンボール探しから『ドラゴンボール超』と『ブロリー』まで、悟空の歩みのすべて。|A jornada completa de Goku, da busca original pelas Esferas do Dragão até Dragon Ball Super e Broly.|Le parcours complet de Goku, de la quête originelle des Dragon Balls jusqu'à Dragon Ball Super et Broly.|Il percorso completo di Goku, dalla ricerca originale delle Sfere del Drago fino a Dragon Ball Super e Broly.|Gokus kompletter Weg von der ursprünglichen Suche nach den Dragon Balls bis zu Dragon Ball Super und Broly.
+La historia completa de Naruto Uzumaki desde la Academia Ninja hasta la Cuarta Gran Guerra Ninja.|The complete story of Naruto Uzumaki, from the Ninja Academy to the Fourth Great Ninja War.|忍者アカデミーから第四次忍界大戦まで、うずまきナルトの物語のすべて。|A história completa de Naruto Uzumaki, da Academia Ninja à Quarta Grande Guerra Ninja.|L'histoire complète de Naruto Uzumaki, de l'Académie des ninjas à la Quatrième Grande Guerre ninja.|La storia completa di Naruto Uzumaki, dall'Accademia Ninja alla Quarta Grande Guerra Ninja.|Die komplette Geschichte von Naruto Uzumaki, von der Ninja-Akademie bis zum Vierten Großen Ninjakrieg.
+El ascenso de Izuku Midoriya en la Academia U.A. ordenado temporada por temporada hasta la guerra final.|Izuku Midoriya's rise at U.A. High, season by season, up to the final war.|雄英高校での緑谷出久の成長を、最終決戦までシーズン順に。|A ascensão de Izuku Midoriya na Academia U.A., temporada por temporada, até a guerra final.|L'ascension d'Izuku Midoriya au lycée Yuei, saison par saison, jusqu'à la guerre finale.|L'ascesa di Izuku Midoriya alla U.A., stagione per stagione, fino alla guerra finale.|Izuku Midoriyas Aufstieg an der U.A., Staffel für Staffel bis zum finalen Krieg.
+La tetralogía de acción implacable de Baba Yaga contra la Alta Mesa en orden exacto.|Baba Yaga's relentless four-film war against the High Table, in exact order.|主席連合に挑むバーバ・ヤーガの容赦ないアクション四部作を正しい順番で。|A implacável tetralogia de ação de Baba Yaga contra a Alta Cúpula, na ordem exata.|La tétralogie d'action implacable de Baba Yaga contre la Grande Table, dans l'ordre exact.|L'implacabile tetralogia d'azione di Baba Yaga contro la Gran Tavola, nell'ordine esatto.|Baba Yagas gnadenlose Action-Tetralogie gegen die Hohe Kammer in exakter Reihenfolge.
+La saga completa de Dominic Toretto y Brian O'Conner en orden cronológico, incluyendo Tokyo Drift en su punto real.|The complete Dominic Toretto and Brian O'Conner saga in chronological order, with Tokyo Drift in its true place.|ドミニク・トレットとブライアン・オコナーのサーガを時系列順に。『TOKYO DRIFT』も本来の位置に。|A saga completa de Dominic Toretto e Brian O'Conner em ordem cronológica, com Desafio em Tóquio no lugar certo.|La saga complète de Dominic Toretto et Brian O'Conner dans l'ordre chronologique, avec Tokyo Drift à sa vraie place.|La saga completa di Dominic Toretto e Brian O'Conner in ordine cronologico, con Tokyo Drift al posto giusto.|Die komplette Saga von Dominic Toretto und Brian O'Conner in chronologischer Reihenfolge, mit Tokyo Drift an der richtigen Stelle.
+Todas las misiones de Ethan Hunt y la FMI en orden de estreno, hasta Sentencia Mortal.|Every Ethan Hunt and IMF mission in release order, up to Dead Reckoning.|イーサン・ハントとIMFの全ミッションを公開順に。『デッドレコニング』まで。|Todas as missões de Ethan Hunt e da IMF em ordem de lançamento, até Acerto de Contas.|Toutes les missions d'Ethan Hunt et de l'IMF par ordre de sortie, jusqu'à Dead Reckoning.|Tutte le missioni di Ethan Hunt e dell'IMF in ordine di uscita, fino a Dead Reckoning.|Alle Missionen von Ethan Hunt und der IMF in Erscheinungsreihenfolge, bis Dead Reckoning.
+Desde el parque original de Steven Spielberg hasta la trilogía de Jurassic World en orden cronológico.|From Steven Spielberg's original park to the Jurassic World trilogy, in chronological order.|スティーヴン・スピルバーグのオリジナルから『ジュラシック・ワールド』三部作まで時系列順に。|Do parque original de Steven Spielberg à trilogia Jurassic World, em ordem cronológica.|Du parc original de Steven Spielberg à la trilogie Jurassic World, dans l'ordre chronologique.|Dal parco originale di Steven Spielberg alla trilogia di Jurassic World, in ordine cronologico.|Von Steven Spielbergs Original-Park bis zur Jurassic-World-Trilogie in chronologischer Reihenfolge.
+Las cinco travesías del capitán Jack Sparrow a bordo de la Perla Negra.|Captain Jack Sparrow's five voyages aboard the Black Pearl.|ブラックパール号に乗るジャック・スパロウ船長の5つの航海。|As cinco viagens do capitão Jack Sparrow a bordo do Pérola Negra.|Les cinq voyages du capitaine Jack Sparrow à bord du Black Pearl.|I cinque viaggi del capitano Jack Sparrow a bordo della Perla Nera.|Die fünf Reisen von Captain Jack Sparrow an Bord der Black Pearl.
+Las obras maestras imprescindibles de Pixar y Disney Animation en orden de estreno, de Toy Story a Inside Out 2.|The essential Pixar and Disney Animation masterpieces in release order, from Toy Story to Inside Out 2.|『トイ・ストーリー』から『インサイド・ヘッド2』まで、ピクサーとディズニー・アニメーションの必見作を公開順に。|As obras-primas essenciais da Pixar e da Disney Animation em ordem de lançamento, de Toy Story a Divertida Mente 2.|Les chefs-d'œuvre incontournables de Pixar et Disney Animation par ordre de sortie, de Toy Story à Vice-Versa 2.|I capolavori imperdibili di Pixar e Disney Animation in ordine di uscita, da Toy Story a Inside Out 2.|Die wichtigsten Meisterwerke von Pixar und Disney Animation in Erscheinungsreihenfolge, von Toy Story bis Alles steht Kopf 2.
+El viaje completo por la Tierra Media: la trilogía de El Hobbit seguida por El Señor de los Anillos.|The complete journey through Middle-earth: The Hobbit trilogy followed by The Lord of the Rings.|中つ国をめぐる旅のすべて：『ホビット』三部作に続いて『ロード・オブ・ザ・リング』。|A jornada completa pela Terra-média: a trilogia O Hobbit seguida de O Senhor dos Anéis.|Le voyage complet en Terre du Milieu : la trilogie Le Hobbit suivie du Seigneur des Anneaux.|Il viaggio completo nella Terra di Mezzo: la trilogia de Lo Hobbit seguita da Il Signore degli Anelli.|Die komplette Reise durch Mittelerde: die Hobbit-Trilogie, gefolgt von Der Herr der Ringe.
+Los ocho capítulos completos en Hogwarts, desde la Piedra Filosofal hasta la Batalla de Hogwarts.|All eight chapters at Hogwarts, from the Philosopher's Stone to the Battle of Hogwarts.|『賢者の石』からホグワーツの戦いまで、ホグワーツの全8章。|Os oito capítulos completos em Hogwarts, da Pedra Filosofal à Batalha de Hogwarts.|Les huit chapitres complets à Poudlard, de la pierre philosophale à la bataille de Poudlard.|Gli otto capitoli completi a Hogwarts, dalla Pietra Filosofale alla Battaglia di Hogwarts.|Alle acht Kapitel in Hogwarts, vom Stein der Weisen bis zur Schlacht von Hogwarts.
+El catálogo imprescindible de Hayao Miyazaki y Studio Ghibli: Totoro, Mononoke, El viaje de Chihiro, Howl y más.|The essential Hayao Miyazaki and Studio Ghibli catalogue: Totoro, Mononoke, Spirited Away, Howl and more.|宮﨑駿とスタジオジブリの必見作：『トトロ』『もののけ姫』『千と千尋の神隠し』『ハウル』ほか。|O catálogo essencial de Hayao Miyazaki e do Studio Ghibli: Totoro, Mononoke, A Viagem de Chihiro, Howl e mais.|Le catalogue incontournable de Hayao Miyazaki et du Studio Ghibli : Totoro, Mononoké, Le Voyage de Chihiro, Le Château ambulant et plus.|Il catalogo imperdibile di Hayao Miyazaki e dello Studio Ghibli: Totoro, Mononoke, La città incantata, Il castello errante di Howl e altro.|Der unverzichtbare Katalog von Hayao Miyazaki und Studio Ghibli: Totoro, Mononoke, Chihiros Reise ins Zauberland, Das wandelnde Schloss und mehr.
+La batalla definitiva de la Guerra de Sangre de los Mil Años entre los Segadores de Almas y los Quincy.|The final battle of the Thousand-Year Blood War between the Soul Reapers and the Quincy as the Three Worlds collide.|三界が衝突する中、死神と滅却師による千年血戦の最終決戦。|A batalha final da Guerra Sangrenta dos Mil Anos entre os Shinigamis e os Quincy, enquanto os Três Mundos colidem.|L'ultime bataille de la Guerre sanglante de mille ans entre les Shinigami et les Quincy, tandis que les Trois Mondes s'entrechoquent.|La battaglia finale della Guerra dei Mille Anni tra Shinigami e Quincy, mentre i Tre Mondi si scontrano.|Die finale Schlacht des Tausendjährigen Blutkriegs zwischen Shinigami und Quincy, während die Drei Welten kollidieren.
+En su segundo año combatiendo el crimen, Batman descubre la corrupción en Gotham mientras persigue a un asesino en serie conocido como Enigma.|In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while hunting a sadistic serial killer known as the Riddler.|犯罪と戦い始めて2年目、バットマンはリドラーと呼ばれる連続殺人犯を追う中で、自らの家族にもつながるゴッサムの腐敗を暴いていく。|Em seu segundo ano combatendo o crime, Batman descobre a corrupção em Gotham ligada à própria família enquanto caça um serial killer sádico conhecido como Charada.|Pour sa deuxième année de lutte contre le crime, Batman met au jour une corruption à Gotham liée à sa propre famille en traquant un tueur en série sadique, l'Homme-Mystère.|Al suo secondo anno di lotta al crimine, Batman scopre una corruzione a Gotham legata alla sua famiglia mentre dà la caccia a un sadico serial killer noto come l'Enigmista.|In seinem zweiten Jahr als Verbrechensbekämpfer deckt Batman Korruption in Gotham auf, die mit seiner eigenen Familie zusammenhängt, während er einen sadistischen Serienmörder namens Riddler jagt.
+Salida de vídeo|Video output|映像出力|Saída de vídeo|Sortie vidéo|Uscita video|Videoausgang
+Compatibilidad (proyector)|Compatibility (projector)|互換モード（プロジェクター）|Compatibilidade (projetor)|Compatibilité (projecteur)|Compatibilità (proiettore)|Kompatibel (Projektor)
+Directa (HDR)|Direct (HDR)|ダイレクト（HDR）|Direta (HDR)|Directe (HDR)|Diretta (HDR)|Direkt (HDR)
+No llegaba imagen: se activó la salida compatible.|No picture was coming through, so compatible output was turned on.|映像が出なかったため、互換出力に切り替えました。|Não havia imagem: a saída compatível foi ativada.|Aucune image : la sortie compatible a été activée.|Nessuna immagine: è stata attivata l'uscita compatibile.|Kein Bild: Die kompatible Ausgabe wurde aktiviert.

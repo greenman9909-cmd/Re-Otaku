@@ -1,0 +1,70 @@
+Inicio|Home|ホーム|Início|Accueil|Home|Start
+Explorar|Browse|作品を探す|Explorar|Explorer|Esplora|Entdecken
+Novedades|New releases|新着|Novidades|Nouveautés|Novità|Neu
+Géneros|Genres|ジャンル|Gêneros|Genres|Generi|Genres
+Calendario|Schedule|配信予定|Calendário|Calendrier|Calendario|Kalender
+Perfil|Profile|プロフィール|Perfil|Profil|Profilo|Profil
+Ajustes|Settings|設定|Configurações|Paramètres|Impostazioni|Einstellungen
+Biblioteca|Library|ライブラリ|Biblioteca|Bibliothèque|Libreria|Mediathek
+Mis listas|My lists|マイリスト|Minhas listas|Mes listes|Le mie liste|Meine Listen
+Buscar|Search|検索|Buscar|Rechercher|Cerca|Suchen
+Buscar anime|Search anime|アニメを検索|Buscar anime|Rechercher un anime|Cerca anime|Anime suchen
+Encuentra tu próximo anime|Find your next anime|次に見るアニメを探そう|Encontre seu próximo anime|Trouvez votre prochain anime|Trova il tuo prossimo anime|Finde deinen nächsten Anime
+Películas|Movies|映画|Filmes|Films|Film|Filme
+Comunidad|Community|コミュニティ|Comunidade|Communauté|Community|Community
+Notificaciones|Notifications|通知|Notificações|Notifications|Notifiche|Benachrichtigungen
+Seguir viendo|Continue watching|続きを見る|Continuar assistindo|Reprendre la lecture|Continua a guardare|Weiterschauen
+Anime más visto|Most watched anime|人気のアニメ|Animes mais assistidos|Animes les plus regardés|Anime più visti|Meistgesehene Anime
+Últimos episodios|Latest episodes|最新エピソード|Últimos episódios|Derniers épisodes|Ultimi episodi|Neueste Folgen
+Estrenos de hoy|Today's releases|本日の配信|Estreias de hoje|Sorties du jour|Uscite di oggi|Heutige Neuerscheinungen
+Películas más vistas|Most watched movies|人気の映画|Filmes mais assistidos|Films les plus regardés|Film più visti|Meistgesehene Filme
+Explorar por género|Browse by genre|ジャンルで探す|Explorar por gênero|Explorer par genre|Esplora per genere|Nach Genre entdecken
+Elige un género|Choose a genre|ジャンルを選択|Escolha um gênero|Choisissez un genre|Scegli un genere|Wähle ein Genre
+Elige una tarjeta para explorar sus series y películas.|Choose a card to browse its series and films.|カードを選んでシリーズや映画を探す。|Escolha um cartão para ver séries e filmes.|Choisissez une carte pour découvrir ses séries et ses films.|Scegli una scheda per esplorare serie e film.|Wähle eine Karte, um Serien und Filme zu entdecken.
+De la comunidad|From the community|コミュニティから|Da comunidade|De la communauté|Dalla community|Aus der Community
+Ver todo|See all|すべて見る|Ver tudo|Tout voir|Vedi tutto|Alle ansehen
+Esta semana|This week|今週|Esta semana|Cette semaine|Questa settimana|Diese Woche
+Hoy|Today|今日|Hoje|Aujourd’hui|Oggi|Heute
+Reproducir|Play|再生|Reproduzir|Lire|Riproduci|Abspielen
+Pausar|Pause|一時停止|Pausar|Pause|Pausa|Pausieren
+Detalles|Details|詳細|Detalhes|Détails|Dettagli|Details
+Anterior|Previous|前へ|Anterior|Précédent|Precedente|Zurück
+Siguiente|Next|次へ|Próximo|Suivant|Avanti|Weiter
+Añadir a mi lista|Add to my list|マイリストに追加|Adicionar à minha lista|Ajouter à ma liste|Aggiungi alla mia lista|Zu meiner Liste hinzufügen
+Quitar de mi lista|Remove from my list|マイリストから削除|Remover da minha lista|Retirer de ma liste|Rimuovi dalla mia lista|Aus meiner Liste entfernen
+Invitado|Guest|ゲスト|Convidado|Invité|Ospite|Gast
+Iniciar sesión|Sign in|ログイン|Entrar|Se connecter|Accedi|Anmelden
+Crear cuenta|Create account|アカウント作成|Criar conta|Créer un compte|Crea un account|Konto erstellen
+Crea tu perfil|Create your profile|プロフィールを作成|Crie seu perfil|Créez votre profil|Crea il tuo profilo|Erstelle dein Profil
+Crea tu perfil de RE:OTAKU|Create your RE:OTAKU profile|RE:OTAKUのプロフィールを作成|Crie seu perfil no RE:OTAKU|Créez votre profil RE:OTAKU|Crea il tuo profilo RE:OTAKU|Erstelle dein RE:OTAKU-Profil
+Ahora no|Not now|後で|Agora não|Plus tard|Non ora|Nicht jetzt
+Nombre|Name|名前|Nome|Nom|Nome|Name
+Tu nombre|Your name|あなたの名前|Seu nome|Votre nom|Il tuo nome|Dein Name
+Perfil de invitado|Guest profile|ゲストプロフィール|Perfil de convidado|Profil invité|Profilo ospite|Gastprofil
+¿Cómo te llamamos?|What should we call you?|お名前は？|Como devemos chamar você?|Comment vous appeler ?|Come ti chiami?|Wie sollen wir dich nennen?
+Así te verán en los comentarios, las salas y Ver en grupo.|This is how you’ll appear in comments, rooms and group viewing.|コメントやルーム、同時視聴に表示されます。|Assim você aparecerá nos comentários, nas salas e nas sessões em grupo.|C’est ainsi que vous apparaissez dans les commentaires, les salons et les sessions en groupe.|Così apparirai nei commenti, nelle stanze e nelle visioni di gruppo.|So erscheinst du in Kommentaren, Räumen und beim gemeinsamen Ansehen.
+Personajes|Characters|キャラクター|Personagens|Personnages|Personaggi|Figuren
+Tu foto|Your photo|写真|Sua foto|Votre photo|La tua foto|Dein Foto
+Inicial|Initial|イニシャル|Inicial|Initiale|Iniziale|Initiale
+Idioma de la app|App language|アプリの言語|Idioma do app|Langue de l’application|Lingua dell’app|App-Sprache
+Empezar|Get started|はじめる|Começar|Commencer|Inizia|Los geht’s
+Continuar|Continue|続ける|Continuar|Continuer|Continua|Weiter
+Atrás|Back|戻る|Voltar|Retour|Indietro|Zurück
+Cerrar|Close|閉じる|Fechar|Fermer|Chiudi|Schließen
+Idiomas|Languages|言語|Idiomas|Langues|Lingue|Sprachen
+Subtítulos|Subtitles|字幕|Legendas|Sous-titres|Sottotitoli|Untertitel
+Audio y subtítulos|Audio and subtitles|音声と字幕|Áudio e legendas|Audio et sous-titres|Audio e sottotitoli|Audio und Untertitel
+Episodio|Episode|エピソード|Episódio|Épisode|Episodio|Folge
+episodios|episodes|話|episódios|épisodes|episodi|Folgen
+Episodios|Episodes|エピソード|Episódios|Épisodes|Episodi|Folgen
+Episodio anterior|Previous episode|前のエピソード|Episódio anterior|Épisode précédent|Episodio precedente|Vorherige Folge
+Episodio siguiente|Next episode|次のエピソード|Próximo episódio|Épisode suivant|Episodio successivo|Nächste Folge
+Cargando vídeo|Loading video|動画を読み込み中|Carregando vídeo|Chargement de la vidéo|Caricamento del video|Video wird geladen
+Preparando el episodio|Preparing the episode|エピソードを準備中|Preparando o episódio|Préparation de l’épisode|Preparazione dell’episodio|Folge wird vorbereitet
+No se pudo cargar el vídeo.|Couldn’t load the video.|動画を読み込めませんでした。|Não foi possível carregar o vídeo.|Impossible de charger la vidéo.|Impossibile caricare il video.|Video konnte nicht geladen werden.
+Reintentar|Try again|再試行|Tentar novamente|Réessayer|Riprova|Erneut versuchen
+Pantalla completa|Fullscreen|全画面|Tela cheia|Plein écran|Schermo intero|Vollbild
+Reproducción|Playback|再生設定|Reprodução|Lecture|Riproduzione|Wiedergabe
+Comentarios|Comments|コメント|Comentários|Commentaires|Commenti|Kommentare
+Comentarios del episodio|Episode comments|エピソードのコメント|Comentários do episódio|Commentaires de l’épisode|Commenti dell’episodio|Kommentare zur Folge
+Sinopsis|Synopsis|あらすじ|Sinopse|Synopsis|Trama|Handlung

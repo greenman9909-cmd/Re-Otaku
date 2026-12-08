@@ -1,0 +1,67 @@
+/* Community's neutral dark appearance, shared by the Android app chrome. */
+html.app-android[data-app-appearance="dark"] body {
+  --f: "Geist", ui-sans-serif, system-ui, sans-serif !important;
+  --sf: var(--f) !important;
+  font-family: var(--f) !important;
+  background: radial-gradient(ellipse 92% 320px at 48% 0, #191919, transparent 86%),
+    var(--app-canvas) !important;
+}
+html.app-android[data-app-appearance="dark"] body #app#app {
+  background: transparent !important;
+}
+html.app-android[data-app-appearance="dark"] body > #bh,
+html.app-android[data-app-appearance="dark"] body::before,
+html.app-android[data-app-appearance="dark"] body::after {
+  display: none !important;
+}
+html.app-android[data-app-appearance="dark"] body #tabbar.tabbar.nb102,
+html.app-android[data-app-appearance="dark"] body:has(#app > #hero) #tabbar.tabbar.nb102 {
+  background: var(--app-surface) !important;
+  border-color: var(--app-outline) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+html.app-android[data-app-appearance="dark"] body #tabbar.tabbar.nb102 .nb102-pill,
+html.app-android[data-app-appearance="dark"] body:has(#app > #hero) #tabbar.tabbar.nb102 .nb102-pill {
+  background: #292929 !important;
+  border-color: #464646 !important;
+}
+html.app-android[data-app-appearance="dark"] :is(#hero, .rp.rp-banner, .playback-card) {
+  --app-action: #efefef;
+  --app-action-ink: #0a0a0a;
+  --app-surface: #161616;
+  --app-surface-raised: #222222;
+}
+html.app-android[data-app-appearance="dark"] body #hero.h37 #hc .cta :is(#hAdd, a.ib.big.dark) {
+  background: #161616e8 !important;
+}
+html.app-android[data-app-appearance="dark"] body #app :is(.gpills a, .gchips a) {
+  background: var(--app-surface) !important;
+  border: 1px solid var(--app-outline) !important;
+  border-radius: 999px;
+  color: var(--app-secondary-ink) !important;
+  box-shadow: none !important;
+}
+html.app-android[data-app-appearance="dark"] body #app :is(.gpills a.on, .gchips a.on) {
+  background: var(--app-action) !important;
+  color: var(--app-action-ink) !important;
+}
+html.app-android[data-app-appearance="dark"] body #app :is(.ph, .sp-head, .st105-h) h1 {
+  font-family: var(--f) !important;
+  letter-spacing: -.045em;
+}
+html.app-android[data-app-appearance="dark"] body :is(.cmh-card, .s66-grp, .sbox, .playback-card, .rp-panel, .qmenu, .npop) {
+  border-color: var(--app-outline) !important;
+}
+html.app-android[data-app-appearance="dark"] body label:has([value="dark"]) .app-theme-preview {
+  background: linear-gradient(90deg, var(--app-canvas) 40%, var(--app-surface-raised) 40% 79%, var(--app-action) 79%);
+}
+
+/* Keep the full-bleed player and its controls on the same canvas. */
+html.app-android[data-app-appearance] body:has(#app #watch),
+html.app-android[data-app-appearance] body:has(#app #watch) #app {
+  background: var(--app-canvas) !important;
+}
+html.app-android[data-app-appearance] body:has(#app #watch) #tabbar.tabbar.nb102 {
+  background: var(--app-surface) !important;
+}

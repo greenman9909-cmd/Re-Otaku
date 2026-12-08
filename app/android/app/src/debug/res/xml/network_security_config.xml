@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DEBUG BUILDS ONLY: plain HTTP to the development PC as seen from the emulator (10.0.2.2), for testing Edge
+     Function code locally before it is deployed. Release builds have no such exception (HTTPS only). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.2.2</domain>
+    </domain-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">192.168.1.66</domain>
+    </domain-config>
+</network-security-config>

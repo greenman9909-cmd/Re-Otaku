@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">RE:OTAKU Native QA</string>
+    <style name="Theme.ReotakuNative" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B0C0F</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

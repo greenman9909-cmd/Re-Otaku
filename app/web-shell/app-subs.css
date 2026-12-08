@@ -1,0 +1,44 @@
+/* RE:OTAKU subtitles: one layout for every player shape. They sit on the picture, move above the controls when those
+   show, and the size option works everywhere. */
+html.app-android:not(.app-tv) body #app#app .rp { --sub-k: 1; --sub-px: 15.5px; }
+html.app-android:not(.app-tv) body #app#app .rp[data-sub="s"] { --sub-k: .84; } html.app-android:not(.app-tv) body #app#app .rp[data-sub="l"] { --sub-k: 1.22; } html.app-android:not(.app-tv) body #app#app .rp[data-sub="x"] { --sub-k: 1.48; }
+html.app-android:not(.app-tv) body #app#app .rp.fs { --sub-px: clamp(17px, 2.65vw, 34px); }
+@media (orientation: portrait) { html.app-android:not(.app-tv) body #app#app .rp.fs { --sub-px: 18px; } }
+html.app-android:not(.app-tv) body #app#app .rp .rp-subs { left: 5% !important; right: 5% !important; gap: 2px; opacity: 1 !important; transition: bottom .22s cubic-bezier(.3, .8, .3, 1) !important; }
+html.app-android:not(.app-tv) body #app#app .rp .rp-subs span { font-size: calc(var(--sub-px) * var(--sub-k)) !important; line-height: 1.32; max-width: 100%; text-wrap: balance; padding: .08em .48em; overflow-wrap: break-word; }
+html.app-android:not(.app-tv) body #app#app .rp[data-sty="shadow"] .rp-subs span { text-shadow: 0 0 2px #000, 0 0 4px rgb(0 0 0 / .95), 0 1px 5px rgb(0 0 0 / .95), 0 2px 14px rgb(0 0 0 / .6); }
+html.app-android:not(.app-tv) body #app#app .rp[data-sty="outline"] .rp-subs span { -webkit-text-stroke: .16em #000; paint-order: stroke fill; }
+html.app-android:not(.app-tv) body #app#app .rp .rp-subs.rp-subs-top { top: 6% !important; bottom: auto !important; translate: none !important; margin: 0 !important; justify-content: flex-start; }
+html.app-android:not(.app-tv) body #app#app .rp .rp-subs.rp-subs-top span { font-size: calc(var(--sub-px) * var(--sub-k) * .9) !important; }
+/* inline player: 231 px tall, so the lines shrink a little and take the space between the buttons and the bar */
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner:not(.fs):is(.ui, .upaused, .panel, .started:not(.playing)) .rp-subs:not(.rp-subs-top) { bottom: 70px !important; --sub-px: 13px; }
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner:not(.fs):is(.ui, .upaused, .started:not(.playing)) .rp-mid { translate: 0 -20px; }
+html.app-android:not(.app-tv) body #app#app .rp.rp-banner:not(.fs):is(.ui, .upaused, .started:not(.playing)) .rp-subs-top { top: 50px !important; }
+/* full screen: above the episode title */
+html.app-android:not(.app-tv) body #app#app .rp.fs:is(.ui, .upaused, .started:not(.playing)):not(.gl-locked) .rp-subs:not(.rp-subs-top) { bottom: calc(var(--rp-controls-bottom, 14px) + var(--rp-dock-height, 122px) + 2px) !important; --sub-px: clamp(15px, 2vw, 24px); }
+@media (orientation: landscape) { html.app-android:not(.app-tv) body #app#app .rp.fs:is(.ui, .upaused, .started:not(.playing)) .rp-mid { translate: 0 -34px; } }
+html.app-android:not(.app-tv) body #app#app .rp.fs:is(.ui, .upaused, .started:not(.playing)) .rp-subs-top { top: 18px !important; }
+@media (prefers-reduced-motion: reduce) { html.app-android body #app#app .rp .rp-subs { transition: none !important; } }
+
+html.app-android:not(.app-tv) body #app#app .rp .rp-panel[data-view="style"] .rp-seg {
+  position: relative;
+  inset: auto;
+  border-radius: 12px;
+}
+
+html.app-android:not(.app-tv) body #app#app .rp .rp-subprev span {
+  font-size: calc(15px * var(--sub-k));
+}
+html.app-android:not(.app-tv) body #app#app .rp .rp-subprev {
+  box-sizing: border-box;
+  height: 96px;
+  padding-block: 4px;
+  align-items: end;
+}
+html.app-android:not(.app-tv) body #app#app .rp[data-sp="1"] .rp-subprev {
+  align-items: center;
+}
+html.app-android:not(.app-tv) body #app#app .rp[data-sp="2"] .rp-subprev {
+  align-items: start;
+}
+

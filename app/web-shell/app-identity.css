@@ -1,0 +1,607 @@
+/* App-only identity: transparent navigation bar and the R mark. */
+
+/* Keep the same transparent navigation overlay on every phone route. */
+html.app-android:not(.app-tv) body #hdr.hdr,
+html.app-android:not(.app-tv) body #hdr.hdr.scrolled,
+html.app-android:not(.app-tv) body #hdr.hdr.stuck,
+html.app-android:not(.app-tv) body #hdr.hdr.solid {
+  background: transparent !important;
+  background-image: none !important;
+  background-color: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html.app-android:not(.app-tv) body #hdr.hdr::before {
+  content: none !important;
+}
+
+html.app-android:not(.app-tv) body #hdr.hdr::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 -42px;
+  pointer-events: none;
+  background: linear-gradient(rgba(0, 0, 0, .32), rgba(0, 0, 0, .17) 54%, transparent);
+}
+
+/* Open the episode directly and reveal the first decoded frame without a fade. */
+html.app-android:not(.app-tv) #watch .rpl { transition: none; }
+html.app-android:not(.app-tv) #watch .rpl .playback-progress::before { animation: none; }
+
+@media (max-width: 359px) {
+  html.app-android:not(.app-tv) body #tabbar.tabbar.nb102 {
+    left: 8px !important;
+    right: 8px !important;
+  }
+  html.app-android:not(.app-tv) body #tabbar.tabbar.nb102 > a > span {
+    font-size: 9px !important;
+    letter-spacing: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  html.app-android:not(.app-tv) body #tabbar.tabbar.nb102 {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    justify-content: space-between !important;
+    width: min(760px, calc(100% - 32px)) !important;
+    max-width: none !important;
+  }
+  html.app-android:not(.app-tv) body #tabbar.tabbar.nb102 > a.nb102-off:not([data-r="social"]) {
+    display: none !important;
+  }
+  html.app-android:not(.app-tv) body #tabbar.tabbar.nb102 > a[data-r] {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+  }
+  html.app-android:not(.app-tv) body #tabbar.tabbar.nb102 > .nb102-pill { position: absolute !important; }
+  html.app-android:not(.app-tv) body #tabbar.tabbar.nb102 > [data-r="social"] { order: 7 !important; }
+  html.app-android:not(.app-tv) body #tabbar.tabbar.nb102 > [data-r="me68"] {
+    display: flex !important;
+    order: 8 !important;
+  }
+}
+
+/* The captured ✦ mark becomes an R monogram. */
+html.app-android:not(.app-tv) #hdr .brand::before {
+  content: "R" !important;
+  width: 30px !important;
+  height: 30px !important;
+  display: grid !important;
+  place-items: center;
+  border-radius: 9px;
+  background: linear-gradient(155deg, #ffffff 0%, #dcdce6 46%, #a9a9b8 100%) !important;
+  -webkit-mask: none !important;
+  mask: none !important;
+  color: #0a0a0d;
+  font: 900 19px/1 "Geist", ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -.05em;
+  text-indent: -.02em;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 1px 2px rgba(0, 0, 0, .5), 0 8px 22px rgba(0, 0, 0, .45);
+}
+
+html.app-android:not(.app-tv) #hdr .brand::after {
+  content: "RE:OTAKU";
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: .02em;
+}
+
+/* Community page, shaped like the captured one but on our comments and chat. */
+html.app-android .cm109 {
+  /* #hdr floats over the page, so the community title clears it. */
+  padding-top: calc(62px + var(--sat, env(safe-area-inset-top, 0px)) + 14px);
+}
+
+html.app-android .cm109-head h1 {
+  font: 800 clamp(30px, 9vw, 38px)/1.02 var(--f);
+  letter-spacing: -.035em;
+  margin: 0 0 6px;
+}
+
+html.app-android .cm109-head p {
+  margin: 0 0 16px;
+  color: #a6a6ad;
+  font-size: 14.5px;
+}
+
+html.app-android .cm109-seg {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: #16161a;
+  border: 1px solid #24242a;
+  margin-bottom: 18px;
+}
+
+html.app-android .cm109-seg button {
+  border: 0;
+  background: transparent;
+  color: #a9a9b1;
+  font: 600 13.5px/1 var(--f);
+  padding: 9px 16px;
+  border-radius: 999px;
+}
+
+html.app-android .cm109-seg button.on {
+  background: #ffffff14;
+  color: #fff;
+}
+
+html.app-android .cm109-skel {
+  display: grid;
+  gap: 10px;
+}
+
+html.app-android .cm109-sk {
+  height: 86px;
+  border-radius: 18px;
+  background: linear-gradient(100deg, #141418, #1b1b21 40%, #141418);
+  animation: cm109pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes cm109pulse {
+  50% { opacity: .55; }
+}
+
+html.app-android .cm109-chat {
+  border: 1px solid #24242a;
+  border-radius: 22px;
+  padding: 26px 20px;
+  background: #101014;
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+}
+
+html.app-android .cm109-chat b {
+  font: 700 17px/1.2 var(--f);
+}
+
+html.app-android .cm109-chat p {
+  margin: 0 0 10px;
+  color: #a6a6ad;
+  font-size: 14px;
+}
+
+
+/* RE:OTAKU mobile glass navigation: isolated from TV and desktop. */
+html.app-android:not(.app-tv) body #hdr.hdr:has(>.rg-nav) {
+  position:fixed !important; inset-inline:0 !important; top:0 !important;
+  width:100% !important; height:62px !important; min-height:62px !important;
+  padding:0 12px !important; display:flex; align-items:center !important;
+  gap:0 !important; background:transparent !important; border:0 !important;
+  box-shadow:none !important; backdrop-filter:none !important;
+}
+html.app-android:not(.app-tv) body #hdr.hdr:has(>.rg-nav) > :not(.rg-nav) {display:none !important;}
+html.app-android:not(.app-tv) #hdr .rg-nav {
+  display:flex; align-items:center; gap:8px; width:100%; min-width:0;
+  padding:0; margin:0; color:#f7f7fa;
+}
+html.app-android:not(.app-tv) #hdr .rg-nav .rg-glass {
+  box-sizing:border-box; position:relative; height:44px; margin:0;
+  color:#f7f7fa; text-decoration:none; border:1px solid rgba(255,255,255,.14);
+  border-top-color:rgba(255,255,255,.24);
+  background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.045)),rgba(12,12,16,.30);
+  -webkit-backdrop-filter:blur(22px) saturate(145%) !important; backdrop-filter:blur(22px) saturate(145%) !important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.045),0 2px 8px rgba(0,0,0,.10);
+  -webkit-tap-highlight-color:transparent; transition:transform .16s ease,background .16s ease;
+  cursor:pointer; font-family:inherit; outline-offset:3px;
+}
+html.app-android:not(.app-tv) #hdr .rg-nav .rg-circle {
+  display:grid; place-items:center; width:44px; min-width:44px; flex:0 0 44px;
+  padding:0; border-radius:50%;
+}
+html.app-android:not(.app-tv) #hdr .rg-nav .rg-search {
+  display:flex; align-items:center; gap:9px; flex:1 1 auto; min-width:0;
+  padding:0 14px; border-radius:999px; text-align:left;
+}
+html.app-android:not(.app-tv) #hdr .rg-nav .rg-search span {
+  color:rgba(255,255,255,.78); font-size:14px; font-weight:500;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+html.app-android:not(.app-tv) #hdr .rg-nav svg {
+  display:block; width:21px; height:21px; flex:none; fill:none;
+  stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round;
+}
+html.app-android:not(.app-tv) #hdr .rg-nav .rg-glass:active { transform:scale(.95); background-color:rgba(255,255,255,.14); }
+html.app-android:not(.app-tv) #hdr .rg-nav .rg-avatar {
+  width:30px; height:30px; border-radius:50%; object-fit:cover; display:block;
+}
+html.app-android:not(.app-tv) #hdr .rg-nav .rg-dot {
+  position:absolute; inset:1px 1px auto auto; width:8px; height:8px; border-radius:50%;
+  background:#ff453a; box-shadow:0 0 0 2px #141418; pointer-events:none;
+}
+html.app-android:not(.app-tv) #hdr .rg-nav .rg-dot[hidden] { display:none !important; }
+@media(max-width:350px) {html.app-android:not(.app-tv) #hdr .rg-nav {gap:6px;} html.app-android:not(.app-tv) #hdr .rg-nav .rg-search {padding:0 10px;} }
+@media(prefers-reduced-motion:reduce) {html.app-android:not(.app-tv) #hdr .rg-nav .rg-glass {transition:none;}}
+
+/* ANI.PM sitebar port — RE:OTAKU identity, existing app controls and anime-only search. */
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port {
+  --sb-h: 62px;
+  --sb-cell: 40px;
+  --sb-fg: #fff;
+  --sb-fg-2: rgba(255,255,255,.86);
+  --sb-line: rgba(255,255,255,.17);
+  position: fixed !important;
+  z-index: 2020 !important;
+  top: 0 !important; left: 0 !important; right: 0 !important;
+  width: 100% !important;
+  height: calc(var(--sb-h) + var(--sat, env(safe-area-inset-top, 0px))) !important;
+  min-height: calc(var(--sb-h) + var(--sat, env(safe-area-inset-top, 0px))) !important;
+  box-sizing: border-box !important;
+  padding: var(--sat, env(safe-area-inset-top, 0px)) max(12px, env(safe-area-inset-left, 0px)) 0 max(12px, env(safe-area-inset-right, 0px)) !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  color: var(--sb-fg) !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  isolation: isolate;
+  font-size: 14px;
+  line-height: 1;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .nav { display: none !important; }
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand {
+  flex: 0 0 auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 9px !important;
+  height: 40px !important;
+  min-width: 0 !important;
+  margin: 0 10px 0 0 !important;
+  padding: 0 4px 0 0 !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand > svg { display: none !important; }
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand::before {
+  content: "R" !important; display: grid !important; place-items: center !important;
+  width: 30px !important; height: 30px !important; flex: 0 0 30px !important;
+  border-radius: 9px !important; color: #fff !important;
+  background: linear-gradient(145deg, rgba(255,255,255,.19), rgba(255,255,255,.045)) !important;
+  border: 1px solid rgba(255,255,255,.23) !important;
+  box-shadow: inset 0 1px rgba(255,255,255,.19), 0 3px 12px rgba(0,0,0,.2) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(145%); backdrop-filter: blur(14px) saturate(145%);
+  font: 900 19px/1 "Geist", ui-sans-serif, system-ui, sans-serif !important; letter-spacing: -.05em !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand::after {
+  content: "RE:OTAKU" !important; display: block !important; color: #fff !important;
+  font-size: 16px !important; font-weight: 800 !important; letter-spacing: .02em !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search::before,
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search::after { content: none !important; display: none !important; }
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__mark {
+  width: 29px !important; height: 29px !important; flex: 0 0 29px !important;
+  display: grid !important; place-items: center !important;
+  border-radius: 9px !important;
+  color: #fff !important;
+  background: linear-gradient(145deg, rgba(255,255,255,.19), rgba(255,255,255,.045)) !important;
+  border: 1px solid rgba(255,255,255,.23) !important;
+  box-shadow: inset 0 1px rgba(255,255,255,.19), 0 3px 12px rgba(0,0,0,.2) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(145%);
+  backdrop-filter: blur(14px) saturate(145%);
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__mark svg {
+  display: block !important; width: 20px !important; height: 20px !important;
+  fill: none !important; stroke: currentColor !important; stroke-width: 2.1 !important;
+  stroke-linecap: round !important; stroke-linejoin: round !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__word {
+  display: inline !important; white-space: nowrap !important;
+  color: #fff !important; font: 800 16px/1 var(--f, ui-sans-serif, system-ui) !important;
+  letter-spacing: -.015em !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__word > span {
+  background: linear-gradient(100deg, #fff 8%, #dce7ff 58%, #ffc6a3 100%) !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  -webkit-text-fill-color: transparent !important; color: transparent !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__actions {
+  flex: 1 1 auto !important; min-width: 0 !important; height: 42px !important;
+  margin: 0 !important; padding: 0 !important;
+  display: flex !important; align-items: center !important; justify-content: flex-end !important;
+  gap: 2px !important; background: transparent !important; border: 0 !important; box-shadow: none !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search {
+  flex: 0 1 210px !important; min-width: 150px !important; max-width: 230px !important;
+  height: 38px !important; margin: 0 5px 0 0 !important; padding: 0 9px 0 12px !important;
+  display: inline-flex !important; align-items: center !important; justify-content: flex-start !important; gap: 9px !important;
+  border: 1px solid rgba(255,255,255,.17) !important;
+  border-top-color: rgba(255,255,255,.25) !important;
+  border-radius: 11px !important;
+  color: rgba(255,255,255,.82) !important;
+  background: rgba(0,0,0,.30) !important;
+  box-shadow: inset 0 1px rgba(255,255,255,.06) !important;
+  -webkit-backdrop-filter: blur(17px) saturate(145%) !important;
+  backdrop-filter: blur(17px) saturate(145%) !important;
+  font: 560 13.5px/1 var(--f, ui-sans-serif, system-ui) !important;
+  text-align: start !important; cursor: pointer !important;
+  transition: background-color .18s ease, border-color .18s ease, color .18s ease !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search:active { transform: scale(.98); }
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search > svg {
+  display: block !important; width: 18px !important; height: 18px !important; flex: 0 0 18px !important;
+  color: currentColor !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search > span {
+  display: inline !important; flex: 1 1 auto !important; min-width: 0 !important;
+  overflow: hidden !important; text-overflow: ellipsis !important; white-space: nowrap !important;
+  color: inherit !important; font: inherit !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search > kbd {
+  display: inline-flex !important; flex: 0 0 auto !important; padding: 4px 6px !important;
+  border: 1px solid rgba(255,255,255,.13) !important; border-radius: 6px !important;
+  color: rgba(255,255,255,.56) !important; background: transparent !important;
+  font: 600 10px/1 var(--f, ui-sans-serif, system-ui) !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot {
+  position: relative !important; flex: 0 0 var(--sb-cell, 40px) !important;
+  width: var(--sb-cell, 40px) !important; min-width: var(--sb-cell, 40px) !important;
+  height: var(--sb-cell, 40px) !important; display: grid !important; place-items: center !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot::before {
+  content: ""; position: absolute; inset: 2px; border-radius: 50%;
+  background: rgba(255,255,255,.13); opacity: 0; transform: scale(.72);
+  transition: transform .22s cubic-bezier(.2,.8,.2,1), opacity .16s ease; pointer-events: none;
+}
+@media (hover: hover) {
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot:hover::before { opacity: 1; transform: scale(1); }
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot:active::before { opacity: 1; transform: scale(.92); transition-duration: .1s; }
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot > button {
+  position: relative !important; z-index: 1 !important;
+  width: var(--sb-cell, 40px) !important; min-width: var(--sb-cell, 40px) !important;
+  height: var(--sb-cell, 40px) !important; min-height: var(--sb-cell, 40px) !important;
+  margin: 0 !important; padding: 0 !important;
+  display: grid !important; place-items: center !important;
+  border: 0 !important; border-radius: 50% !important;
+  color: rgba(255,255,255,.87) !important; background: transparent !important;
+  box-shadow: none !important; cursor: pointer !important;
+  -webkit-tap-highlight-color: transparent;
+  transition: color .16s ease, background-color .16s ease, transform .12s ease !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot > button:active { transform: scale(.94); }
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot > button > .i,
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot > button > .p52 {
+  display: block !important; font-size: 21px !important; line-height: 1 !important; color: inherit !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot--more #menuBtn > svg { width: 21px !important; height: 21px !important; }
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot--bell .nbadge {
+  position: absolute !important; z-index: 2 !important; top: 0 !important; right: 0 !important;
+  min-width: 15px !important; height: 15px !important; padding: 0 4px !important;
+  display: grid !important; place-items: center !important;
+  border: 0 !important; border-radius: 999px !important;
+  color: #fff !important; background: #ff3b52 !important;
+  box-shadow: 0 0 0 2px #0b0b0d !important;
+  font: 700 9px/15px var(--f, ui-sans-serif, system-ui) !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot--bell .nbadge[hidden],
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot--chat .c51-badge[hidden] { display: none !important; }
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__slot--chat .c51-badge {
+  position: absolute !important; top: 0 !important; right: 0 !important;
+  min-width: 15px !important; height: 15px !important; border-radius: 999px !important;
+  background: #fff !important; color: #111 !important; font-size: 9px !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__actions > :not(.sitebar__search):not(.sitebar__slot),
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__actions > .tb68-search,
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__actions > #hSet,
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__actions > a[href="#/login"],
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__actions > .hme { display: none !important; }
+@media (max-width: 600px) {
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port {
+    --sb-cell: 35px;
+    height: calc(60px + var(--sat, env(safe-area-inset-top, 0px))) !important;
+    min-height: calc(60px + var(--sat, env(safe-area-inset-top, 0px))) !important;
+    padding-inline: max(9px, env(safe-area-inset-left, 0px)) max(9px, env(safe-area-inset-right, 0px)) !important;
+    gap: 2px !important;
+  }
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand { gap: 7px !important; margin-right: auto !important; }
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__mark { width: 27px !important; height: 27px !important; flex-basis: 27px !important; }
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__word { font-size: 15px !important; letter-spacing: -.02em !important; }
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__actions { gap: 0 !important; margin: 0 !important; }
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search {
+    flex: 0 0 var(--sb-cell) !important; width: var(--sb-cell) !important; min-width: var(--sb-cell) !important; max-width: var(--sb-cell) !important;
+    height: var(--sb-cell) !important; margin: 0 !important; padding: 0 !important;
+    justify-content: center !important; border: 0 !important; border-radius: 50% !important;
+    background: transparent !important; box-shadow: none !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+    color: rgba(255,255,255,.92) !important;
+  }
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search > span,
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search > kbd { display: none !important; }
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search > svg { width: 21px !important; height: 21px !important; }
+}
+@media (max-width: 365px) {
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port { --sb-cell: 33px; padding-inline: 7px !important; }
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__word { font-size: 14px !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port * { transition: none !important; animation: none !important; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__mark,
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search { background: rgba(20,20,24,.92) !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+}
+/* ANI.PM ChatWidget styles — original component stylesheet, adapted for RE:OTAKU */
+.cc{--cc-text: var(--chat-text, #f1f1f1);--cc-text2: #cfcfcf;--cc-muted: #8e8e93;--cc-line: rgba(255, 255, 255, .08);--cc-surface: #111113;--cc-surface2: #18181b;--cc-hover: rgba(255, 255, 255, .045);--cc-accent: var(--chat-accent, #3ea6ff);--cc-mention: #f5c542;--cc-fs: 14px;--cc-lh: 1.45;font-family:Geist Variable,Geist,ui-sans-serif,system-ui,sans-serif;display:flex;flex-direction:column}.yt-chat.cc{background:#000}@media (min-width: 1280px),(min-width: 1024px) and (min-height: 540.02px){.yt-chat.cc:not(.yt-chat--inline){background:#0b0b0c;box-shadow:inset 0 0 0 1px #ffffff17,0 24px 64px #0000008c}}.yt-chat.cc.yt-chat--inline{background:#0b0b0c}@media (max-width: 1279.98px) and (max-height: 540.01px){.yt-chat.cc:not(.yt-chat--inline){top:calc(var(--chat-viewport-top, 0px) + var(--mh-height) + var(--sa-top));height:calc(var(--chat-viewport-height, 100vh) - var(--mh-height) - var(--sa-top))}@supports (height: 100dvh){.yt-chat.cc:not(.yt-chat--inline){height:calc(var(--chat-viewport-height, 100dvh) - var(--mh-height) - var(--sa-top))}}}.cc[data-size=small]{--cc-fs: 13px}.cc[data-size=large]{--cc-fs: 16px}.cc-head{flex:none;display:flex;align-items:center;gap:8px;height:56px;padding:0 8px 0 16px;border-bottom:1px solid var(--cc-line);-webkit-user-select:none;-moz-user-select:none;user-select:none}.cc-head__titles{min-width:0;flex:1}.cc-head__title{font-size:15px;font-weight:600;line-height:20px;color:var(--cc-text)}.cc-head__sub{display:flex;align-items:center;gap:6px;font-size:12px;line-height:16px;color:var(--cc-muted);white-space:nowrap}.cc-head__dot{width:7px;height:7px;border-radius:50%;background:#2ba640;box-shadow:0 0 0 2px #2ba6402e}.cc-head__dot--off{background:#d29b1d;box-shadow:none}.cc-iconbtn{display:grid;place-items:center;width:36px;height:36px;flex:none;border:0;border-radius:999px;background:transparent;color:var(--cc-text2);cursor:pointer;transition:background-color .12s,color .12s}.cc-iconbtn:hover,.cc-iconbtn[aria-expanded=true]{background:#ffffff17;color:#fff}.cc-iconbtn:focus-visible{outline:2px solid var(--cc-accent);outline-offset:1px}.cc-iconbtn:disabled{opacity:.45;cursor:default}.cc-body{position:relative;flex:1;min-height:0;display:flex}.cc-pins{flex:none;border-bottom:1px solid var(--cc-line);background:var(--cc-surface2)}.cc-pin{display:flex;align-items:flex-start;gap:8px;padding:8px 14px 8px 16px;font-size:13px;line-height:18px;color:var(--cc-text2);cursor:pointer}.cc-pin+.cc-pin{border-top:1px solid var(--cc-line)}.cc-pin:hover{background:var(--cc-hover)}.cc-pin>svg{flex:none;margin-top:1px;color:var(--cc-accent)}.cc-pin__text{min-width:0;overflow:hidden;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.cc-pin__name{margin-right:6px;font-weight:600;color:var(--cc-text)}.cc-pin a{color:var(--cc-accent);text-decoration:none}.cc-pin a:hover{text-decoration:underline}.cc-list{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:6px 0 10px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.18) transparent}.cc-list:focus-visible{outline:2px solid var(--cc-accent);outline-offset:-2px}.cc-note{padding:14px 16px;text-align:center;font-size:12px;color:var(--cc-muted)}.cc-note button{border:0;background:none;color:var(--cc-accent);cursor:pointer;font:inherit}.cc-empty{margin:auto;padding:32px 24px;text-align:center;font-size:13px;color:var(--cc-muted)}.cc-day{display:flex;align-items:center;gap:10px;margin:10px 16px 4px;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--cc-muted)}.cc-day:before,.cc-day:after{content:"";flex:1;height:1px;background:var(--cc-line)}.cc-row{position:relative;display:flex;align-items:flex-start;gap:8px;padding:3px 14px 3px 12px;font-size:var(--cc-fs);line-height:var(--cc-lh);color:var(--cc-text);transition:background-color .6s}.cc[data-density=compact] .cc-row:not(.is-grouped){margin-top:3px}.cc[data-density=comfortable] .cc-row{padding-top:4px;padding-bottom:4px;gap:12px}.cc[data-density=comfortable] .cc-row:not(.is-grouped){margin-top:10px}@media (hover: hover){.cc-row:hover{background:var(--cc-hover)}}.cc-row.is-selected{background:var(--cc-hover)}.cc-row.is-own{background:#ffffff08}.cc-row.is-mention{background:#f5c54213;box-shadow:inset 2px 0 0 var(--cc-mention)}.cc-row.is-highlight{background:#3ea6ff29;transition:background-color 0s}.cc-time{flex:none;width:38px;padding-top:calc((var(--cc-fs) * var(--cc-lh) - 16px) / 2);font-size:11px;line-height:16px;color:var(--cc-muted);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.cc-row.is-grouped .cc-time{opacity:0}@media (hover: hover){.cc-row.is-grouped:hover .cc-time{opacity:1}}.cc-row.is-selected .cc-time{opacity:1}.cc-av{flex:none;width:24px;padding-top:calc((var(--cc-fs) * var(--cc-lh) - 24px) / 2)}.cc[data-density=comfortable] .cc-av{width:36px;padding-top:2px}.cc-av button{display:block;padding:0;border:0;background:none;border-radius:999px;cursor:pointer}.cc-av button:focus-visible{outline:2px solid var(--cc-accent);outline-offset:2px}.cc-main{flex:1;min-width:0}.cc-head-line{display:flex;flex-wrap:wrap;align-items:baseline;-moz-column-gap:6px;column-gap:6px}.cc-name{padding:0;border:0;background:none;font:inherit;font-weight:600;color:#e6e6e6;cursor:pointer}.cc-name:hover{text-decoration:underline;text-underline-offset:2px}.cc-name:focus-visible{outline:2px solid var(--cc-accent);outline-offset:1px;border-radius:3px}.cc-name--mod{color:#5e84f1}.cc-name--member{color:#2ba640}.cc .cc-name.nametag-custom,.cc-pop .cc-card-pop__name.nametag-custom{color:var(--glow, #ffd86b);-webkit-text-fill-color:var(--glow, #ffd86b);filter:drop-shadow(0 0 4px var(--glow, #ffd86b));font-weight:700}.cc .cc-name.nametag-glow,.cc-pop .cc-card-pop__name.nametag-glow{background-image:linear-gradient(110deg,rgb(var(--c-accent)),rgb(var(--c-accent-bright)) 28%,#fff6fb,rgb(var(--c-accent-bright)) 72%,rgb(var(--c-accent)));background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;filter:drop-shadow(0 1px 1px rgb(0 0 0 / .45)) drop-shadow(0 0 5px rgb(var(--c-accent) / .55));font-weight:700}.cc .cc-name.nametag-vip,.cc-pop .cc-card-pop__name.nametag-vip{background-image:linear-gradient(110deg,#d9a017,#ffd86b 28%,#fff3c4,#ffd86b 72%,#d9a017);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;filter:drop-shadow(0 0 5px rgba(255,196,84,.6));font-weight:700}.cc .cc-name.nametag-glow:hover{text-decoration-color:rgb(var(--c-accent-bright))}.cc .cc-name.nametag-vip:hover{text-decoration-color:#ffd86b}.cc-badges{display:inline-flex;align-items:center;gap:6px;margin-right:2px;vertical-align:1px}.cc-line .cc-badges{margin:0 4px 0 6px}.cc-stamp{font-size:11px;color:var(--cc-muted);font-variant-numeric:tabular-nums}.cc[data-density=compact] .cc-stamp{display:none}.cc-text{color:var(--cc-text);white-space:pre-wrap;overflow-wrap:anywhere}.cc[data-density=compact] .cc-row:not(.is-grouped) .cc-text:before{content:"";margin-left:2px}.cc[data-density=comfortable] .cc-text{display:block}.cc-text--emoji{font-size:calc(var(--cc-fs) * 2);line-height:1.2}.cc-text a{color:var(--cc-accent);text-decoration:none}.cc-text a:hover{text-decoration:underline}.cc-mention{padding:0 3px;border-radius:4px;background:#5e84f129;color:#a9bcff;font-weight:500;text-decoration:none}.cc-mention:hover{background:#5e84f142}.cc-mention.is-me{background:#f5c54233;color:#ffd978}.cc-spoiler{padding:0 3px;border:0;border-radius:4px;background:#2a2a2e;color:transparent;font:inherit;cursor:pointer;text-shadow:none}.cc-spoiler>*{visibility:hidden}.cc-spoiler:hover{background:#333338}.cc-spoiler.is-open{background:#ffffff14;color:inherit;cursor:text}.cc-spoiler.is-open>*{visibility:visible}.cc-edited{margin-left:4px;font-size:11px;color:var(--cc-muted)}.cc-quote{display:flex;align-items:center;gap:6px;max-width:100%;margin:0 0 1px;padding:0;border:0;background:none;font:inherit;font-size:12px;line-height:18px;color:var(--cc-muted);text-align:left;cursor:pointer}.cc-quote svg{flex:none;transform:scaleX(-1);opacity:.8}.cc-quote__who{flex:none;font-weight:600;color:#b8b8be}.cc-quote__what{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cc-quote:hover .cc-quote__what{color:var(--cc-text2)}.cc-quote:disabled{cursor:default}.cc-ignored{display:flex;align-items:center;gap:8px;font-size:12px;font-style:italic;color:var(--cc-muted)}.cc-ignored button{border:0;background:none;padding:0;color:var(--cc-accent);font:inherit;font-style:normal;cursor:pointer}.cc-media{position:relative;display:inline-block;margin:4px 0 2px;max-width:min(100%,300px);border-radius:10px;overflow:hidden;vertical-align:top}.cc-media img{display:block;max-width:100%;max-height:240px;width:auto;height:auto;-o-object-fit:contain;object-fit:contain;background:#0b0b0c}.cc-media--sticker img{max-height:120px;background:transparent}.cc-media.is-blurred img{filter:blur(22px) brightness(.7);transform:scale(1.08)}.cc-media__veil{position:absolute;top:0;right:0;bottom:0;left:0;display:grid;place-items:center;border:0;background:#00000040;color:#fff;font:inherit;font-size:12px;font-weight:600;cursor:pointer}.cc-media__veil span{padding:6px 12px;border-radius:999px;background:#000000b8}.cc-hidden-media{display:inline-flex;align-items:center;gap:6px;margin:2px 0;padding:4px 10px;border:1px solid var(--cc-line);border-radius:999px;background:none;color:var(--cc-text2);font:inherit;font-size:12px;cursor:pointer}.cc-card{display:flex;align-items:center;gap:10px;max-width:320px;margin:5px 0 2px;padding:8px;border:1px solid var(--cc-line);border-radius:10px;background:var(--cc-surface);color:var(--cc-text);text-decoration:none}.cc-card:hover{background:var(--cc-surface2)}.cc-card__poster{width:40px;height:56px;flex:none;border-radius:6px;-o-object-fit:cover;object-fit:cover;background:#1d1d20}.cc-card__info{display:block;min-width:0;flex:1}.cc-card__title{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;font-weight:600;line-height:18px}.cc-card__meta{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;line-height:16px;color:var(--cc-muted)}.cc-card__go{flex:none;padding:5px 12px;border-radius:999px;background:#f1f1f1;color:#0f0f0f;font-size:12px;font-weight:600}.cc-reacts{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 1px}.cc-react{display:inline-flex;align-items:center;gap:4px;height:24px;padding:0 8px;border:1px solid transparent;border-radius:999px;background:var(--cc-surface2);color:var(--cc-text2);font:inherit;font-size:12px;line-height:1;font-variant-numeric:tabular-nums;cursor:pointer}.cc-react:hover{border-color:#fff3}.cc-react.is-mine{border-color:#3ea6ffb3;background:#3ea6ff24;color:#d6ecff}.cc-react__emoji{font-size:14px;line-height:1}.cc-react__img{width:18px;height:18px;-o-object-fit:contain;object-fit:contain}.cc-react--add{width:28px;padding:0;justify-content:center;color:var(--cc-muted)}.cc-tools{position:absolute;top:-31px;right:10px;z-index:2;display:none;align-items:center;gap:1px;padding:2px;border:1px solid rgba(255,255,255,.1);border-radius:10px;background:#17171b;box-shadow:0 6px 18px #0000008c}@media (hover: hover){.cc-row:hover .cc-tools,.cc-row:focus-within .cc-tools{display:flex}}.cc-row[data-tools=below] .cc-tools{top:auto;bottom:-31px}.cc-row.is-selected .cc-tools,.cc-row.has-menu .cc-tools{display:flex}.cc-tool{display:grid;place-items:center;width:30px;height:28px;border:0;border-radius:8px;background:transparent;color:var(--cc-text2);font-size:15px;line-height:1;cursor:pointer}.cc-tool:hover,.cc-tool[aria-expanded=true]{background:#ffffff1a;color:#fff}.cc-tool:focus-visible{outline:2px solid var(--cc-accent);outline-offset:-2px}.cc-tools__sep{width:1px;height:18px;margin:0 2px;background:#ffffff1a}.cc-jump{position:absolute;left:50%;bottom:12px;z-index:3;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 14px;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:#1c1c20;color:var(--cc-text);font:inherit;font-size:12px;font-weight:600;box-shadow:0 6px 20px #00000080;cursor:pointer;transform:translate(-50%);animation:cc-fade .14s ease-out}.cc-jump:hover{background:#26262b}.cc-foot{flex:none;padding:8px 12px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--cc-line)}.cc-guest{padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));text-align:center;font-size:13px;color:var(--cc-muted);border-top:1px solid var(--cc-line)}.cc-guest button{border:0;background:none;padding:0;color:var(--cc-accent);font:inherit;font-weight:600;cursor:pointer}.cc-bar{display:flex;align-items:center;gap:8px;margin:0 2px 6px;font-size:12px;line-height:18px;color:var(--cc-muted)}.cc-bar__text{min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cc-bar__text b{color:var(--cc-text2);font-weight:600}.cc-bar .cc-iconbtn{width:24px;height:24px}.cc-box{position:relative;display:flex;align-items:flex-end;gap:2px;padding:4px;border:1px solid rgba(255,255,255,.12);border-radius:14px;background:var(--cc-surface);transition:border-color .12s}.cc-box:focus-within{border-color:#ffffff47}.cc-box.is-editing{border-color:#3ea6ff99}.cc-box .cc-iconbtn{width:34px;height:34px;border-radius:10px}.cc-input{flex:1;min-width:0;max-height:132px;min-height:34px;padding:7px 4px;border:0;outline:none;resize:none;background:transparent;color:var(--cc-text);font:inherit;font-size:14px;line-height:20px}.cc-input::-moz-placeholder{color:#77777d}.cc-input::placeholder{color:#77777d}.cc-send{background:var(--cc-accent)!important;color:#00111f!important}.cc-send:hover:not(:disabled){background:#65b8ff!important}.cc-send:disabled{background:#232327!important;color:#5c5c62!important;opacity:1}.cc-counter{align-self:center;padding:0 4px;font-size:11px;color:var(--cc-muted);font-variant-numeric:tabular-nums}.cc-counter.is-near{color:#ffb44c}.cc-pending{position:relative;display:inline-flex;align-items:flex-start;gap:6px;margin:0 2px 8px}.cc-pending img{max-height:84px;max-width:160px;border-radius:8px;border:1px solid var(--cc-line)}.cc-pending.is-spoiler img{filter:blur(10px)}.cc-pending__tools{display:flex;flex-direction:column;gap:4px}.cc-pending__tools .cc-iconbtn{width:28px;height:28px;background:#1c1c20}.cc-pending__tools .cc-iconbtn[aria-pressed=true]{background:#3ea6ff38;color:#d6ecff}.cc-drop{position:absolute;top:0;right:0;bottom:0;left:0;z-index:6;display:grid;place-items:center;border:2px dashed rgba(62,166,255,.7);border-radius:12px;background:#000000d1;color:#d6ecff;font-size:14px;font-weight:600;pointer-events:none}.cc-pop{z-index:2210;border:1px solid rgba(255,255,255,.1);border-radius:14px;background:#141417;color:var(--cc-text);box-shadow:0 18px 44px -12px #000000e6;font-family:Geist Variable,Geist,ui-sans-serif,system-ui,sans-serif;animation:cc-fade .14s ease-out}@keyframes cc-fade{0%{opacity:0}to{opacity:1}}@media (prefers-reduced-motion: reduce){.cc-pop,.cc-jump{animation:none}.cc-row{transition:none}}.cc-suggest{position:absolute;left:0;right:0;bottom:calc(100% + 6px);max-height:240px;overflow-y:auto;padding:4px}.cc-suggest__label{padding:4px 8px 2px;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--cc-muted)}.cc-suggest__item{display:flex;width:100%;align-items:center;gap:8px;padding:6px 8px;border:0;border-radius:8px;background:none;color:var(--cc-text);font:inherit;font-size:13px;text-align:left;cursor:pointer}.cc-suggest__item[aria-selected=true],.cc-suggest__item:hover{background:#ffffff14}.cc-suggest__handle{color:var(--cc-muted)}.cc-picker{width:330px;max-width:calc(100vw - 16px)}.cc-picker__head{display:flex;gap:6px;padding:8px 8px 4px}.cc-search{flex:1;min-width:0;height:32px;padding:0 10px;border:1px solid rgba(255,255,255,.1);border-radius:9px;outline:none;background:#0d0d0f;color:var(--cc-text);font:inherit;font-size:13px}.cc-search:focus{border-color:#ffffff47}.cc-picker__groups{display:flex;flex-wrap:wrap;gap:2px;padding:0 8px 4px;border-bottom:1px solid var(--cc-line)}.cc-picker__group{display:grid;place-items:center;width:32px;height:30px;border:0;border-radius:8px;background:none;font-size:16px;cursor:pointer;opacity:.65}.cc-picker__group:hover,.cc-picker__group[aria-pressed=true]{background:#ffffff14;opacity:1}.cc-picker__scroll{height:252px;overflow-y:auto;padding:4px 6px 8px;scrollbar-width:thin}.cc-picker__title{padding:8px 4px 4px;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--cc-muted)}.cc-picker__grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:2px}.cc-picker__emoji{display:grid;place-items:center;height:36px;border:0;border-radius:8px;background:none;font-size:22px;line-height:1;cursor:pointer}.cc-picker__emoji:hover,.cc-picker__emoji:focus-visible{background:#ffffff1a;outline:none}.cc-picker__none{padding:24px 8px;text-align:center;font-size:13px;color:var(--cc-muted)}.cc-tabs{display:flex;gap:4px;padding:8px 8px 0}.cc-tab{flex:1;height:30px;border:0;border-radius:8px;background:none;color:var(--cc-muted);font:inherit;font-size:13px;font-weight:600;cursor:pointer}.cc-tab[aria-selected=true]{background:#ffffff1a;color:#fff}.cc-stickers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.cc-sticker{display:grid;place-items:center;aspect-ratio:1;padding:6px;border:0;border-radius:10px;background:#0d0d0f;cursor:pointer}.cc-sticker:hover,.cc-sticker:focus-visible{background:#ffffff1a;outline:none}.cc-sticker img{max-width:100%;max-height:100%;-o-object-fit:contain;object-fit:contain}.cc-gifs{-moz-columns:2;columns:2;-moz-column-gap:6px;column-gap:6px}.cc-gif{display:block;width:100%;margin:0 0 6px;padding:0;border:0;border-radius:8px;overflow:hidden;background:#0d0d0f;cursor:pointer;-moz-column-break-inside:avoid;break-inside:avoid}.cc-gif img{display:block;width:100%;height:auto}.cc-picker__foot{padding:6px 10px 8px;font-size:11px;color:var(--cc-muted);text-align:right}.cc-settings{width:320px;max-width:calc(100vw - 16px);max-height:min(70vh,560px);overflow-y:auto;padding:6px 0 8px}.cc-settings__title{padding:10px 16px 4px;font-size:14px;font-weight:600}.cc-settings__section{padding:10px 16px 2px;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--cc-muted)}.cc-settings__row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 16px;font-size:13px}.cc-settings .yt-switch-row{padding:7px 16px}.cc-seg{display:inline-flex;flex-wrap:wrap;justify-content:flex-end;gap:2px;padding:2px;border-radius:9px;background:#0c0c0e}.cc-seg button{height:26px;padding:0 10px;border:0;border-radius:7px;background:none;color:var(--cc-muted);font:inherit;font-size:12px;font-weight:600;cursor:pointer}.cc-seg button[aria-pressed=true]{background:#2a2a30;color:#fff}.cc-ignored-list{margin:2px 8px 0}.cc-ignored-item{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 8px;border-radius:8px;font-size:13px}.cc-ignored-item:hover{background:#ffffff0d}.cc-ignored-item button{border:0;background:none;color:var(--cc-accent);font:inherit;font-size:12px;font-weight:600;cursor:pointer}.cc-settings__empty{padding:4px 16px 8px;font-size:12px;color:var(--cc-muted)}.cc-card-pop{width:280px;max-width:calc(100vw - 16px);padding:14px}.cc-card-pop__top{display:flex;align-items:center;gap:12px}.cc-card-pop__names{min-width:0}.cc-card-pop__name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:16px;font-weight:700;line-height:22px}.cc-card-pop__handle{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;color:var(--cc-muted)}.cc-card-pop__badges{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;font-size:12px;color:var(--cc-muted)}.cc-card-pop__actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.cc-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:32px;padding:0 12px;border:0;border-radius:999px;background:#26262b;color:#f1f1f1;font:inherit;font-size:13px;font-weight:600;text-decoration:none;cursor:pointer}.cc-btn:hover{background:#303036}.cc-btn--primary{background:#f1f1f1;color:#0f0f0f}.cc-btn--primary:hover{background:#fff}.cc-btn--danger{color:#ff8a80}.cc-reasons{display:grid;gap:6px}@media (max-width: 639px){.cc-head{height:56px;padding-left:14px}.cc-row{padding-right:12px}.cc-tools{right:8px;top:-37px}.cc-row[data-tools=below] .cc-tools{top:auto;bottom:-37px}.cc-tool{width:36px;height:34px}.cc-picker__emoji{height:40px}}
+
+
+/* RE:OTAKU integration: keep the original layout, but use our live Supabase chat and restrained neutral accents. */
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand::before { content: none !important; display: none !important; }
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand { padding-left: 0 !important; margin-right: auto !important; gap: 0 !important; }
+
+#chat.yt-chat.cc {
+  --chat-accent: #aeb4bd;
+  --cc-accent: #aeb4bd;
+  --cc-text: #f0f0f2;
+  --cc-text2: #c8c8ce;
+  --cc-muted: #92929a;
+  --cc-line: rgba(255,255,255,.075);
+  --cc-surface: #141416;
+  --cc-surface2: #19191c;
+  --cc-hover: rgba(255,255,255,.045);
+  position: fixed !important;
+  z-index: 150 !important;
+  top: auto !important; right: 20px !important; bottom: 20px !important; left: auto !important;
+  width: min(430px, calc(100vw - 32px)) !important;
+  height: min(660px, calc(100dvh - 110px)) !important;
+  min-height: 0 !important; max-height: none !important;
+  display: flex !important; flex-direction: column !important;
+  padding: 0 !important; border-radius: 22px !important; overflow: hidden !important;
+  color: var(--cc-text) !important;
+  background: rgba(11,11,13,.97) !important;
+  border: 1px solid rgba(255,255,255,.09) !important;
+  box-shadow: 0 28px 72px rgba(0,0,0,.55) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(1.08) !important;
+  backdrop-filter: blur(22px) saturate(1.08) !important;
+  transform-origin: bottom right;
+}
+#chat.yt-chat.cc[hidden] { display: none !important; }
+#chat.yt-chat.cc.open51 { animation: rg-ani-chat-in .24s cubic-bezier(.2,.8,.2,1) both; }
+#chat.yt-chat.cc.rg-ani-chat-closing { animation: rg-ani-chat-out .17s ease both; }
+@keyframes rg-ani-chat-in { from { opacity: 0; transform: translateY(14px) scale(.985); } to { opacity: 1; transform: none; } }
+@keyframes rg-ani-chat-out { to { opacity: 0; transform: translateY(12px) scale(.985); } }
+#chat.yt-chat.cc .cc-head { height: 56px; padding: 0 10px 0 16px; border-bottom: 1px solid var(--cc-line); background: rgba(255,255,255,.012); }
+#chat.yt-chat.cc .cc-head__title { color: #f2f2f4; font-size: 15px; font-weight: 650; }
+#chat.yt-chat.cc .cc-head__sub { color: #9898a0; font-size: 12px; }
+#chat.yt-chat.cc .cc-head__dot { background: #58a77a; box-shadow: 0 0 0 2px rgba(88,167,122,.16); }
+#chat.yt-chat.cc .cc-iconbtn { color: #c7c7ce; }
+#chat.yt-chat.cc .cc-iconbtn:hover { background: rgba(255,255,255,.08); color: #fff; }
+#chat.yt-chat.cc .cc-rooms { display: flex; flex: none; align-items: center; gap: 6px; padding: 9px 12px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--cc-line); background: transparent; }
+#chat.yt-chat.cc .cc-rooms::-webkit-scrollbar { display: none; }
+#chat.yt-chat.cc .cc-rooms .chip { height: 30px !important; padding: 0 12px !important; border: 1px solid rgba(255,255,255,.075) !important; border-radius: 999px !important; background: rgba(255,255,255,.045) !important; color: #bcbcc4 !important; box-shadow: none !important; font: 600 12px/1 var(--f,system-ui) !important; white-space: nowrap; }
+#chat.yt-chat.cc .cc-rooms .chip.on { border-color: rgba(255,255,255,.12) !important; background: rgba(255,255,255,.13) !important; color: #f1f1f3 !important; }
+#chat.yt-chat.cc .cc-body { display: flex; flex: 1 1 auto; min-height: 0; flex-direction: column; overflow: hidden; }
+#chat.yt-chat.cc .cc-pins { flex: none; border-bottom: 1px solid var(--cc-line); background: rgba(255,255,255,.035); }
+#chat.yt-chat.cc .cc-pin { display: flex; align-items: center; gap: 8px; padding: 8px 14px; color: #c7c7ce; font-size: 12px; line-height: 17px; }
+#chat.yt-chat.cc .cc-pin b { color: #ededf0; font-weight: 600; }
+#chat.yt-chat.cc .cc-pin > i { color: #aaaeb6; }
+#chat.yt-chat.cc .cc-list { display: flex; flex: 1 1 auto; min-height: 0; flex-direction: column; gap: 0; overflow-y: auto; overscroll-behavior: contain; padding: 10px 0 12px; background: transparent; }
+#chat.yt-chat.cc .cc-row { padding: 4px 13px; gap: 11px; }
+#chat.yt-chat.cc .cc-row:not(.is-grouped) { margin-top: 8px; }
+#chat.yt-chat.cc .cc-row.is-own { background: rgba(255,255,255,.025); }
+#chat.yt-chat.cc .cc-av { width: 34px; padding-top: 2px; }
+#chat.yt-chat.cc .cc-av .av { display: grid; width: 32px; height: 32px; place-items: center; border-radius: 50%; font-size: 12px; font-weight: 650; }
+#chat.yt-chat.cc .cc-main { flex: 1; min-width: 0; }
+#chat.yt-chat.cc .cc-head-line { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 7px; row-gap: 1px; margin-bottom: 2px; }
+#chat.yt-chat.cc .cc-name { color: #e6e6e9; font-size: 12.5px; font-weight: 650; cursor: default; }
+#chat.yt-chat.cc .cc-name:hover { text-decoration: none; }
+#chat.yt-chat.cc .cc-guest-tag { margin-left: 4px; color: #85858d; font-size: 10px; font-style: normal; font-weight: 500; }
+#chat.yt-chat.cc .cc-stamp { color: #777780; font-size: 10.5px; }
+#chat.yt-chat.cc .cc-text { display: block; color: #d4d4d9; font-size: 13.5px; line-height: 1.48; overflow-wrap: anywhere; }
+#chat.yt-chat.cc .cc-text p { margin: 0; }
+#chat.yt-chat.cc .cc-text .gif51 { display: block; max-width: min(100%,260px); max-height: 240px; margin-top: 4px; border: 1px solid var(--cc-line); border-radius: 10px; object-fit: contain; }
+#chat.yt-chat.cc .cc-empty { margin: auto; padding: 30px 20px; color: var(--cc-muted); text-align: center; }
+#chat.yt-chat.cc .cc-foot { flex: none; padding: 9px 12px calc(9px + env(safe-area-inset-bottom,0px)); border-top: 1px solid var(--cc-line); background: rgba(255,255,255,.012); }
+#chat.yt-chat.cc .cc-box { display: flex; align-items: center; gap: 4px; padding: 4px 5px; border: 1px solid rgba(255,255,255,.09); border-radius: 14px; background: #141416; }
+#chat.yt-chat.cc .cc-box:focus-within { border-color: rgba(255,255,255,.22); }
+#chat.yt-chat.cc .cc-input { min-height: 34px; max-height: 110px; padding: 7px 5px; color: #ededf0; font: 14px/20px var(--f,system-ui); }
+#chat.yt-chat.cc .cc-input::placeholder { color: #777780; }
+#chat.yt-chat.cc .cc-box .cc-iconbtn { width: 32px; height: 32px; border-radius: 9px; }
+#chat.yt-chat.cc .cc-send { background: #c4c7cd !important; color: #151518 !important; }
+#chat.yt-chat.cc .cc-send:hover:not(:disabled) { background: #e1e2e6 !important; }
+#chat.yt-chat.cc .cc-guest { padding: 14px 16px calc(14px + env(safe-area-inset-bottom,0px)); border-top: 1px solid var(--cc-line); color: #a2a2aa; font-size: 13px; }
+#chat.yt-chat.cc .cc-guest a.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 32px; margin-left: 8px; padding: 0 13px; border: 1px solid rgba(255,255,255,.1); border-radius: 999px; background: rgba(255,255,255,.09); color: #eee; font-size: 12px; text-decoration: none; }
+@media (max-width: 639px) {
+  #chat.yt-chat.cc { top: calc(var(--sat, env(safe-area-inset-top,0px)) + 68px) !important; left: 8px !important; right: 8px !important; bottom: calc(82px + env(safe-area-inset-bottom,0px)) !important; width: auto !important; height: auto !important; max-height: calc(100dvh - 158px) !important; border-radius: 22px !important; transform-origin: bottom center; }
+  #chat.yt-chat.cc .cc-head { height: 54px; padding-left: 14px; }
+  #chat.yt-chat.cc .cc-row { padding-right: 11px; padding-left: 11px; }
+  #chat.yt-chat.cc .cc-foot { padding-bottom: 8px; }
+  #chat.yt-chat.cc.keyboard-open { top: calc(var(--sat, env(safe-area-inset-top,0px)) + 8px) !important; bottom: 8px !important; max-height: none !important; }
+}
+@media (max-width: 639px) and (max-height: 680px) {
+  #chat.yt-chat.cc { top: calc(var(--sat, env(safe-area-inset-top,0px)) + 58px) !important; bottom: calc(74px + env(safe-area-inset-bottom,0px)) !important; max-height: calc(100dvh - 132px) !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #chat.yt-chat.cc.open51, #chat.yt-chat.cc.rg-ani-chat-closing { animation: none !important; }
+}
+
+/* Search: lower the saturation/contrast and bring back the springy mobile open animation. */
+html.app-android body .pal { background: rgba(0,0,0,.48) !important; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+html.app-android body .pal-box { background: rgba(23,23,26,.94) !important; border-color: rgba(255,255,255,.085) !important; box-shadow: 0 28px 76px rgba(0,0,0,.58), inset 0 1px 0 rgba(255,255,255,.045) !important; -webkit-backdrop-filter: blur(26px) saturate(1.08); backdrop-filter: blur(26px) saturate(1.08); }
+html.app-android body .pal-in { border-bottom-color: rgba(255,255,255,.07) !important; color: #c3c4ca !important; }
+html.app-android body .pal-in input { color: #ededf0 !important; }
+html.app-android body .pal-k { color: #96969e !important; letter-spacing: .09em !important; }
+html.app-android body .pal-r { color: #e0e0e4 !important; transition: background .16s ease, transform .16s ease !important; }
+html.app-android body .pal-r img { filter: saturate(.88); }
+html.app-android body .pal-r.on, html.app-android body .pal-r:hover { background: rgba(255,255,255,.055) !important; box-shadow: none !important; }
+html.app-android body .pal-r:active { transform: scale(.99); }
+html.app-android body .pal-dub { color: #c1c2c8 !important; background: rgba(255,255,255,.06) !important; }
+html.app-android body .pal-r .k-score { background: rgba(255,255,255,.075) !important; color: #d1d1d6 !important; }
+html.app-android body .pal-r .k-score svg { color: #b9b3a5 !important; }
+html.app-android body .pal-more { color: #d2d2d8 !important; background: rgba(255,255,255,.055) !important; }
+html.app-android body .pal-foot { border-top-color: rgba(255,255,255,.07) !important; }
+@keyframes rg-search-desktop-in { from { opacity: 0; transform: translateY(8px) scale(.985); } to { opacity: 1; transform: none; } }
+@keyframes rg-search-sheet-in { from { opacity: 0; transform: translateY(28px) scale(.985); } to { opacity: 1; transform: none; } }
+@keyframes rg-search-sheet-out { to { opacity: 0; transform: translateY(24px) scale(.99); } }
+@keyframes rg-search-ring { 0% { opacity: .28; transform: scale(.72); } 100% { opacity: 0; transform: scale(1.7); } }
+@keyframes rg-search-icon { 0% { transform: scale(.84) rotate(-12deg); } 100% { transform: scale(1) rotate(0); } }
+html.app-android body #hdr.sitebar.rg-ani-port .sitebar__search { position: relative; isolation: isolate; overflow: visible; }
+@media (max-width: 639px) {
+  html.app-android body .pal { align-items: flex-end !important; padding: 0 !important; background: rgba(0,0,0,.44) !important; }
+  html.app-android body .pal-box { position: relative; width: 100% !important; max-width: none !important; max-height: min(82dvh,720px) !important; margin: 0 !important; padding-top: 13px; padding-bottom: env(safe-area-inset-bottom,0px); border-radius: 23px 23px 0 0 !important; animation: rg-search-sheet-in .34s cubic-bezier(.22,1,.36,1) both !important; }
+  html.app-android body .pal-box::before { content: ""; position: absolute; top: 6px; left: 50%; width: 34px; height: 4px; border-radius: 99px; background: rgba(255,255,255,.19); transform: translateX(-50%); pointer-events: none; }
+  html.app-android body .pal.out .pal-box { animation: rg-search-sheet-out .18s ease both !important; }
+  html.app-android body .pal-in { height: 57px; padding: 0 15px; }
+  html.app-android body .pal-in input { font-size: 16px !important; }
+  html.app-android body .pal-body { padding: 6px 10px 12px; overscroll-behavior: contain; }
+  html.app-android body .pal-r { gap: 11px; padding: 8px 9px; border-radius: 12px; }
+  html.app-android body .pal-r img { width: 38px; height: 54px; }
+  html.app-android body .pal-foot { padding: 8px 14px; }
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search::after { content: "" !important; display: block !important; position: absolute; z-index: -1; inset: 4px; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; opacity: 0; transform: scale(.72); pointer-events: none; }
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search.rg-search-pulse::after { animation: rg-search-ring .52s cubic-bezier(.2,.8,.2,1) both; }
+  html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port .sitebar__search.rg-search-pulse > svg { animation: rg-search-icon .34s cubic-bezier(.2,.8,.2,1) both; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.app-android body .pal, html.app-android body .pal-box, html.app-android body #hdr.sitebar.rg-ani-port .sitebar__search.rg-search-pulse::after { animation: none !important; }
+}
+/* Compact, text-only RE:OTAKU brand. No monogram tile or duplicate SVG logo. */
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand {
+  display: inline-flex !important; align-items: center !important; justify-content: flex-start !important;
+  flex: 0 0 auto !important; width: auto !important; min-width: 0 !important; max-width: max-content !important;
+  height: 30px !important; min-height: 30px !important; padding: 0 !important; margin: 0 auto 0 0 !important;
+  gap: 0 !important; border: 0 !important; border-radius: 0 !important;
+  background: transparent !important; box-shadow: none !important;
+  color: rgba(255,255,255,.94) !important;
+  font: 750 14px/1.05 var(--f, ui-sans-serif, system-ui, sans-serif) !important;
+  letter-spacing: .015em !important; text-decoration: none !important; white-space: nowrap !important;
+  text-shadow: 0 1px 9px rgba(0,0,0,.32) !important;
+}
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand::before,
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand::after,
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand > img { content: none !important; display: none !important; }
+html.app-android:not(.app-tv) body #hdr.sitebar.rg-ani-port > .brand > svg {
+  display: block !important; width: clamp(84px, 23vw, 106px) !important; height: auto !important;
+  flex: 0 0 auto !important; overflow: visible !important;
+  filter: drop-shadow(0 1px 1px #0009) drop-shadow(0 3px 7px #0006);
+}
+
+/* ANI.PM-inspired room selector, toned down for the RE:OTAKU glass palette. */
+html.app-android:not(.app-tv) #chat.yt-chat.cc .cc-rooms {
+  display: flex !important; align-items: center !important; gap: 8px !important;
+  padding: 9px 14px !important; min-height: 48px !important;
+  border-bottom: 1px solid rgba(255,255,255,.075) !important;
+  background: #111113 !important;
+}
+html.app-android:not(.app-tv) #chat.yt-chat.cc .cc-rooms .chip {
+  min-height: 32px !important; padding: 0 13px !important;
+  border: 1px solid rgba(255,255,255,.10) !important; border-radius: 999px !important;
+  background: #1a1a1e !important; color: #c8c8ce !important;
+  box-shadow: none !important; font: 600 13px/1 var(--f, ui-sans-serif, system-ui, sans-serif) !important;
+}
+html.app-android:not(.app-tv) #chat.yt-chat.cc .cc-rooms .chip.on,
+html.app-android:not(.app-tv) #chat.yt-chat.cc .cc-rooms .chip[aria-pressed="true"] {
+  border-color: rgba(255,255,255,.16) !important; background: #29292f !important; color: #fff !important;
+}

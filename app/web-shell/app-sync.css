@@ -1,0 +1,57 @@
+/* RE:OTAKU Unified Sync Hub — Compact Frosted Glass Cards & Official Brand Marks */
+.sy-hub { display: flex; flex-direction: column; gap: 12px; }
+.sy-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+@media (min-width: 680px) { .sy-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.sy-card { background: #14151c; border: 1px solid rgba(255,255,255,.1); border-radius: 20px; padding: 14px; display: flex; flex-direction: column; gap: 11px; }
+.sy-card.hi { border-color: rgba(255,255,255,.26); background: rgba(255,255,255,.075); }
+.sy-ch { display: flex; align-items: center; gap: 10px; }
+.sy-ci { flex: 1; min-width: 0; }
+.sy-ci b { display: block; font-size: 15.5px; font-weight: 700; line-height: 1.2; }
+.sy-ci small { display: block; font-size: 12px; color: rgba(255,255,255,.55); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.sy-logo { width: 38px; height: 38px; border-radius: 11px; display: inline-flex; align-items: center; justify-content: center; flex: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.24), 0 6px 16px rgba(0,0,0,.35); }
+.sy-logo-al { background: #151F2E; border: 1px solid rgba(2,169,255,.35); }
+.sy-logo-mal { background: #2E51A2; border: 1px solid rgba(255,255,255,.18); }
+.sy-logo-sk { background: #0A1424; border: 1px solid rgba(0,229,255,.35); }
+
+.sy-dot { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,.22); flex: none; }
+.sy-dot.on { background: #30d158; box-shadow: 0 0 10px rgba(48,209,88,.65); }
+
+.sy-rows { display: flex; flex-direction: column; gap: 8px; padding-top: 6px; border-top: 1px solid rgba(255,255,255,.07); }
+.sy-r { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13.5px; color: rgba(255,255,255,.84); min-height: 30px; }
+.sy-sw { width: 44px; height: 26px; border-radius: 999px; border: 0; background: rgba(255,255,255,.16); padding: 2px; flex: none; transition: background .18s; }
+.sy-sw i { display: block; width: 22px; height: 22px; border-radius: 50%; background: #fff; transition: transform .18s; }
+.sy-sw.on { background: #30d158; }
+.sy-sw.on i { transform: translateX(18px); }
+
+.sy-creds { display: flex; flex-direction: column; gap: 7px; }
+.sy-creds input { width: 100%; box-sizing: border-box; padding: 9px 12px; border-radius: 11px; border: 1px solid rgba(255,255,255,.13); background: rgba(0,0,0,.3); color: #fff; font-size: 13.5px; outline: 0; }
+.sy-creds input:focus { border-color: rgba(255,255,255,.38); }
+
+.sy-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding-top: 6px; border-top: 1px solid rgba(255,255,255,.07); }
+.sy-st { font-size: 12px; color: rgba(255,255,255,.55); }
+.sy-acts { display: flex; gap: 6px; flex-wrap: wrap; }
+.sy-btn { padding: 7px 13px; border-radius: 999px; border: 1px solid rgba(255,255,255,.15); background: rgba(255,255,255,.08); color: #fff; font-size: 12.5px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; }
+.sy-btn.pri { background: #fff; color: #0b0b0e; border-color: #fff; font-weight: 700; }
+.sy-btn.ghost { background: transparent; border-color: transparent; color: rgba(255,255,255,.58); }
+
+.sy-sec-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.sy-sec-h b { font-size: 15px; font-weight: 700; }
+.sy-sel { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); color: #fff; border-radius: 10px; padding: 4px 10px; font-size: 13px; font-weight: 600; }
+.sy-sel option { background: #14151c; color: #fff; }
+
+.sy-fbar { display: flex; gap: 5px; }
+.sy-fp { padding: 4px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.06); color: rgba(255,255,255,.72); font-size: 11.5px; font-weight: 700; }
+.sy-fp.on { background: #fff; color: #0a0a0d; border-color: #fff; }
+
+.sy-act-list { display: flex; flex-direction: column; gap: 8px; }
+.sy-ai { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 13px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.06); }
+.sy-ai .sy-logo { width: 30px; height: 30px; border-radius: 9px; }
+.sy-ai-t { flex: 1; min-width: 0; }
+.sy-ai-t b { display: block; font-size: 13.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sy-ai-t small { display: block; font-size: 11.5px; color: rgba(255,255,255,.52); }
+.sy-ai-s { width: 22px; height: 22px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; }
+.sy-ai-s.ok { background: rgba(48,209,88,.18); color: #30d158; }
+.sy-ai-s.err { background: rgba(255,69,58,.2); color: #ff453a; }
+.sy-empty { margin: 4px 0; font-size: 13px; color: rgba(255,255,255,.48); text-align: center; padding: 14px 0; }

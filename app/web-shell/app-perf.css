@@ -1,0 +1,916 @@
+/* RE:OTAKU Performance, Zero-Jank Scroll, GPU Skeletons & Interruptible Micro-Animations
+   (Does NOT alter #tabbar visual design or behavior) */
+
+/* 1. Kill 43 expensive per-icon filter: drop-shadow passes in #hdr and ALL scrolling backdrop-filter blurs inside #app (leaves #tabbar untouched) */
+html.app-android:not(.app-tv) body #hdr#hdr#hdr#hdr.hdr :is(button, a, .brand, i, svg) {
+  filter: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app *,
+html.app-android:not(.app-tv) body #app#app#app #hero#hero .cta .ib,
+html.app-android:not(.app-tv) body #app#app#app #hero#hero .cta .ib.big,
+html.app-android:not(.app-tv) body #hdr#hdr,
+html.app-android:not(.app-tv) body #hdr#hdr::before,
+html.app-android:not(.app-tv) body #hdr#hdr *,
+html.app-android:not(.app-tv) body #modal#modal *,
+html.app-android:not(.app-tv) body #chat#chat,
+html.app-android:not(.app-tv) body #chat#chat *,
+html.app-android:not(.app-tv) body #toasts#toasts *,
+html.app-android:not(.app-tv) .cw-x,
+html.app-android:not(.app-tv) :is(.sh102 .sh102-card, .mn102 .mn102-card, body > .qmenu, #modal > .box, #modal > .box.auth99-box, .gh-pb, .gh-net, .rp-return, .gl-pickbar, .watch-language-sheet, .pal, .pal-box) {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+/* Kill desktop hover parallax GPU layers & unused ambient backdrop canvas on Android */
+html.app-android:not(.app-tv) body #app#app#app a.pc > img,
+html.app-android:not(.app-tv) body #app#app#app a.pc > .info {
+  transform: none !important;
+  transition: none !important;
+  will-change: auto !important;
+}
+html.app-android:not(.app-tv) body #app#app > .amb96 {
+  display: none !important;
+}
+/* Stop zombie watch-loader animations once video starts & strip scrolling drop-shadow filters */
+html.app-android:not(.app-tv) body #app#app .rp.started .rpl.rp-mload,
+html.app-android:not(.app-tv) body #app#app .rp.started .rpl.rp-mload * {
+  animation: none !important;
+  will-change: auto !important;
+}
+html.app-android:not(.app-tv) body #app#app :is(.gl-tl, .xw-t img, .wo-logo, .rp-mid .rp-b, .rp-banner-links > button) {
+  filter: none !important;
+}
+html.app-android:not(.app-tv) body .sh102 .sh102-card,
+html.app-android:not(.app-tv) body .mn102 .mn102-card.mn106.mn106,
+html.app-android:not(.app-tv) body > .qmenu.qmenu.qmenu,
+html.app-android:not(.app-tv) #modal > .box.auth99-box,
+html.app-android:not(.app-tv) #hdr.gl-open > .gl-drawer {
+  background: var(--app-surface, #0c0c0e) !important;
+  border-color: var(--app-outline, rgba(255, 255, 255, 0.1)) !important;
+}
+/* Leave #tabbar's frosted glass translucency untouched on >= 6 GB flagships;
+   on <= 4 GB low-RAM GPUs (Mali-G52 / Adreno 610) or manual reduced-blur mode,
+   switch #tabbar::before, [data-r="search"] and .tb68-hide to smoked obsidian translucency to eliminate per-frame GPU blur readback. */
+html.app-android.app-low-ram:not(.app-tv):not(.app-blur-force) body #tabbar#tabbar#tabbar.tabbar.nb102::before,
+html.app-android.app-reduced-blur:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102::before,
+html.app-android.app-low-ram:not(.app-tv):not(.app-blur-force) body #tabbar#tabbar#tabbar.tabbar.nb102 > [data-r="search"],
+html.app-android.app-reduced-blur:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 > [data-r="search"],
+html.app-android.app-low-ram:not(.app-tv):not(.app-blur-force) body #tabbar#tabbar#tabbar.tabbar.nb102 .tb68-hide,
+html.app-android.app-reduced-blur:not(.app-tv) body #tabbar#tabbar#tabbar.tabbar.nb102 .tb68-hide {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  background: rgba(14, 14, 18, 0.94) !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+/* Pure OLED black canvas respecting user's Appearance choice (never punch over native ExoPlayer viewport) */
+html.app-android:not(.app-tv):not(.native-exo-on) body,
+html.app-android[data-app-appearance]:not(.app-tv):not(.native-exo-on) body {
+  background: var(--app-canvas, #000000) !important;
+  background-color: var(--app-canvas, #000000) !important;
+}
+html.app-android:not(.app-tv):not(.native-exo-on) body #app#app,
+html.app-android[data-app-appearance]:not(.app-tv):not(.native-exo-on) body #app#app {
+  background: var(--app-canvas, #000000) !important;
+  background-color: var(--app-canvas, #000000) !important;
+  background-attachment: scroll !important;
+  transition: none !important;
+}
+html.app-android:not(.app-tv) .r100-b,
+html.app-android:not(.app-tv) body .r100-b {
+  display: none !important;
+}
+html.app-android:not(.app-tv) body #app#app > .sec > .sh .more span {
+  background: transparent !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+/* Stabilize watch-page SUB/DUB/Audio segmented row height so pill toggles never jump vertically */
+html.app-android:not(.app-tv) body #app .watch .wx106-row,
+html.app-android:not(.app-tv) body #app .watch .wx106-seg {
+  flex-wrap: nowrap !important;
+  min-height: 40px !important;
+  align-items: center !important;
+}
+html.app-android:not(.app-tv) body #app .watch .wx106-seg > button {
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* 2. Clean CSS containment + paint isolation on clipped cards & content-visibility on vertical lists */
+html.app-android:not(.app-tv) :is(#app > .sec, .pc, .gl-hr, .lc) {
+  content-visibility: visible !important;
+  contain-intrinsic-size: auto !important;
+}
+html.app-android:not(.app-tv) .pc,
+html.app-android:not(.app-tv) .ch-r {
+  contain: layout style !important;
+}
+html.app-android:not(.app-tv) :is(.lc, .xpc, .xf, .ep, .gl-hr, .gc-i, .pal-r, .mg-c) {
+  contain: layout style paint !important;
+}
+html.app-android:not(.app-tv) .xp-grid > .xpc {
+  content-visibility: auto !important;
+  contain-intrinsic-block-size: 210px !important;
+}
+html.app-android:not(.app-tv) :is(.eps > .ep, .eplist .epc) {
+  content-visibility: auto !important;
+  contain-intrinsic-block-size: 84px !important;
+}
+html.app-android:not(.app-tv) :is(.pal-r, .gc-i) {
+  content-visibility: auto !important;
+  contain-intrinsic-block-size: 112px !important;
+}
+html.app-android:not(.app-tv) body #app :is(.rail, .tr-rail, .wo-rail, .gl-tiles, .xp-quick, .xp-sorts, .ch-cols, .l62-rail, .nv-c) {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: none !important;
+  scroll-behavior: auto !important;
+  touch-action: pan-x pan-y !important;
+}
+html.app-android:not(.app-tv) body .xp-feat .xf {
+  box-shadow: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+html.app-android:not(.app-tv) #app img[data-banner-state="ready"][src]:not([src=""]),
+html.app-android:not(.app-tv) #app img[data-banner-state="error"][src]:not([src=""]) {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+html.app-android:not(.app-tv) .cl-c .cl-im {
+  filter: none !important;
+  scale: 1 !important;
+  opacity: .55 !important;
+}
+/* Home Hero: guarantee horizontal swipes work reliably on Android WebView without pointercancel */
+html.app-android:not(.app-tv) #hero {
+  touch-action: pan-y !important;
+  user-select: none;
+  -webkit-user-select: none;
+}
+html.app-android:not(.app-tv) #hero .tlogo {
+  max-height: 92px;
+  max-width: min(86vw, 310px);
+  object-fit: contain;
+}
+html.app-android:not(.app-tv) .lx-art img:not([data-sk="wait"])[src]:not([src=""]),
+html.app-android:not(.app-tv) .lc > img:not([data-banner-state]):not([data-sk="wait"])[src]:not([src=""]) {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+/* Detail page action icon bar: wrap & center cleanly inside viewport (no left/right screen spill when Trailer + Sound + Votes are all present) */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage.dpage .dmain .gl-acts {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 10px !important;
+  overflow-x: visible !important;
+  margin-inline: 0 !important;
+  padding-inline: 0 !important;
+  max-width: 100% !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app .dpage.dpage .dmain .gl-acts .ib.ib {
+  flex: 0 0 44px !important;
+  width: 44px !important;
+  height: 44px !important;
+}
+
+/* 3. Clean dark shadow skeletons across all pages & menus + single-pass smooth image reveal */
+html.app-android:not(.app-tv) .sk,
+html.app-android:not(.app-tv) .xp-sk {
+  position: relative !important;
+  overflow: hidden !important;
+  background: linear-gradient(145deg, #111216 0%, #090a0d 100%) !important;
+  border-radius: 13px !important;
+  border: 0.5px solid rgba(255, 255, 255, 0.06) !important;
+  animation: app-sk-pulse 1.6s ease-in-out infinite !important;
+  box-shadow: none !important;
+}
+html.app-android:not(.app-tv) .sk::after,
+html.app-android:not(.app-tv) .xp-sk::after {
+  display: none !important;
+  animation: none !important;
+}
+@keyframes app-sk-pulse {
+  0%, 100% { opacity: 0.92; }
+  50% { opacity: 0.62; }
+}
+html.app-android:not(.app-tv) .rail.wide .sk {
+  border-radius: 16px !important;
+  aspect-ratio: 1.6 !important;
+}
+html.app-android:not(.app-tv) .gc-i.sk {
+  border-radius: 18px !important;
+  height: 142px !important;
+}
+html.app-android:not(.app-tv) :is(.pc, .lc, .xpc, .xf, .le-art, .lx-art, .gh-hist a, .gh-r, .gc-t) {
+  background-color: #0b0c10 !important;
+}
+html.app-android:not(.app-tv) :is(#app, .sh102, .mn102) :is(a.lc, a.pc, a.xpc, a.xf, .le-art, .lx-art, .gh-hist a, .gc-t):has(> img[data-sk="wait"]),
+html.app-android:not(.app-tv) :is(#app, .sh102, .mn102) a.lc:has(> img[data-banner-state="waiting"]),
+html.app-android:not(.app-tv) :is(#app, .sh102, .mn102) a.lc:has(> img[data-banner-state="pending"]),
+html.app-android:not(.app-tv) :is(#app, .sh102, .mn102) a.xf:has(> img:not([src])),
+html.app-android:not(.app-tv) :is(#app, .sh102, .mn102) a.xf:has(> img[src=""]) {
+  background: linear-gradient(145deg, #121318 0%, #090a0d 100%) !important;
+  box-shadow: inset 0 0 0 .5px rgba(255, 255, 255, 0.06), 0 8px 20px rgba(0, 0, 0, 0.5) !important;
+}
+html.app-android:not(.app-tv) :is(#app, .sh102, .mn102) img[data-sk="wait"],
+html.app-android:not(.app-tv) :is(#app, .sh102, .mn102) img[data-banner-state="waiting"],
+html.app-android:not(.app-tv) :is(#app, .sh102, .mn102) img[data-banner-state="pending"] {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+html.app-android:not(.app-tv) :is(#app, .sh102, .mn102) img[data-sk="ready"],
+html.app-android:not(.app-tv) :is(#app, .sh102, .mn102) img[data-banner-state="ready"] {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: opacity .16s ease-out !important;
+}
+html.app-android:not(.app-tv) #app .rp .rp-pp,
+html.app-android:not(.app-tv) #app .rp .rp-b {
+  transition: transform 80ms ease !important;
+  touch-action: manipulation;
+}
+html.app-android:not(.app-tv) #app .rp .rp-pp:active {
+  transform: scale3d(0.91, 0.91, 1) !important;
+}
+html.app-android:not(.app-tv) body #hdr#hdr.hdr {
+  padding-top: max(var(--sat, env(safe-area-inset-top, 0px)), 28px) !important;
+  min-height: calc(56px + max(var(--sat, env(safe-area-inset-top, 0px)), 28px)) !important;
+}
+html.app-android:not([data-r105="home"]):not([data-r105="title"]):not(.app-tv) body #hdr#hdr.hdr,
+html.app-android:not(.app-tv) body #hdr#hdr.hdr.scrolled,
+html.app-android:not(.app-tv) body #hdr#hdr.hdr.gl-scrolled {
+  background: var(--app-canvas, #000000) !important;
+}
+html.app-android:not(.app-tv) body #hdr#hdr.hdr.gl-away:not(.gl-open) {
+  transform: translateY(calc(-100% - 48px)) !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+html.app-android.app-pip body #hdr#hdr#hdr#hdr.hdr,
+html.app-android.app-pip body #tabbar#tabbar,
+html.app-android.app-pip body #app .wx106-bar,
+html.app-android.app-pip body #app .wx106-row,
+html.app-android.app-pip body #app #wt,
+html.app-android.app-pip body #app .side,
+html.app-android.app-pip body #app .rp-top,
+html.app-android.app-pip body #app .rp-mid,
+html.app-android.app-pip body #app .rp-bot {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+html.app-android:not(.app-tv) body #app .rp .rp-up {
+  max-width: min(92%, 340px) !important;
+  align-items: center !important;
+}
+html.app-android:not(.app-tv) body #app .rp .rp-up-go {
+  position: relative !important;
+  overflow: hidden !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  max-height: 42px !important;
+  white-space: nowrap !important;
+}
+html.app-android:not(.app-tv) body #app .rp .rp-up-ring {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+@keyframes rkGpuShimmer {
+  100% { transform: translate3d(100%, 0, 0); }
+}
+
+/* 4. Interruptible micro-animations on cards and buttons (GPU transform + opacity only) */
+html.app-android:not(.app-tv) .pc,
+html.app-android:not(.app-tv) .mg-c,
+html.app-android:not(.app-tv) .tr-pc,
+html.app-android:not(.app-tv) .ch-1,
+html.app-android:not(.app-tv) .ch-r,
+html.app-android:not(.app-tv) .btn,
+html.app-android:not(.app-tv) .ib,
+html.app-android:not(.app-tv) .gl-row,
+html.app-android:not(.app-tv) .xp-quick button,
+html.app-android:not(.app-tv) .xp-quick a {
+  transition: transform 150ms cubic-bezier(.22, 1, .36, 1), opacity 140ms ease !important;
+  -webkit-tap-highlight-color: transparent;
+}
+html.app-android:not(.app-tv) .pc:active,
+html.app-android:not(.app-tv) .mg-c:active,
+html.app-android:not(.app-tv) .tr-pc:active,
+html.app-android:not(.app-tv) .ch-1:active {
+  transform: scale3d(0.965, 0.965, 1) !important;
+}
+html.app-android:not(.app-tv) .btn:active,
+html.app-android:not(.app-tv) .ib:active,
+html.app-android:not(.app-tv) .xp-quick button:active,
+html.app-android:not(.app-tv) .xp-quick a:active {
+  transform: scale3d(0.93, 0.93, 1) !important;
+}
+html.app-android:not(.app-tv) .gl-row:active,
+html.app-android:not(.app-tv) .ch-r:active {
+  transform: scale3d(0.985, 0.985, 1) !important;
+  opacity: 0.86;
+}
+
+/* Clean crisp Image-7 video player — zero blur over video, sharp top-left title, top-right pinned actions, clean bottom bar */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-hardsub-cv {
+  contain: strict !important;
+  pointer-events: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp :is(.rp-panel, .rp-b, .rp-intro, .rp-nextep, .rp-hud, .rp-auto, .rp-ripple, .rp-up, .rp-resume) {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp .rp-panel {
+  background: rgba(16, 17, 22, 0.94) !important;
+}
+html.app-android:not(.app-tv) .wx106-seg {
+  width: auto !important;
+  max-width: none !important;
+  overflow: visible !important;
+  flex: 0 1 auto !important;
+}
+html.app-android:not(.app-tv) .wx106-seg button {
+  white-space: nowrap !important;
+  padding-inline: 10px !important;
+  font-size: 13px !important;
+}
+html.app-android:not(.app-tv) .wx106-seg [data-p="audio"] {
+  gap: 4px !important;
+  padding-inline: 11px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-dock,
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-mid .rp-b,
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-actions,
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-actions.gl-cap {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-scrim:not(#z#y#x#w#v#u) {
+  background: linear-gradient(180deg, rgba(0, 0, 0, .64) 0%, rgba(0, 0, 0, .14) 24%, transparent 42%, transparent 62%, rgba(0, 0, 0, .28) 76%, rgba(0, 0, 0, .82) 100%) !important;
+}
+/* Top header pinned cleanly: Title + Episode/Sub-Dub top-left, i + Episodes flush top-right (both inline & fullscreen) */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-bot {
+  position: absolute !important;
+  inset: 0 !important;
+  display: grid !important;
+  align-items: end !important;
+  padding: 0 12px 6px !important;
+  pointer-events: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner.fs .rp-bot,
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner.rp-expanded .rp-bot {
+  padding: 0 22px 14px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-dock {
+  position: static !important;
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  padding: 0 !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner:is(.ui, :not(.playing)):not(.resuming, .panel) :is(.rp-bar, .rp-row, .rp-actions, .rp-banner-links) {
+  pointer-events: auto !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-banner-head {
+  position: absolute !important;
+  top: 8px !important;
+  left: 12px !important;
+  right: 10px !important;
+  bottom: auto !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  z-index: 4 !important;
+  pointer-events: none;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner.fs .rp-banner-head,
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner.rp-expanded .rp-banner-head {
+  top: 14px !important;
+  left: 22px !important;
+  right: 20px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-banner-head .rp-title {
+  visibility: visible !important;
+  opacity: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2px !important;
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  text-align: left !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-banner-head .rp-title b {
+  display: block !important;
+  font-size: 13.5px !important;
+  line-height: 1.18 !important;
+  font-weight: 700 !important;
+  color: #fff !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, .8) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-banner-head .rp-title small {
+  display: block !important;
+  font-size: 11px !important;
+  line-height: 1.2 !important;
+  font-weight: 500 !important;
+  color: rgba(255, 255, 255, .78) !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, .8) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner.fs .rp-banner-head .rp-title b,
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner.rp-expanded .rp-banner-head .rp-title b {
+  font-size: 17px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner.fs .rp-banner-head .rp-title small,
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner.rp-expanded .rp-banner-head .rp-title small {
+  font-size: 12.5px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-banner-links:not(#z#y#x#w#v#u) {
+  position: static !important;
+  left: auto !important;
+  right: auto !important;
+  top: auto !important;
+  bottom: auto !important;
+  translate: none !important;
+  transform: none !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 2px !important;
+  flex: 0 0 auto !important;
+  height: auto !important;
+  pointer-events: auto !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-banner-links:not(#z#y#x#w#v#u) > button {
+  width: 34px !important;
+  height: 34px !important;
+  min-width: 34px !important;
+  min-height: 34px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  color: #fff !important;
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, .7)) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-banner-links:not(#z#y#x#w#v#u) > button svg {
+  width: 19px !important;
+  height: 19px !important;
+}
+/* Keep clean streams 100% watermark-free; allow subtle corner shield ONLY when an external watermark is detected (.rp-has-wm) */
+html.app-android:not(.app-tv) body #app#app#app .rp:not(.rp-has-wm) .rp-wm {
+  display: none !important;
+}
+/* Status bar top scrim: keep clock/battery 100% legible over scrolled content */
+html.app-android:not(.app-tv) body .gl-sb {
+  height: calc(var(--sat, env(safe-area-inset-top, 0px)) + 16px) !important;
+  background: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .92) 62%, transparent 100%) !important;
+}
+/* Wide card logos (Latest episodes / Continue watching): clear breathing room above subtitle text */
+html.app-android:not(.app-tv) body #app#app .rail.wide > .lc .gl-tl {
+  max-height: 44px !important;
+  max-width: 62% !important;
+  margin-bottom: 10px !important;
+}
+/* Slim crisp amber-accent scrubber matching Image 7 */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-bar {
+  height: 20px !important;
+  min-height: 20px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-line {
+  height: 3.5px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner.scrub .rp-line {
+  height: 6px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-bar .rp-fill,
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-seg u.p {
+  background: #ff9f0a !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-bar .rp-knob {
+  width: 11px !important;
+  height: 11px !important;
+  margin: -5.5px 0 0 -5.5px !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  box-shadow: 0 0 0 2px rgba(255, 159, 10, .45), 0 1px 5px rgba(0, 0, 0, .6) !important;
+}
+/* Bottom bar row: crisp time + Ends at HH:MM on left, sharp spaced icons + HD badge on right */
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-row {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 6px !important;
+  margin-top: 0 !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-time {
+  display: inline-flex !important;
+  align-items: baseline !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  font-size: 11.5px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  color: #fff !important;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, .75) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-time strong,
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-time small {
+  font-size: 11.5px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-time .rp-time-divider {
+  padding: 0 3px !important;
+  opacity: .55 !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner:not(.fs):not(.rp-expanded) .rp-time .rp-ends {
+  display: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-time .rp-ends {
+  color: rgba(255, 255, 255, .68) !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  margin-left: 6px !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-actions {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0 !important;
+  flex: 0 0 auto !important;
+  padding: 0 !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-actions .rp-b {
+  position: relative !important;
+  width: 34px !important;
+  height: 34px !important;
+  min-width: 34px !important;
+  min-height: 34px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  color: #fff !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-actions .rp-b svg {
+  width: 19px !important;
+  height: 19px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-actions .rp-shd.on {
+  color: #ff9f0a !important;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 159, 10, .82) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-actions .rp-set[data-hd]::after {
+  content: attr(data-hd);
+  position: absolute;
+  top: 2px;
+  right: 0;
+  padding: 1px 3px;
+  border-radius: 3.5px;
+  background: #ff9f0a;
+  color: #0b0b0d;
+  font: 800 7.5px/1.1 system-ui, sans-serif;
+  letter-spacing: .02em;
+  pointer-events: none;
+}
+html.app-android:not(.app-tv) body #app#app#app#app#app#app#app .rp.rp-banner .rp-actions:has(.rp-set[data-hd]) .rp-resolution {
+  display: none !important;
+}
+/* Keep Skip Intro & Start From Beginning tucked cleanly above the scrubber (never colliding with top title or bar) */
+html.app-android:not(.app-tv) body #app#app#app#app .rp.rp-banner:not(.fs) .rp-skips {
+  top: auto !important;
+  left: auto !important;
+  right: 12px !important;
+  bottom: calc(var(--rp-seek-clearance, 68px) + 12px) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app .rp.rp-banner:not(.fs) .rp-skips :is(.rp-intro, .rp-auto) {
+  height: 32px !important;
+  min-height: 32px !important;
+  padding: 0 12px !important;
+  font-size: 12px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app .rp.rp-banner .rp-again {
+  top: auto !important;
+  left: 10px !important;
+  bottom: calc(var(--rp-seek-clearance, 56px) + 6px) !important;
+  min-height: 32px !important;
+  padding: 0 12px !important;
+  font-size: 12px !important;
+  background: rgba(16, 17, 22, .82) !important;
+}
+
+/* 5. Uniform, razor-clean, zero-bulk portrait cards across Explore, Library, Turkish, Manga & Home */
+html.app-android:not(.app-tv) body #app#app#app .xp-grid,
+html.app-android:not(.app-tv) body #app#app#app .tr-grid,
+html.app-android:not(.app-tv) body #app#app#app .mg-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 16px 10px !important;
+}
+@media (min-width: 600px) {
+  html.app-android:not(.app-tv) body #app#app#app .xp-grid,
+  html.app-android:not(.app-tv) body #app#app#app .tr-grid,
+  html.app-android:not(.app-tv) body #app#app#app .mg-grid {
+    grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)) !important;
+    gap: 18px 12px !important;
+  }
+}
+html.app-android:not(.app-tv) body #app#app#app .xp-grid {
+  padding: 0 16px !important;
+}
+/* NEVER allow any card to stretch across columns or spawn wide blocks/orphan holes */
+html.app-android:not(.app-tv) body #app#app#app .xp-grid > .xpc,
+html.app-android:not(.app-tv) body #app#app#app .xp-grid > .xpc.xw,
+html.app-android:not(.app-tv) body #app#app#app .tr-grid > .tr-pc,
+html.app-android:not(.app-tv) body #app#app#app .mg-grid > .mg-c {
+  grid-column: span 1 !important;
+  grid-row: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  aspect-ratio: auto !important;
+  height: auto !important;
+  overflow: visible !important;
+  border-radius: 0 !important;
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app .xpc.xw > .xw-t {
+  display: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app .xpc.xw .xpc-i {
+  display: flex !important;
+}
+html.app-android:not(.app-tv) body #app#app#app .xpc::after,
+html.app-android:not(.app-tv) body #app#app#app .tr-pc::before,
+html.app-android:not(.app-tv) body #app#app#app .tr-pc::after {
+  display: none !important;
+}
+/* Strip bulky floating pills off portrait posters — pure untouched artwork, clean title & metadata below */
+html.app-android:not(.app-tv) body #app#app#app :is(.xpc, .pc, .tr-pc, .mg-c) > :is(.rt, .dubb, .xpc-b, .tr-bdg, .pc-top, .xpc-logo, .xpc-logot) {
+  display: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app .xpc > img,
+html.app-android:not(.app-tv) body #app#app#app .xpc.xw > img,
+html.app-android:not(.app-tv) body #app#app#app .tr-pc > img,
+html.app-android:not(.app-tv) body #app#app#app .mg-c > img,
+html.app-android:not(.app-tv) body #app#app#app > .sec:is(.hr-row, .hr-top) .rail > .pc > img {
+  position: relative !important;
+  inset: auto !important;
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 2 / 3 !important;
+  border-radius: 13px !important;
+  object-fit: cover !important;
+  background: #16171d !important;
+  box-shadow: inset 0 0 0 .5px rgba(255, 255, 255, .1) !important;
+  image-rendering: -webkit-optimize-contrast;
+}
+html.app-android:not(.app-tv) body #app#app#app .xpc .xpc-i {
+  position: static !important;
+  display: flex !important;
+  flex-direction: column !important;
+  padding: 7px 1px 0 !important;
+  background: none !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+  gap: 2px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app .xpc h3,
+html.app-android:not(.app-tv) body #app#app#app .tr-pc h3 {
+  width: 100% !important;
+  margin: 0 !important;
+  font-size: 13px !important;
+  font-weight: 650 !important;
+  line-height: 1.24 !important;
+  letter-spacing: -.01em !important;
+  color: #fff !important;
+  display: -webkit-box !important;
+  -webkit-box-orient: vertical !important;
+  -webkit-line-clamp: 1 !important;
+  overflow: hidden !important;
+  text-align: left !important;
+}
+html.app-android:not(.app-tv) body #app#app#app .xpc .xpc-m {
+  display: flex !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 6px !important;
+  font-size: 11.5px !important;
+  color: rgba(235, 235, 245, .56) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app .xpc small {
+  color: rgba(235, 235, 245, .52) !important;
+  font-size: 11.5px !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  max-width: 100% !important;
+}
+/* Responsive rail card sizing so Home/Turkish portrait cards auto-scale cleanly across phone widths */
+html.app-android:not(.app-tv) body #app#app#app > .sec.hr-row .rail {
+  grid-auto-columns: clamp(114px, 31vw, 152px) !important;
+  gap: 10px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app .tr-rail .tr-pc {
+  flex: 0 0 clamp(114px, 31vw, 152px) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app .xp-sk,
+html.app-android:not(.app-tv) body #app#app#app .tr-sk {
+  border-radius: 13px !important;
+  aspect-ratio: 2 / 3 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.app-android:not(.app-tv) .sk::after { animation: none !important; }
+}
+
+/* 6. Tabbar clean sizing (Geist UI restored) + Universal scrollbar suppression + Asap Condensed SUBTITLES ONLY */
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar#tabbar.tabbar.nb102 > a > span,
+html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar#tabbar.tabbar.nb102 > button > span {
+  font-size: 10.5px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.01em !important;
+}
+@media (max-width: 360px) {
+  html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar#tabbar.tabbar.nb102 > a > span,
+  html.app-android:not(.app-tv) body #tabbar#tabbar#tabbar#tabbar.tabbar.nb102 > button > span {
+    font-size: 9.8px !important;
+  }
+}
+
+/* Subtitles ONLY: Asap Condensed Medium (500) + crisp outline & balanced line-height */
+html.app-android:not(.app-tv) body #app#app .rp .rp-subs span,
+html.app-android:not(.app-tv) body #app#app .rp .rp-subprev span {
+  font-family: "Asap Condensed", "Trebuchet MS", "Noto Sans", Roboto, sans-serif !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.018em !important;
+  line-height: 1.24 !important;
+}
+html.app-android:not(.app-tv) body #app#app .rp[data-sw="1"] :is(.rp-subs, .rp-subprev) span {
+  font-weight: 500 !important;
+}
+html.app-android:not(.app-tv) body #app#app .rp[data-sw="2"] :is(.rp-subs, .rp-subprev) span {
+  font-weight: 600 !important;
+}
+
+/* Hide grey Chromium scrollbars on explicit mobile scroll containers (avoid universal * selector) */
+html.app-android:not(.app-tv),
+html.app-android:not(.app-tv) body,
+html.app-android:not(.app-tv) :is(.rail, .tr-rail, .wo-rail, .gl-tiles, .xp-quick, .xp-sorts, .ch-cols, .l62-rail, .nv-c, .rp-panel, .rp-chapter-rail, .sh102-card, .mn102-card, .gl-drawer, .chat-log, .pal-list, .eps, .eplist, .gl-chips, .xp-pills, .tr-pills, .wtools, .eptools) {
+  scrollbar-width: none !important;
+}
+html.app-android:not(.app-tv)::-webkit-scrollbar,
+html.app-android:not(.app-tv) body::-webkit-scrollbar,
+html.app-android:not(.app-tv) :is(.rail, .tr-rail, .wo-rail, .gl-tiles, .xp-quick, .xp-sorts, .ch-cols, .l62-rail, .nv-c, .rp-panel, .rp-chapter-rail, .sh102-card, .mn102-card, .gl-drawer, .chat-log, .pal-list, .eps, .eplist, .gl-chips, .xp-pills, .tr-pills, .wtools, .eptools)::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+/* 7. Mobile Continue Watching & Latest Episodes — Exact v3.1.8 Overlay Logo + Inline 34px Progress Pill beside Episode line */
+html.app-android:not(.app-tv) body #app#app#app > .sec .rail.rail.wide {
+  grid-auto-columns: clamp(248px, 68vw, 320px) !important;
+  gap: 12px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app :is(.rail a.lc.lc, .lfeat a.lc.lc, .lgrid a.lc.lc) {
+  display: block !important;
+  position: relative !important;
+  width: auto !important;
+  height: auto !important;
+  aspect-ratio: 1.6 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 14px !important;
+  background: linear-gradient(145deg, #1b1e26, #111318) !important;
+  box-shadow: none !important;
+  contain: layout style !important;
+}
+html.app-android:not(.app-tv) body #app#app#app :is(.rail a.lc.lc, .lfeat a.lc.lc, .lgrid a.lc.lc) > img {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  aspect-ratio: auto !important;
+  object-fit: cover !important;
+  border-radius: inherit !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app :is(.rail a.lc.lc, .lfeat a.lc.lc, .lgrid a.lc.lc)::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  border-radius: inherit !important;
+  background: linear-gradient(180deg, transparent 34%, rgb(0 0 0 / .84)) !important;
+  box-shadow: inset 0 0 0 .5px rgb(255 255 255 / .14) !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+}
+html.app-android:not(.app-tv) body #app#app#app :is(.rail a.lc.lc, .lfeat a.lc.lc, .lgrid a.lc.lc) :is(.lc-top, .lc-go) {
+  display: none !important;
+}
+html.app-android:not(.app-tv) body #app#app#app :is(.rail a.lc.lc, .lfeat a.lc.lc, .lgrid a.lc.lc) .lc-info {
+  position: absolute !important;
+  z-index: 2 !important;
+  inset: auto 12px 12px !important;
+  display: block !important;
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 0 !important;
+  background: none !important;
+  text-align: left !important;
+}
+html.app-android:not(.app-tv) body #app#app#app :is(.rail a.lc.lc, .lfeat a.lc.lc, .lgrid a.lc.lc) .lc-info img.gl-tl {
+  display: block !important;
+  max-width: 68% !important;
+  max-height: 46px !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 0 5px !important;
+  object-fit: contain !important;
+  object-position: left bottom !important;
+}
+html.app-android:not(.app-tv) body #app#app#app :is(.rail a.lc.lc, .lfeat a.lc.lc, .lgrid a.lc.lc) .lc-info h3 {
+  display: block !important;
+  min-height: 0 !important;
+  margin: 0 0 4px !important;
+  color: #fff !important;
+  font: 700 15.5px/1.2 var(--f) !important;
+  letter-spacing: -0.015em !important;
+  text-align: left !important;
+  text-shadow: 0 2px 10px rgb(0 0 0 / .82) !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+html.app-android:not(.app-tv) body #app#app#app :is(.rail a.lc.lc, .lfeat a.lc.lc, .lgrid a.lc.lc) .lc-info small {
+  display: block !important;
+  margin: 0 !important;
+  padding-top: 0 !important;
+  padding-right: 0 !important;
+  padding-bottom: 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+  color: rgb(255 255 255 / .86) !important;
+  font: 400 12.5px/1.25 var(--f) !important;
+  letter-spacing: 0 !important;
+  text-align: left !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  text-shadow: 0 1px 6px rgb(0 0 0 / .7) !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app a.lc.has-bar .lc-info small,
+html.app-android:not(.app-tv) body #app#app#app#app .rail a.lc.has-bar .lc-info small,
+html.app-android:not(.app-tv) body #app#app#app#app .lfeat a.lc.has-bar .lc-info small,
+html.app-android:not(.app-tv) body #app#app#app#app .lgrid a.lc.has-bar .lc-info small {
+  padding-left: 44px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app#app a.lc:has(.lc-bar) .lc-info small {
+  padding-left: 44px !important;
+}
+html.app-android:not(.app-tv) body #app#app#app :is(.rail a.lc.lc, .lfeat a.lc.lc, .lgrid a.lc.lc) .lc-bar {
+  position: absolute !important;
+  z-index: 3 !important;
+  left: 12px !important;
+  right: auto !important;
+  bottom: 18px !important;
+  top: auto !important;
+  width: 32px !important;
+  height: 3px !important;
+  margin: 0 !important;
+  border-radius: 2px !important;
+  background: rgb(255 255 255 / .32) !important;
+  overflow: hidden !important;
+}
+html.app-android:not(.app-tv) body #app#app#app :is(.rail a.lc.lc, .lfeat a.lc.lc, .lgrid a.lc.lc) .lc-bar i {
+  display: block !important;
+  min-width: 5px !important;
+  height: 100% !important;
+  background: #fff !important;
+  border-radius: 99px !important;
+  box-shadow: none !important;
+}

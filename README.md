@@ -8,6 +8,7 @@ A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows,
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/greenman9909-cmd/Re-Otaku?style=flat-square&label=release&color=111114"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/Android%207%2B%20%C2%B7%20Android%20TV-3ddc84?style=flat-square">
   <a href="https://discord.gg/khRHZhKzeU"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865f2?style=flat-square&logo=discord&logoColor=white"></a>
+  <a href="https://ko-fi.com/maximilian54"><img alt="Support on Ko-fi" src="https://img.shields.io/badge/Ko--fi-support-ff5e5b?style=flat-square&logo=kofi&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -17,6 +18,7 @@ A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows,
   <a href="https://d3rw4zdulobnt0.cloudfront.net/reviews/">Reviews</a> &nbsp;·&nbsp;
   <a href="https://d3rw4zdulobnt0.cloudfront.net/ios/">iOS</a> &nbsp;·&nbsp;
   <a href="https://discord.gg/khRHZhKzeU">Discord</a> &nbsp;·&nbsp;
+  <a href="https://ko-fi.com/maximilian54">Ko-fi</a> &nbsp;·&nbsp;
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
 </p>
 
@@ -105,12 +107,14 @@ See the [v4.2.6 release notes](https://github.com/greenman9909-cmd/Re-Otaku/rele
 
 <p align="center">
   <a href="https://discord.gg/khRHZhKzeU"><img src="https://img.shields.io/badge/Join%20the%20Discord-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the RE:OTAKU Discord" /></a>
+  <a href="https://ko-fi.com/maximilian54"><img src="https://img.shields.io/badge/Support%20on%20Ko--fi-ff5e5b?style=for-the-badge&logo=kofi&logoColor=white" alt="Support RE:OTAKU on Ko-fi" /></a>
 </p>
 
 The [Discord server](https://discord.gg/khRHZhKzeU) is where releases land first: release notes, iOS TestFlight updates, beta AI sync feedback, and answers from other users. The app is free, with no paywall or account gate.
 
 - **Need help?** Ask in Discord or [open an issue](https://github.com/greenman9909-cmd/Re-Otaku/issues) with your device model, Android version, app version, and steps to reproduce.
 - **Tried RE:OTAKU?** Leave a [review](https://d3rw4zdulobnt0.cloudfront.net/reviews/) and tell the next person how it runs.
+- **Like the app?** It stays free. If you want to support development, you can [buy me a coffee on Ko-fi](https://ko-fi.com/maximilian54).
 - **Security:** please follow [SECURITY.md](SECURITY.md) instead of posting details publicly.
 
 ## Verify a download

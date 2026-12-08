@@ -28,6 +28,12 @@ A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows,
   <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-Film-1080p.mp4"><b>Watch the 36-second 4.2.6 film</b></a> · narrated in Latin American Spanish · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-Film-4K-HDR10.mp4">4K HDR10</a></sub>
 </p>
 
+<p align="center">
+  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-OLED-Film-1080p.mp4"><img src="media/reotaku-4.2.6-oled.webp" width="860" alt="RE:OTAKU 4.2.6 OLED film: a scan line marks the pure-black pixels of the real Browse screen, 41.1 percent of which switch off" /></a>
+  <br>
+  <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-OLED-Film-1080p.mp4"><b>Watch the OLED edition</b></a> · 39 seconds · narrated in English · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-OLED-Film-4K-HDR10.mp4">4K HDR10</a></sub>
+</p>
+
 **Current version: 4.2.6** (Android phone, tablet &amp; Android TV) · Android 7 or later · Free · No account required.
 
 RE:OTAKU brings **Anime, Movies, TV Shows, Turkish Dramas, real 4K UHD (2160p) cinema, and a full Manhwa &amp; Manga hub** into one pure OLED-black app built for both **Android Phone** and **Android TV**. Version `4.2.6` introduces **AI-Based Audio Latino Synchronization (Beta)** — allowing you to watch full **4K and 1080p HD streams in Spanish** with automatic on-device timing alignment (continuously training and expanding to more languages soon) — alongside major Android TV movie reliability upgrades, sub-second auto-Spanish subtitles with character-name protection, unified hardsub typography, and VPN compatibility improvements.

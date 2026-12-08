@@ -15,15 +15,15 @@ A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows,
 <p align="center">
   <a href="https://reotaku.com/">Website</a> &nbsp;·&nbsp;
   <a href="https://reotaku.com/download/">Download</a> &nbsp;·&nbsp;
-  <a href="DESIGN_GUIDE.md">Design Guide</a> &nbsp;·&nbsp;
-  <a href="ARCHITECTURE.md">Architecture &amp; Add-ons</a> &nbsp;·&nbsp;
+  <a href="docs/DESIGN_GUIDE.md">Design Guide</a> &nbsp;·&nbsp;
+  <a href="docs/ARCHITECTURE.md">Architecture</a> &nbsp;·&nbsp;
   <a href="https://reotaku.com/changelog/">Change Logs</a> &nbsp;·&nbsp;
   <a href="https://reotaku.com/ios/">iOS</a> &nbsp;·&nbsp;
   <a href="https://discord.gg/khRHZhKzeU">Discord</a> &nbsp;·&nbsp;
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
 </p>
 
-> **Open-Core Source Code Notice:** RE:OTAKU is now open-sourced for community auditing, inspiration, forks, and contributions (maintained at a steady pace). **Private media sources, external API keys, and internal security modules are intentionally not included in this repository to prevent DMCA takedowns.** Explore the full client shell in [`app/`](app/), read the [RE:OTAKU Design Guide](DESIGN_GUIDE.md), or connect your own legal media provider / compatible `manifest.json` add-on via [`ARCHITECTURE.md`](ARCHITECTURE.md).
+> **Open-Core Architecture:** RE:OTAKU is an open-core, multi-platform media engineering project combining **Java 17 + Media3 ExoPlayer**, **on-device DSP audio cross-correlation**, **Rust WebAssembly subtitle alignment**, and dual **Android Phone & 10-foot Android TV** shells. **Private media sources, API keys, and internal security modules are intentionally excluded from this repository to prevent DMCA takedowns.** Explore [`android/`](android/), [`rust/`](rust/), [`shells/`](shells/), and [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) to audit, build, fork, or connect your own legal media providers and `manifest.json` add-ons.
 
 <p align="center">
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-Film-1080p.mp4"><img src="media/reotaku-4.2.6-build.webp" width="860" alt="RE:OTAKU 4.2.6 launch film: agent cursors build the real Android TV and phone home screens from scratch" /></a>
@@ -65,14 +65,19 @@ Sizes refer to the versions linked above. [reotaku.com/download](https://reotaku
 
 On a phone, download the APK and open it. Android may ask you to allow installs from your browser or file manager. On TV, open [reotaku.com/tv](https://reotaku.com/tv/) in Downloader and pick the TV build. On iOS, sideload `reotaku-ios.ipa` via AltStore, SideStore, or Sideloadly. Install updates over the same package to keep your local library, history, and settings intact.
 
-## Open-Core Source Code &amp; Design System
+## Engineering &amp; Open-Core Architecture
 
-Developers can inspect, fork, learn from, and contribute to the RE:OTAKU client:
+| Module | Stack | Responsibility |
+| --- | --- | --- |
+| [`android/app/`](android/app/) | Java 17 · AndroidX Media3 · ExoPlayer | Dual Phone/TV host (`WebActivity`), hardware 4K HDR10/DV playback & 1080p step-down (`TvPlayer`), local origin router (`LocalOrigin`), LAN/DLNA cast (`LanCastBridge`), `ExtensionHost`, ML Kit `CaptionTranslator`, signed OTA `Updater` |
+| [`android/streamCore/`](android/streamCore/) | Java 17 · Android `MediaCodec` DSP | Zero-cache 100 Hz RMS cross-correlation audio aligner (`AudioSyncAligner`) + clean `ReotakuSources` public provider contract |
+| [`rust/subtitle-sync/`](rust/subtitle-sync/) | Rust · `wasm32-unknown-unknown` | High-speed `.srt`/`.vtt`/`.ass` parser, cleaner & ±60-second cross-track subtitle timeline alignment |
+| [`shells/phone/`](shells/phone/) &amp; [`shells/tv/`](shells/tv/) | ES2022 · CSS · Canvas Hardsubs | Pure OLED Phone interface + 1920×1080 D-pad Android TV shell with 12-language localization |
+| [`extensions/`](extensions/) | JS · `manifest.json` | Reference add-on extension integration |
+| [`docs/DESIGN_GUIDE.md`](docs/DESIGN_GUIDE.md) | RE:OTAKU Design System | OLED color hierarchy, `Geist` typography, 60 FPS GPU budgets, TV focus choreography & transparent video punch-through |
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Build &amp; System Guide | Module topology, local Gradle compile steps, and external `manifest.json` add-on protocol |
 
-- **[`app/`](app/):** Full Android Phone &amp; Android TV host (`WebActivity`, `TvPlayer` Media3 ExoPlayer, `AudioSyncAligner` DSP audio synchronization, `LanCastBridge`, `ExtensionHost`, `web-shell/`, `tv-shell/`, and `rust/subtitle-sync/` Rust WASM subtitle engine).
-- **[`DESIGN_GUIDE.md`](DESIGN_GUIDE.md):** Complete **RE:OTAKU Design** system — OLED pure-black color ladder, `Geist` typography, 60 FPS low-RAM GPU budgeting, Android TV 10-foot D-pad focus choreography, and transparent native video punch-through.
-- **[`ARCHITECTURE.md`](ARCHITECTURE.md):** System architecture, local Gradle compile steps, and how to plug in your own legal media provider or compatible `manifest.json` add-on.
-- **[`LICENSE`](LICENSE):** Source-Available license (free to read, audit, build, and get inspired by; RE:OTAKU brand/trademark reserved; private media sources excluded to prevent DMCA takedowns).
+Licensed under the [RE:OTAKU Open-Core &amp; Source-Available License](LICENSE) — open to audit, fork, build, contribute, and draw design inspiration from; private media sources omitted to prevent DMCA takedowns.
 
 ## A closer look (RE:OTAKU 4.2.6)
 
@@ -130,7 +135,7 @@ See the [v4.2.6 release notes](https://github.com/greenman9909-cmd/Re-Otaku/rele
 The [Discord server](https://discord.gg/khRHZhKzeU) is where releases land first: release notes, iOS TestFlight updates, beta AI sync feedback, and answers from other users. The app is free, with no paywall or account gate.
 
 - **Need help?** Ask in Discord or [open an issue](https://github.com/greenman9909-cmd/Re-Otaku/issues) with your device model, Android version, app version, and steps to reproduce.
-- **Tried RE:OTAKU?** Leave a [review](https://d3rw4zdulobnt0.cloudfront.net/reviews/) and tell the next person how it runs.
+- **Tried RE:OTAKU?** Leave a [review](https://reotaku.com/reviews/) and tell the next person how it runs.
 - **Like the app?** It stays free. If you want to support development, you can [buy me a coffee on Ko-fi](https://ko-fi.com/maximilian54).
 - **Security:** please follow [SECURITY.md](SECURITY.md) instead of posting details publicly.
 
@@ -150,12 +155,12 @@ Only compare checksums for the version you downloaded. The [verification guide](
 
 ## About this repository
 
-This is the public release and transparency repository: APK releases, checksums, screenshots, documentation, verification tools, and the download website's source in [website/](website/).
+This is the official open-core repository for RE:OTAKU: the native Android Phone &amp; Android TV host ([`android/`](android/)), Rust WebAssembly subtitle alignment crate ([`rust/`](rust/)), Phone &amp; TV UI shells ([`shells/`](shells/)), reference extension ([`extensions/`](extensions/)), engineering &amp; design documentation ([`docs/`](docs/)), verification utilities ([`tools/`](tools/)), and public website ([`website/`](website/)).
 
-The application engine, source resolver and player implementation remain proprietary. Cloning this repository does not build the Android app. Public availability does not grant rights to reuse proprietary app content; see [LICENSE](LICENSE).
+Private media source modules, third-party API keys, signing keystores, and internal security modules are intentionally omitted to prevent DMCA takedowns. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for local compilation and external `manifest.json` add-on integration, and [LICENSE](LICENSE) for usage terms.
 
-RE:OTAKU does not host video. Playback sources are third-party services and availability can change. Titles and artwork belong to their respective owners. This product uses the TMDB API but is not endorsed or certified by TMDB.
+RE:OTAKU does not host video. Titles and artwork belong to their respective owners. This product uses the TMDB API but is not endorsed or certified by TMDB.
 
-Website privacy, including the aggregate download counter and public reviews, is described at [the website privacy page](https://d3rw4zdulobnt0.cloudfront.net/privacy.html).
+Website privacy is described at [reotaku.com/privacy.html](https://reotaku.com/privacy.html).
 
 <p align="center"><sub>Made for people who love anime.</sub></p>

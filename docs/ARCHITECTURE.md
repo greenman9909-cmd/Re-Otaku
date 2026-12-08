@@ -1,37 +1,82 @@
-# Arquitectura (alto nivel)
+# RE:OTAKU Open-Core Architecture
 
-Este documento describe **qué hace** cada capa por encima del detalle de implementación. Los nombres de
-archivos, los endpoints internos, las claves y la lógica del resolver no se publican.
+This public repository contains the **open-core Android Phone, Android TV, and Rust subtitle-sync client** for RE:OTAKU.
 
-## Capas
+> **Important (DMCA & Compliance Notice):** Private media source modules, third-party API credentials, signing keystores, and internal security/anti-abuse modules are **intentionally excluded** from this public repository to prevent DMCA takedowns and protect the project. All source hooks are exposed through clean stub interfaces (`ReotakuSources.java`) and the `ExtensionHost` add-on system so developers can audit the client, build locally, or connect their own legal media providers.
 
-1. **Cáscara nativa.** Una única pantalla de Android que carga la interfaz desde dentro del propio APK y
-   resuelve los enlaces entrantes de la app. En Android moderno sirve los archivos desde un origen local
-   propio, así que la interfaz no depende de ninguna web externa.
-2. **Motor de interfaz.** Paquete de módulos pequeños sin framework, cargados en orden, con el estado en
-   memoria y persistencia local. El diseño va en capas de CSS, de forma que se puede cambiar el aspecto sin
-   tocar la lógica.
-3. **Catálogo.** Metadatos de AniList y TMDB, normalizados a un modelo único: ficha, temporadas, episodios,
-   títulos y sinopsis en español, y arte en buena resolución.
-4. **Resolver de fuentes.** Comprueba qué servidores responden para un episodio, descarta los que fallan,
-   elige según idioma y calidad, y puede cambiar de fuente a mitad de reproducción sin salir del episodio.
-5. **Reproductor.** HLS propio con controles, salto de opening, siguiente episodio, temporizador y
-   subtítulos en español; si la fuente no da HLS compatible, se usa un reproductor alternativo.
-6. **Memoria local.** Biblioteca, historial, progreso, ajustes y descargas en el almacenamiento privado de
-   la app. Sin cuenta.
+---
 
-## Decisiones que se notan al usarla
+## 1. Repository Layout
 
-- **Todo dentro del APK.** Arranca sin red y sin cargar una web: la interfaz ya está ahí.
-- **Listas por partes.** Las series largas cargan episodios en bloques y las imágenes sólo cuando van a
-  verse, para que el scroll no se atragante.
-- **Pausa al salir del reproductor.** Si abres los comentarios o vuelves a la ficha, el vídeo espera y se
-  reanuda al volver.
-- **Bloqueo de anuncios y pop-ups** en cualquier marco incrustado, no sólo en la página principal.
+```text
+Re-Otaku/
+├── android/
+│   ├── app/                      # Native Android Phone & Android TV host (Java 17, Media3 ExoPlayer, WebView bridge)
+│   │   └── src/main/java/com/reotaku/app/
+│   │       ├── WebActivity.java        # Dual Phone/TV activity, insets, PiP, fullscreen, boot watchdog
+│   │       ├── TvPlayer.java           # Native Media3 ExoPlayer, HDR10/DV, 4K->1080p step-down, OffsetMediaSource
+│   │       ├── LocalOrigin.java        # In-process local origin router & multi-layer caching
+│   │       ├── ExtensionHost.java      # External add-on & manifest.json plugin runtime
+│   │       ├── CaptionTranslator.java  # On-device ML Kit / progressive subtitle translation pipeline
+│   │       ├── LanCastBridge.java      # LAN Wi-Fi TV Receiver & SSDP/DLNA casting
+│   │       └── Updater.java            # Signed GitHub Releases OTA updater
+│   └── streamCore/               # Modular media provider layer (AudioSyncAligner DSP + public ReotakuSources contract)
+│       └── src/main/java/com/reotaku/app/
+│           ├── AudioSyncAligner.java   # Zero-cache DSP 100 Hz RMS cross-correlation audio aligner
+│           └── ReotakuSources.java     # Public stub interface (private media sources omitted)
+├── rust/
+│   └── subtitle-sync/            # Rust WebAssembly crate for subtitle parsing, cleaning & ±60s timeline sync
+├── shells/
+│   ├── phone/                    # Android Phone UI shell, player controls, library, sync & OLED themes
+│   └── tv/                       # Android TV 10-foot D-pad UI shell, captions & 12-language i18n
+├── extensions/
+│   └── mangadex/                 # Reference external extension package
+├── docs/
+│   ├── ARCHITECTURE.md           # System architecture & build guide (this document)
+│   ├── DESIGN_GUIDE.md           # RE:OTAKU Design system & 60 FPS GPU/TV engineering rules
+│   ├── PERMISSIONS.md            # Android permissions audit
+│   ├── PRIVACY.md                # Privacy specification
+│   └── VERIFY.md                 # APK SHA-256 & signing certificate verification
+├── tools/                        # Asset bundlers & APK verification utilities
+└── website/                      # Public download & documentation site (https://reotaku.com)
+```
 
-## Qué no se publica y por qué
+---
 
-El motor, el resolver y el reproductor son la ventaja de la app: el resolver es lo que la mantiene viva
-cuando una fuente cae, y el motor es donde está el trabajo de rendimiento. Publicarlos convertiría el
-proyecto en un clon en una semana y en un objetivo fácil para quien quiere reempaquetarlo. El APK se
-distribuye como aplicación terminada y este repositorio documenta su comportamiento, no su interior.
+## 2. Key Technical Subsystems
+
+### Native Media3 ExoPlayer (`TvPlayer.java`)
+- Unified hardware playback engine shared across Android Phone and Android TV.
+- Supports instant multi-audio track switching, HDR10 / HLG / Dolby Vision on compatible displays, automatic 4K → 1080p step-down on non-4K decoders, and an automatic compatibility `TextureView` fallback for budget TV boxes/projectors.
+- `OffsetMediaSource` latches external audio-sync offsets safely on the playback thread during seek/prepare without triggering `AudioSink` discontinuities.
+
+### Zero-Cache On-Device Audio Sync (`AudioSyncAligner.java`)
+- Pure signal-processing (DSP) engine with **zero `ffmpeg`, zero Python, and zero disk cache**.
+- Decodes short chunked audio slices from the primary video stream and external audio track via Android `MediaExtractor` + `MediaCodec` into **100 Hz RMS energy envelopes**, then runs normalized cross-correlation to compute exact intro/cut alignment offsets in milliseconds.
+
+### Rust WebAssembly Subtitle Engine (`rust/subtitle-sync/`)
+- Compiles to WebAssembly (`wasm32-unknown-unknown`) for fast cue parsing (`.srt`, `.vtt`, `.ass`), timing cleanup, and ±60-second cross-track subtitle synchronization.
+
+### Add-ons & External `manifest.json` Extensions (`ExtensionHost.java` + `app-ext.js`)
+- Supports connecting external **catalog and stream add-ons** via standard `manifest.json` endpoints directly inside the app's **Sources & Add-ons** screen.
+- Developers can either:
+  1. Connect any legal self-hosted `manifest.json` add-on URL at runtime (no recompile required), or
+  2. Implement the clean methods in `android/streamCore/src/main/java/com/reotaku/app/ReotakuSources.java` to wire a custom native provider.
+
+---
+
+## 3. Building the Open-Core Client Locally
+
+### Prerequisites
+- JDK 17+
+- Android SDK (API 36)
+- Node.js 20+ (optional, for bundling `web-shell` / `tv-shell`)
+- Rust + `wasm32-unknown-unknown` target (optional, for rebuilding `rust/subtitle-sync`)
+
+### Compile Verification
+```bash
+cd android
+./gradlew :streamCore:compileDebugJavaWithJavac :app:compileDebugJavaWithJavac -x bundleWeb -x compileRustMedia
+```
+
+To build a full Phone or TV APK locally, supply your own web bundle / legal media provider or connect an external `manifest.json` add-on inside the app.

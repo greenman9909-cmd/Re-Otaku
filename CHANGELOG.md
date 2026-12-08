@@ -1,5 +1,27 @@
 # Cambios
 
+## 4.2.6 — Sincronización de Audio Latino basada en IA (Beta), 4K en Español, estabilidad en películas TV y subtítulos ultrarrápidos (Android móvil, tablet y Android TV)
+
+- **Sincronización de Audio Latino basada en IA (Beta):** ahora puedes ver películas y anime en 4K / 1080p HD en Español Latino en tiempo real con alineación automática en el dispositivo y ajuste fino en vivo desde el menú de Audio (en entrenamiento activo; pronto más idiomas).
+- **Estabilidad de Películas en Android TV:** conmutación automática mejorada entre servidores de respaldo y paso automático a 1080p en televisores cuya decodificación por hardware rechace pistas 4K.
+- **Subtítulos en Español en menos de 1 segundo y Hardsubs unificados:** traducción progresiva mucho más rápida, separación entre Español (Latino) y Español (España), protección inteligente de nombres propios de personajes y tipografía hardsub nítida unificada en Teléfono y TV.
+- **Pistas multi-audio y 5.1 restauradas:** se muestran todas las pistas envolventes y de alto bitrate reproducibles con etiquetas regionales claras (`Latino` / `Castellano`).
+- **Coincidencia exacta de series, dramas turcos, VPN y móvil:** corregidos los animes que abrían otra secuela o serie, reparada la reproducción de episodios en series turcas, rotación horizontal en pantalla completa para videos descargados, mejor compatibilidad con VPN activas, correcciones en búsqueda móvil y Explorar, y mejoras en los 12 idiomas.
+
+## 4.2.5 — Subtítulos en español y películas en Android TV (Android móvil, tablet y Android TV)
+
+- **Subtítulos fiables en películas y series de Android TV:** los subtítulos cargan correctamente aunque tengas el audio preferido de anime en Doblaje.
+- **Menú de subtítulos mejorado en TV:** Español aparece al principio de la lista con foco correcto del mando, cierre suave con confirmación al seleccionar idioma y mejor clasificación de pistas completas en películas largas.
+
+## 4.2.4 — Sincronización de MyAnimeList corregida (Android móvil, tablet y Android TV)
+
+- **Importación y sincronización de MyAnimeList reparada:** compatibilidad con nombres de usuario, enlaces de perfil y listas grandes (300–1000+ títulos) junto con sincronización bidireccional estable en móvil y Android TV.
+
+## 4.2.3 — Corrección de pantalla negra en móvil, HDR10/HLG/Dolby Vision y subtítulos personalizados (Android móvil, tablet y Android TV)
+
+- **Pantalla negra y audio en segundo plano corregidos:** restaurada la transparencia del reproductor hardware en móvil y silenciado automático al abrir inicio de sesión o bienvenida.
+- **4K HDR10 / HLG / Dolby Vision según pantalla:** activación automática de modo HDR solo cuando tanto el dispositivo como el vídeo lo soportan, más carga manual de subtítulos `.srt`/`.vtt`/`.ass` y menor consumo de memoria RAM.
+
 ## 4.2.2 — Motor nativo Media3 ExoPlayer, reproducción sin caídas y fluidez 60 FPS (Android móvil, tablet y Android TV)
 
 - **Media3 ExoPlayer nativo en móvil y Android TV (`verCode=4241`):** decodificación por hardware con estimación persistente de ancho de banda, cola asíncrona de MediaCodec, política resiliente de 6 reintentos en HLS/MP4, cambio de calidad en caliente sin reiniciar el reproductor, y aislamiento limpio de PiP y pantalla completa.

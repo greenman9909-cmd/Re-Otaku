@@ -84,7 +84,7 @@
 
 .shot-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .shot { margin: 0; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: #0b0b0d; }
-.shot img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.shot img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
 .shot figcaption { padding: 12px 16px; color: var(--muted); font-size: 13px; background: #fff; border-top: 1px solid var(--line); }
 
 .roadmap { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }

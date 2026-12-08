@@ -1,8 +1,8 @@
 # RE:OTAKU
 
-> RE:OTAKU is a free anime, movies, TV shows, Turkish dramas, and manga/manhwa app for Android phones and Android TV, with native Spanish & Hindi dubs, Stremio add-ons, burned-in hardsubs, TV casting, native haptics, 62 verified 4K Movies & TV Shows, batch offline downloads, optional AniList sync, and 12 UI languages including full Vietnamese with default auto-translated hardsubs. Current release: 3.1.7 (phone & tablet) and 3.0.12 (Android TV).
+> RE:OTAKU is a free anime, movies, TV shows, Turkish dramas, and manga/manhwa app for Android phones and Android TV, powered by native Media3 ExoPlayer with 4K HDR10/Dolby Vision, AI-Based Audio Latino Synchronization (Beta) for 4K in Spanish, sub-second Spanish subtitles, burned-in hardsubs, Cast to TV, 22 curated Sagas, AniList & MyAnimeList sync, and 12 UI languages. Current release: 4.2.6 (Phone 19.1 MB & Android TV 2.7 MB).
 
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 Canonical website: https://reotaku.com/
 Language: English and Spanish, with separate indexable pages (/ and /es/)
 
@@ -12,7 +12,7 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 - Category: EntertainmentApplication / anime, movies, TV & manga streaming and reading
 - Platforms: Android 7+, Android TV, web; iOS in development
 - Price: free; no account required
-- Current version: 3.1.7 (phone & tablet), 3.0.12 (TV & universal)
+- Current version: 4.2.6 (Android phone & tablet 19.1 MB, Android TV 2.7 MB)
 - Status: out of beta since 3.0
 - Download page: https://reotaku.com/download/ (Spanish: https://reotaku.com/es/download/)
 - Android TV page: https://reotaku.com/tv/ (Spanish: https://reotaku.com/es/tv/)
@@ -50,12 +50,24 @@ Language: English and Spanish, with separate indexable pages (/ and /es/)
 - Optional Anti-Block DNS-over-HTTPS (off by default in Settings), optional AniList tracking sync, MyAnimeList XML import, and add-ons.
 - Full 7-language UI (ES, EN, JA, PT, FR, IT, DE) plus multi-language audio/dubs including fixed Hindi dub.
 
+## What's new in 4.2.6 (Android phone & Android TV)
+
+- AI-Based Audio Latino Synchronization (Beta): watch 4K & 1080p HD streams with real-time Spanish Latino audio, automatic on-device alignment for intro/cut offsets, and live fine-tuning in the Audio menu (under active training; more languages coming soon)
+- Android TV movie reliability: improved automatic server failover and automatic 1080p decoder step-down on TVs that do not support 4K decoding
+- Sub-second Spanish subtitles & unified hardsubs: progressive translation in under 1 second, separate Español (Latino) and Español (España), character-name protection, and crisp unified typography on Phone and TV
+- Restored hidden 5.1 surround and multi-audio tracks with clear Latino / Castellano labels
+- Exact anime series matching (fixed wrong sequel/series mismatches) and repaired Turkish drama episode playback
+- Phone fullscreen landscape rotation for offline downloads, improved VPN compatibility, refined Search & Browse filters, and translation fixes across all 12 languages
+
+## What's new in 4.2.2 – 4.2.5
+
+- Native Media3 ExoPlayer on both Phone and Android TV with instant audio switching, 4K HDR10 / HLG / Dolby Vision on compatible displays, ~47 MB lower playback RAM, custom .srt/.vtt/.ass subtitle loading, 22 Curated Franchise Sagas, and restored two-way MyAnimeList sync
+
 ## What's new in 3.1.7 (Android phone & tablet)
 
 - Complete Vietnamese (Tiếng Việt) UI support across Home, bottom navigation bar, Browse, Library, Player, Onboarding, and Settings
-- Automatic Vietnamese burned-in canvas hardsubs enabled by default across Anime, Movies, TV Shows, Turkish Series, and 18+ content (native Vietnamese when available, real-time auto-translation from English/Spanish/other tracks when missing)
-- Unlocked 42-language on-device ML Kit and WebView /api/es translation pipeline, strict Vietnamese Unicode filter rejecting corrupted OpenSubtitles files, and local-origin subtitle auto-translation support
-- Android TV remains on 3.0.12
+- Automatic Vietnamese burned-in canvas hardsubs enabled by default across Anime, Movies, TV Shows, and Turkish Series
+- Expanded 42-language on-device translation pipeline with improved subtitle validation
 
 ## What's new in 3.1.6 (Android phone & tablet)
 

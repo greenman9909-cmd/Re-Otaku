@@ -1,9 +1,9 @@
 {
-    "size":  20374413,
-    "version":  "4.2.9",
+    "size":  20374653,
+    "version":  "4.2.10",
     "notes":  "En Mantenimiento · Migrando a infraestructura personal para ofrecer mejor rendimiento y mayor calidad en streams, audios y subtítulos. Los respaldos automáticos siguen activos en móvil y TV.",
-    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.9/reotaku-android.apk",
-    "phone_size":  20374413,
+    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.10/reotaku-android.apk",
+    "phone_size":  20374653,
     "notes_i18n":  {
                        "vi":  "Đang bảo trì · Chuyển sang hạ tầng riêng để đạt hiệu năng tốt hơn và chất lượng cao hơn cho luồng phát, âm thanh và phụ đề. Máy chủ dự phòng vẫn hoạt động.",
                        "it":  "In Manutenzione · Migrazione su infrastruttura personale per prestazioni migliori e qualità superiore. I server di riserva restano attivi.",
@@ -33,12 +33,12 @@
                           "zh":  "维护中 · 正在迁移至自有基础设施，以获得更强性能与更高的画质、音频及字幕质量。备用线路仍可正常使用。"
                       },
     "tv_notes":  "En Mantenimiento · Migrando a infraestructura personal para ofrecer mejor rendimiento y mayor calidad. Los respaldos automáticos siguen activos.",
-    "universal_size":  20374413,
+    "universal_size":  20374653,
     "channel":  "official",
-    "tv_size":  3015378,
-    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.9/reotaku-tv.apk",
-    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.9/reotaku-android.apk",
-    "tv_version":  "4.2.9",
-    "phone_version":  "4.2.9",
+    "tv_size":  3015486,
+    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.10/reotaku-tv.apk",
+    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.10/reotaku-android.apk",
+    "tv_version":  "4.2.10",
+    "phone_version":  "4.2.10",
     "date":  "2026-12-11"
 }

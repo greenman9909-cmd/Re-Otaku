@@ -1,10 +1,3 @@
-/*
- * RE:OTAKU Open-Core — Copyright (c) 2026 RE:OTAKU. All UI, brand, and design rights reserved.
- * Source-Available License: see LICENSE in repository root.
- * Private extraction sources, external APIs, and security/anti-abuse modules are omitted
- * from this public repository for DMCA compliance and infrastructure protection.
- * RE:OTAKU Design Ownership Fingerprint: REOTAKU-CORE-V426-7F3A9C
- */
 package com.reotaku.app;
 
 import android.app.Activity;
@@ -38,16 +31,20 @@ import java.util.function.Consumer;
  */
 final class Updater {
     private static final String TAG = "Updater", ACTION = "com.reotaku.app.UPDATE_STATUS";
-    // The public download page is the primary manifest: it is not subject to GitHub's
-    // unauthenticated API limit (60 requests per hour per IP), which left some users
-    // with no update prompt at all. GitHub remains the fallback.
-    private static final String PUBLIC_FEED = "https://reotaku-update-feed.vercel.app/update.json";
-    // the download page publishes its own update.json beside the APKs; when the two disagree the newer one wins, so a
-    // release that refreshed only one of them (2.4.2 did) still reaches everyone
-    private static final String SITE_FEED = "https://reotaku-descargar.vercel.app/update.json";
+    // Primary manifest on GitHub raw CDN (no 60 req/hr API rate limit); CloudFront mirror & GitHub Releases act as fallbacks.
+    private static final String PUBLIC_FEED = "https://raw.githubusercontent.com/greenman9909-cmd/Re-Otaku/main/website/update.json";
+    private static final String SITE_FEED = "https://d3rw4zdulobnt0.cloudfront.net/update.json";
+    private static final String RELEASE_PAGE = "https://github.com/" + BuildConfig.UPDATE_REPO + "/releases/latest";
     private final Activity activity;
     private final Consumer<JSONObject> send;
     private volatile String url;
+    private volatile String offered;
+    // The release assets carry no version in their names, so a release whose APK was already installed here (the version
+    // code changed since we started that install) is never offered again, even when its tag reads newer than versionName.
+    private boolean installedAlready(String version) {
+        android.content.SharedPreferences p = activity.getSharedPreferences("updater", Context.MODE_PRIVATE);
+        return version.equals(p.getString("tag", "")) && p.getInt("codeBefore", -1) != BuildConfig.VERSION_CODE;
+    }
     private volatile boolean busy;
     private volatile boolean awaitingPermission;
     private volatile boolean skipPermissionScreen;
@@ -68,30 +65,51 @@ final class Updater {
     }
 
     private void checkGitHub() throws Exception {
-        JSONObject r = new JSONObject(new String(get("https://api.github.com/repos/" + BuildConfig.UPDATE_REPO + "/releases/latest"), StandardCharsets.UTF_8));
-        String version = r.optString("tag_name").replaceFirst("^[^0-9]*", "").replaceFirst("[^0-9.].*$", "");
-        if (r.optBoolean("draft") || !newer(version, BuildConfig.VERSION_NAME)) return;
-        JSONObject pick = null, fallbackPhone = null;
-        JSONArray as = r.optJSONArray("assets");
-        boolean arm64 = Build.SUPPORTED_ABIS.length > 0 && "arm64-v8a".equals(Build.SUPPORTED_ABIS[0]);
-        for (int i = 0; as != null && i < as.length(); i++) {
-            JSONObject a = as.getJSONObject(i);
-            String n = a.optString("name").toLowerCase(Locale.ROOT);
-            if (!n.endsWith(".apk")) continue;
-            boolean forTv = n.contains("-tv"), uni = n.contains("universal");
-            if (BuildConfig.TV_ONLY) {
-                if (forTv) { pick = a; break; }
-            } else if (!forTv) {
-                if (fallbackPhone == null) fallbackPhone = a;
-                if (arm64 ? !uni : uni) { pick = a; break; }
+        try {
+            JSONObject r = new JSONObject(new String(get("https://api.github.com/repos/" + BuildConfig.UPDATE_REPO + "/releases/latest"), StandardCharsets.UTF_8));
+            String version = r.optString("tag_name").replaceFirst("^[^0-9]*", "").replaceFirst("[^0-9.].*$", "");
+            if (r.optBoolean("draft") || !newer(version, BuildConfig.VERSION_NAME) || installedAlready(version)) return;
+            JSONObject pick = null, fallbackPhone = null;
+            JSONArray as = r.optJSONArray("assets");
+            boolean arm64 = Build.SUPPORTED_ABIS.length > 0 && "arm64-v8a".equals(Build.SUPPORTED_ABIS[0]);
+            for (int i = 0; as != null && i < as.length(); i++) {
+                JSONObject a = as.getJSONObject(i);
+                String n = a.optString("name").toLowerCase(Locale.ROOT);
+                if (!n.endsWith(".apk")) continue;
+                boolean forTv = n.contains("-tv"), uni = n.contains("universal");
+                if (BuildConfig.TV_ONLY) {
+                    if (forTv) { pick = a; break; }
+                } else if (!forTv) {
+                    if (fallbackPhone == null) fallbackPhone = a;
+                    if (arm64 ? !uni : uni) { pick = a; break; }
+                }
             }
+            if (pick == null && !BuildConfig.TV_ONLY) pick = fallbackPhone;
+            if (pick == null) return;
+            String u = pick.optString("browser_download_url");
+            if (!u.startsWith("https://github.com/" + BuildConfig.UPDATE_REPO + "/releases/download/")) return;
+            url = u; offered = version;
+            send.accept(new JSONObject().put("type", "update").put("version", version).put("notes", r.optString("body")).put("size", pick.optLong("size")).put("url", u));
+        } catch (Exception apiErr) {
+            Log.i(TAG, "github api check failed, trying release redirect: " + apiErr.getMessage());
+            checkGitHubRedirect();
         }
-        if (pick == null && !BuildConfig.TV_ONLY) pick = fallbackPhone;
-        if (pick == null) return;
-        String u = pick.optString("browser_download_url");
-        if (!u.startsWith("https://github.com/" + BuildConfig.UPDATE_REPO + "/releases/download/")) return;
-        url = u;
-        send.accept(new JSONObject().put("type", "update").put("version", version).put("notes", r.optString("body")).put("size", pick.optLong("size")).put("url", u));
+    }
+
+    private void checkGitHubRedirect() throws Exception {
+        String loc = resolveRedirect(RELEASE_PAGE);
+        if (loc == null) throw new IOException("no release redirect");
+        int idx = loc.lastIndexOf("/tag/");
+        if (idx < 0) throw new IOException("unexpected release location: " + loc);
+        String tag = loc.substring(idx + 5).replaceFirst("[?#].*$", "");
+        String version = tag.replaceFirst("^[^0-9]*", "").replaceFirst("[^0-9.].*$", "");
+        if (version.isEmpty() || !newer(version, BuildConfig.VERSION_NAME) || installedAlready(version)) return;
+        String assetName = BuildConfig.TV_ONLY ? "reotaku-tv.apk" : "reotaku-android.apk";
+        String direct = "https://github.com/" + BuildConfig.UPDATE_REPO + "/releases/download/" + tag + "/" + assetName;
+        long size = headContentLength(direct);
+        if (size <= 0) return;
+        url = direct; offered = version;
+        send.accept(new JSONObject().put("type", "update").put("version", version).put("notes", "").put("size", size).put("url", direct));
     }
 
     private String newestFeed() throws Exception {
@@ -112,7 +130,7 @@ final class Updater {
         String key = BuildConfig.TV_ONLY ? "tv" : a64 ? "phone" : "universal";
         // phone and TV can be released apart: "phone_version" / "tv_version" win over the shared "version"
         String version = f.optString(BuildConfig.TV_ONLY ? "tv_version" : "phone_version", f.optString("version"));
-        if (!newer(version, BuildConfig.VERSION_NAME)) return;
+        if (!newer(version, BuildConfig.VERSION_NAME) || installedAlready(version)) return;
         String name = f.optString(key);
         if ((name == null || name.isEmpty()) && !BuildConfig.TV_ONLY && "universal".equals(key)) {
             key = "phone";
@@ -125,6 +143,7 @@ final class Updater {
         } else if (name.matches("[a-z0-9.-]+[.]apk")) {
             url = new URL(new URL(feed), name).toString();
         } else return;
+        offered = version;
         // the TV app has its own release notes when the feed gives them ("tv_notes", "tv_notes_i18n")
         String nk = BuildConfig.TV_ONLY && f.has("tv_notes") ? "tv_notes" : "notes";
         send.accept(new JSONObject().put("type", "update").put("version", version).put("notes", f.optString(nk)).put("i18n", f.optJSONObject(nk + "_i18n") == null ? new JSONObject() : f.optJSONObject(nk + "_i18n")).put("size", f.optLong(key + "_size", f.optLong("size"))).put("url", url).put("auto", false));
@@ -161,13 +180,15 @@ final class Updater {
             catch (Exception e) { awaitingPermission = false; skipPermissionScreen = true; }
         }
         awaitingPermission = false;
+        if (offered != null) activity.getSharedPreferences("updater", Context.MODE_PRIVATE).edit().putString("tag", offered).putInt("codeBefore", BuildConfig.VERSION_CODE).apply();
         busy = true;
         progress("download", 0);
         new Thread(() -> {
-            // 1) download to a file, trying GitHub and then the download site (some networks block or stall GitHub's CDN)
+            // 1) download directly from GitHub release assets, falling back to latest direct asset URL if needed
             java.io.File apk = new java.io.File(activity.getCacheDir(), "update.apk");
             String name = url.substring(url.lastIndexOf('/') + 1);
-            String[] sources = { url, "https://reotaku-descargar.vercel.app/" + name };
+            String latestDirect = "https://github.com/" + BuildConfig.UPDATE_REPO + "/releases/latest/download/" + name;
+            String[] sources = latestDirect.equals(url) ? new String[] { url } : new String[] { url, latestDirect };
             Exception last = null;
             boolean got = false;
             for (int round = 0; round < 2 && !got; round++) {
@@ -299,6 +320,42 @@ final class Updater {
 
     private boolean canInstall() {
         return Build.VERSION.SDK_INT < 26 || activity.getPackageManager().canRequestPackageInstalls();
+    }
+
+    private static String resolveRedirect(String u) throws Exception {
+        URL x = new URL(u);
+        if (!"https".equals(x.getProtocol()) || !"github.com".equals(x.getHost())) throw new SecurityException("unexpected host");
+        HttpURLConnection c = (HttpURLConnection) x.openConnection();
+        c.setRequestMethod("HEAD");
+        c.setInstanceFollowRedirects(false);
+        c.setConnectTimeout(10000);
+        c.setReadTimeout(10000);
+        c.setRequestProperty("User-Agent", "app-updater");
+        int s = c.getResponseCode();
+        String loc = (s >= 300 && s < 400) ? c.getHeaderField("Location") : null;
+        c.disconnect();
+        return loc;
+    }
+
+    private static long headContentLength(String u) throws Exception {
+        for (int hop = 0; hop < 5; hop++) {
+            URL x = new URL(u);
+            String h = x.getHost();
+            if (!"https".equals(x.getProtocol()) || !(h.equals("github.com") || h.endsWith(".githubusercontent.com"))) throw new SecurityException("unexpected host");
+            HttpURLConnection c = (HttpURLConnection) x.openConnection();
+            c.setRequestMethod("HEAD");
+            c.setInstanceFollowRedirects(false);
+            c.setConnectTimeout(10000);
+            c.setReadTimeout(10000);
+            c.setRequestProperty("User-Agent", "app-updater");
+            int s = c.getResponseCode();
+            if (s >= 300 && s < 400) { u = c.getHeaderField("Location"); c.disconnect(); continue; }
+            long len = c.getContentLengthLong();
+            c.disconnect();
+            if (s == 200) return len > 0 ? len : 1L;
+            return -1L;
+        }
+        return -1L;
     }
 
     private static byte[] get(String u) throws Exception {

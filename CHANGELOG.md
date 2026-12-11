@@ -1,5 +1,11 @@
 # Cambios
 
+## 4.2.8 — Actualizador integrado directo vía GitHub (Android móvil y tablet)
+
+- **Actualizador en la app reparado:** Obtiene el manifiesto y descarga los APK directamente desde GitHub Releases sin depender de enlaces web externos ni sufrir límites de la API (`403`), con respaldo directo para descargar desde el navegador en GitHub.
+- Incluye todos los cambios urgentes de `4.2.7` (migración a servidor de mayor capacidad, servidores de respaldo automáticos, cambio `SUB`/`DUB`, modo `Ajustar` por defecto y etiquetas en 12 idiomas).
+- Android TV se mantiene en `4.2.6`.
+
 ## 4.2.7 — Actualización urgente de migración de servidor, selector SUB/DUB y ajustes de reproductor (Android móvil y tablet)
 
 - **Migración de servidor principal y respaldo automático:** El servidor anterior se saturó por la alta demanda y causó bloqueos al cargar, así que estamos migrando todo a un nuevo servidor principal de mucha mayor capacidad para miles de usuarios. Esta actualización urgente activa servidores de respaldo automáticos que reconectarán al servidor principal en cuanto esté listo. Trabajando solo en la transición; cualquier doblaje o subtítulo temporalmente ausente volverá pronto aún más completo.

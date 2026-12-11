@@ -1,3 +1,5 @@
-# RE:OTAKU v4.2.6 official release assets - SHA-256
-b37d75cff278433abe5043254b419d7af54aea6673c96cf248f5c3e68f666838  reotaku-android.apk
+# RE:OTAKU official release assets - SHA-256
+# Phone v4.2.7
+6ef8791d7e56d1ac4257b8dfc489a4b47e1aa0f6fb150d331a23f6d9c53b46be  reotaku-android.apk
+# Android TV v4.2.6
 b3e1063bfad6c1671fe12775c3b234bdaaf46df4e371b8adbf76eb79b1342236  reotaku-tv.apk

@@ -37,7 +37,7 @@ A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows,
   <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-OLED-Film-1080p.mp4"><b>Watch the OLED edition</b></a> · 39 seconds · narrated in English · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-OLED-Film-4K-HDR10.mp4">4K HDR10</a></sub>
 </p>
 
-**Current version: 4.2.6** (Android phone, tablet &amp; Android TV) · Android 7 or later · Free · No account required.
+**Current version: 4.2.7 (Phone) · 4.2.6 (Android TV)** · Android 7 or later · Free · No account required.
 
 RE:OTAKU brings **Anime, Movies, TV Shows, Turkish Dramas, real 4K UHD (2160p) cinema, and a full Manhwa &amp; Manga hub** into one pure OLED-black app built for both **Android Phone** and **Android TV**. Version `4.2.6` introduces **AI-Based Audio Latino Synchronization (Beta)** — allowing you to watch full **4K and 1080p HD streams in Spanish** with automatic on-device timing alignment (continuously training and expanding to more languages soon) — alongside major Android TV movie reliability upgrades, sub-second auto-Spanish subtitles with character-name protection, unified hardsub typography, and VPN compatibility improvements.
 
@@ -56,7 +56,7 @@ RE:OTAKU brings **Anime, Movies, TV Shows, Turkish Dramas, real 4K UHD (2160p) c
 
 | Your screen | Download | Size |
 | --- | --- | --- |
-| Android phone &amp; tablet | [Android APK (v4.2.6)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/reotaku-android.apk) | 19.1 MB |
+| Android phone &amp; tablet | [Android APK (v4.2.7)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.7/reotaku-android.apk) | 19.4 MB |
 | Android TV | [Android TV APK (v4.2.6)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/reotaku-tv.apk) | 2.7 MB |
 | iPhone / iPad (Sideload Beta) | [iOS Unsigned IPA (v4.2.6)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/reotaku-ios.ipa) | 4.9 MB |
 | Other compatible Android devices | [Universal APK (v3.0.12)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-universal.apk) | 68.9 MiB |

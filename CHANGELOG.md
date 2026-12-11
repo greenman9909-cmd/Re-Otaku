@@ -1,5 +1,13 @@
 # Cambios
 
+## 4.2.7 — Actualización urgente de migración de servidor, selector SUB/DUB y ajustes de reproductor (Android móvil y tablet)
+
+- **Migración de servidor principal y respaldo automático:** El servidor anterior se saturó por la alta demanda y causó bloqueos al cargar, así que estamos migrando todo a un nuevo servidor principal de mucha mayor capacidad para miles de usuarios. Esta actualización urgente activa servidores de respaldo automáticos que reconectarán al servidor principal en cuanto esté listo. Trabajando solo en la transición; cualquier doblaje o subtítulo temporalmente ausente volverá pronto aún más completo.
+- **Selector SUB / DUB y cambio de audio:** Oculta `DUB` en episodios sin doblaje disponible, corrige el cambio de pista al pulsar `DUB` y conserva los subtítulos al cambiar de doblaje.
+- **Reproductor móvil y ajuste estándar:** Modo `Ajustar` (Fit) estándar por defecto sin recorte automático, fila de controles en una línea sin desbordes ni círculos vacíos, y píldoras con etiqueta (`Auto`, `Saltar`, `Luces`, `Ajustar`).
+- **Idiomas y notificaciones:** Etiquetas de relleno (`Canon`, `Canon del anime`, `Mixto`, `Relleno`, `Ocultar relleno`) traducidas en los 12 idiomas junto al aviso de migración en notificaciones.
+- Android TV se mantiene en `4.2.6`.
+
 ## 4.2.6 — Sincronización de Audio Latino basada en IA (Beta), 4K en Español, estabilidad en películas TV y subtítulos ultrarrápidos (Android móvil, tablet y Android TV)
 
 - **Sincronización de Audio Latino basada en IA (Beta):** ahora puedes ver películas y anime en 4K / 1080p HD en Español Latino en tiempo real con alineación automática en el dispositivo y ajuste fino en vivo desde el menú de Audio (en entrenamiento activo; pronto más idiomas).

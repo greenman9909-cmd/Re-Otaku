@@ -14,7 +14,7 @@ A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows,
 
 <p align="center">
   <a href="https://reotaku.com/">Website</a> &nbsp;·&nbsp;
-  <a href="https://reotaku.com/download/">Download</a> &nbsp;·&nbsp;
+  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/latest">Download</a> &nbsp;·&nbsp;
   <a href="docs/DESIGN_GUIDE.md">Design Guide</a> &nbsp;·&nbsp;
   <a href="docs/ARCHITECTURE.md">Architecture</a> &nbsp;·&nbsp;
   <a href="https://reotaku.com/changelog/">Change Logs</a> &nbsp;·&nbsp;
@@ -26,18 +26,18 @@ A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows,
 > **Open-Core Architecture:** RE:OTAKU is an open-core, multi-platform media engineering project combining **Java 17 + Media3 ExoPlayer**, **on-device DSP audio cross-correlation**, **Rust WebAssembly subtitle alignment**, and dual **Android Phone & 10-foot Android TV** shells. **Private media sources, API keys, and internal security modules are intentionally excluded from this repository to prevent DMCA takedowns.** Explore [`android/`](android/), [`rust/`](rust/), [`shells/`](shells/), and [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) to audit, build, fork, or connect your own legal media providers and `manifest.json` add-ons.
 
 <p align="center">
-  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-Film-1080p.mp4"><img src="media/reotaku-4.2.6-build.webp" width="860" alt="RE:OTAKU 4.2.6 launch film: agent cursors build the real Android TV and phone home screens from scratch" /></a>
+  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-Film-1080p.mp4"><img src="media/reotaku-4.2.6-build.webp" width="860" alt="RE:OTAKU 4.2.6 launch film: agent cursors build the real Android TV and phone home screens from scratch" /></a>
   <br>
-  <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-Film-1080p.mp4"><b>Watch the 36-second 4.2.6 film</b></a> · narrated in Latin American Spanish · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-Film-4K-HDR10.mp4">4K HDR10</a></sub>
+  <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-Film-1080p.mp4"><b>Watch the 36-second 4.2.6 film</b></a> · narrated in Latin American Spanish · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-Film-4K-HDR10.mp4">4K HDR10</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-OLED-Film-1080p.mp4"><img src="media/reotaku-4.2.6-oled.webp" width="860" alt="RE:OTAKU 4.2.6 OLED film: a scan line marks the pure-black pixels of the real Browse screen, 41.1 percent of which switch off" /></a>
+  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-OLED-Film-1080p.mp4"><img src="media/reotaku-4.2.6-oled.webp" width="860" alt="RE:OTAKU 4.2.6 OLED film: a scan line marks the pure-black pixels of the real Browse screen, 41.1 percent of which switch off" /></a>
   <br>
-  <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-OLED-Film-1080p.mp4"><b>Watch the OLED edition</b></a> · 39 seconds · narrated in English · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/REOTAKU-4.2.6-OLED-Film-4K-HDR10.mp4">4K HDR10</a></sub>
+  <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-OLED-Film-1080p.mp4"><b>Watch the OLED edition</b></a> · 39 seconds · narrated in English · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-OLED-Film-4K-HDR10.mp4">4K HDR10</a></sub>
 </p>
 
-**Current version: 4.2.8 (Phone) · 4.2.6 (Android TV)** · Android 7 or later · Free · No account required.
+**Current version: 4.2.20 (Phone & Android TV)** · Android 7 or later · Free · No account required.
 
 RE:OTAKU brings **Anime, Movies, TV Shows, Turkish Dramas, real 4K UHD (2160p) cinema, and a full Manhwa &amp; Manga hub** into one pure OLED-black app built for both **Android Phone** and **Android TV**. Version `4.2.6` introduces **AI-Based Audio Latino Synchronization (Beta)** — allowing you to watch full **4K and 1080p HD streams in Spanish** with automatic on-device timing alignment (continuously training and expanding to more languages soon) — alongside major Android TV movie reliability upgrades, sub-second auto-Spanish subtitles with character-name protection, unified hardsub typography, and VPN compatibility improvements.
 
@@ -56,12 +56,12 @@ RE:OTAKU brings **Anime, Movies, TV Shows, Turkish Dramas, real 4K UHD (2160p) c
 
 | Your screen | Download | Size |
 | --- | --- | --- |
-| Android phone &amp; tablet | [Android APK (v4.2.8)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.8/reotaku-android.apk) | 19.4 MB |
-| Android TV | [Android TV APK (v4.2.6)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/reotaku-tv.apk) | 2.7 MB |
-| iPhone / iPad (Sideload Beta) | [iOS Unsigned IPA (v4.2.6)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.6/reotaku-ios.ipa) | 4.9 MB |
+| Android phone &amp; tablet | [Android APK (v4.2.20)](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest/download/reotaku-android.apk) | 19.4 MB |
+| Android TV | [Android TV APK (v4.2.20)](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest/download/reotaku-tv.apk) | 2.7 MB |
+| iPhone / iPad (Sideload Beta) | [iOS Unsigned IPA (v4.2.20)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/reotaku-ios.ipa) | 4.9 MB |
 | Other compatible Android devices | [Universal APK (v3.0.12)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-universal.apk) | 68.9 MiB |
 
-Sizes refer to the versions linked above. [reotaku.com/download](https://reotaku.com/download/) has installation steps, FAQs, TV instructions and community reviews; every release is also listed in [Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases).
+Sizes refer to the versions linked above. [GitHub Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest) has installation steps, FAQs, TV instructions and community reviews; every release is also listed in [Releases](https://github.com/greenman9909-cmd/Re-Otaku/releases).
 
 On a phone, download the APK and open it. Android may ask you to allow installs from your browser or file manager. On TV, open [reotaku.com/tv](https://reotaku.com/tv/) in Downloader and pick the TV build. On iOS, sideload `reotaku-ios.ipa` via AltStore, SideStore, or Sideloadly. Install updates over the same package to keep your local library, history, and settings intact.
 
@@ -123,7 +123,7 @@ Cinema-first remote interface built for Google TV, Android TV boxes, and low-mem
 - **Restored Multi-Audio &amp; 5.1 Tracks:** Fixed hidden surround and high-bitrate audio tracks and preserved clear regional labels (`Latino` / `Castellano`).
 - **Accurate Series, Turkish &amp; Mobile Fixes:** Fixed anime titles occasionally matching the wrong sequel or series, restored Turkish drama episode playback, enabled fullscreen landscape rotation on downloaded videos, improved active VPN compatibility, and polished all 12 languages.
 
-See the [v4.2.6 release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v4.2.6) and full [CHANGELOG.md](CHANGELOG.md).
+See the [v4.2.20 release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest) and full [CHANGELOG.md](CHANGELOG.md).
 
 ## Community
 

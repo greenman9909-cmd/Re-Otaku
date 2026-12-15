@@ -66,13 +66,12 @@ function initCountdowns(){
 }
 initCountdowns();
 language();const langButton=$('[data-lang]');if(langButton)langButton.addEventListener('click',()=>{es=!es;try{localStorage.setItem('reotaku_site_language',es?'es':'en')}catch{}language();if(stats)paintStats(stats)});
-const rel = "https://github.com/" + C.repo + "/releases/download/";
-const phoneRelease = "v" + C.version;
+const rel = "https://github.com/" + C.repo + "/releases/latest/download/";
 $$('[data-download]').forEach(a => {
   const isTv = a.dataset.download === 'tv';
   const isUniversal = a.href.includes('universal');
   const file = isTv ? 'reotaku-tv.apk' : isUniversal ? 'reotaku-universal.apk' : 'reotaku-android.apk';
-  a.href = rel + ((isTv || isUniversal) ? C.tvAssetTag : phoneRelease) + '/' + file;
+  a.href = isUniversal ? ("https://github.com/" + C.repo + "/releases/download/" + C.tvAssetTag + "/" + file) : (rel + file);
   a.addEventListener('click', () => recordDownload(a.dataset.download));
 });
 const api=(path,init={})=>fetch(`${C.supabaseUrl}/rest/v1/${path}`,{...init,signal:AbortSignal.timeout(12000),headers:{apikey:C.supabaseKey,'Content-Type':'application/json',...(init.headers||{})}});

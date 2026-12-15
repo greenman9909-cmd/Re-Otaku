@@ -1,14 +1,14 @@
 {
-    "version":  "4.2.21",
-    "phone_version":  "4.2.21",
-    "tv_version":  "4.2.21",
+    "version":  "4.2.22",
+    "phone_version":  "4.2.22",
+    "tv_version":  "4.2.22",
     "auto":  false,
     "maintenance":  false,
-    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.21/reotaku-android.apk",
-    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.21/reotaku-android.apk",
-    "phone_size":  20569585,
-    "universal_size":  20569585,
-    "size":  20569585,
+    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.22/reotaku-android.apk",
+    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.22/reotaku-android.apk",
+    "phone_size":  20570241,
+    "universal_size":  20570241,
+    "size":  20570241,
     "notes":  "Correcciones menores y mejoras de estabilidad.",
     "notes_i18n":  {
                        "es":  "Correcciones menores y mejoras de estabilidad.",
@@ -24,8 +24,8 @@
                        "vi":  "Sửa lỗi nhỏ và cải thiện độ ổn định.",
                        "zh":  "修复了一些小问题并提升了稳定性。"
                    },
-    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.21/reotaku-tv.apk",
-    "tv_size":  3147529,
+    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.22/reotaku-tv.apk",
+    "tv_size":  3147909,
     "tv_notes":  "Minor fixes and stability improvements.",
     "tv_notes_i18n":  {
                           "es":  "Correcciones menores y mejoras de estabilidad.",

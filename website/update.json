@@ -1,25 +1,25 @@
 {
-  "version": "4.2.30",
-  "phone_version": "4.2.30",
-  "tv_version": "4.2.30",
+  "version": "4.2.31",
+  "phone_version": "4.2.31",
+  "tv_version": "4.2.31",
   "auto": false,
   "maintenance": false,
-  "phone": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.30/reotaku-android.apk",
-  "universal": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.30/reotaku-android.apk",
-  "phone_size": 20509091,
-  "universal_size": 20509091,
-  "size": 20509091,
-  "notes": "Saltar intro/Auto-Skip restaurado, pantalla completa bloqueada al cambiar idioma, corrección de doblaje en Bleach TYBW y episodios sin dub, menú de descargas con temporada completa, banners HD en Manga, cero duplicados, scroll infinito de categorías y descarga por lotes.",
+  "phone": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.31/reotaku-android.apk",
+  "universal": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.31/reotaku-android.apk",
+  "phone_size": 20510019,
+  "universal_size": 20510019,
+  "size": 20510019,
+  "notes": "Corrección de Continuar leyendo en Manga (cero páginas en blanco al reanudar), recorte automático solo de márgenes negros sin zoom forzado en películas y series, y decodificación AV1/H.264 limpia.",
   "notes_i18n": {
-    "es": "Saltar intro/Auto-Skip restaurado, pantalla completa bloqueada al cambiar idioma, corrección de doblaje en Bleach TYBW y episodios sin dub, menú de descargas con temporada completa, banners HD en Manga, cero duplicados, scroll infinito de categorías y descarga por lotes.",
-    "en": "Restored Intro/Auto-Skip markers, preserved landscape fullscreen on language switches, fixed Bleach TYBW cour audio matching & English dub fallback loops, full-season Anime download menu, native HD Manga banners, deduplicated shelves, infinite category scroll, and batch chapter downloads."
+    "es": "Corrección de Continuar leyendo en Manga (cero páginas en blanco al reanudar), recorte automático solo de márgenes negros sin zoom forzado en películas y series, y decodificación AV1/H.264 limpia.",
+    "en": "Fixed Manga Continue Reading blank pages on resume, removed forced zoom-in so auto-crop strictly trims encoded black margins on movies and series, and improved AV1/H.264 playback decoding."
   },
-  "tv": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.30/reotaku-tv.apk",
-  "tv_size": 3171329,
-  "tv_notes": "Saltar intro/Auto-Skip restaurado, corrección de doblaje en Bleach TYBW, cambio de idioma estable y mejoras de rendimiento en Android TV.",
+  "tv": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.31/reotaku-tv.apk",
+  "tv_size": 3171661,
+  "tv_notes": "Latino TV ampliado con fila de Géneros y 16 categorías bajo demanda, corrección de video verde/magenta en streams AV1 Latino, y recorte automático solo de márgenes negros sin zoom forzado.",
   "tv_notes_i18n": {
-    "es": "Saltar intro/Auto-Skip restaurado, corrección de doblaje en Bleach TYBW, cambio de idioma estable y mejoras de rendimiento en Android TV.",
-    "en": "Restored Intro/Auto-Skip markers, fixed Bleach TYBW cour audio matching, stable language switching, and Android TV playback improvements."
+    "es": "Latino TV ampliado con fila de Géneros y 16 categorías bajo demanda, corrección de video verde/magenta en streams AV1 Latino, y recorte automático solo de márgenes negros sin zoom forzado.",
+    "en": "Expanded Latino TV with Genres row and 16 lazy-loaded category shelves, fixed green/magenta AV1 Latino video corruption, and removed forced zoom-in so auto-crop strictly trims black margins."
   },
   "date": "2026-12-16",
   "channel": "official"

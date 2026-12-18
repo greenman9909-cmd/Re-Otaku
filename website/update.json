@@ -1,25 +1,25 @@
 {
-    "version":  "4.2.36",
-    "phone_version":  "4.2.36",
-    "tv_version":  "4.2.36",
+    "version":  "4.2.37",
+    "phone_version":  "4.2.37",
+    "tv_version":  "4.2.37",
     "auto":  false,
     "maintenance":  false,
-    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.36/reotaku-android.apk",
-    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.36/reotaku-android.apk",
-    "phone_size":  20537035,
-    "universal_size":  20537035,
-    "size":  20537035,
-    "notes":  "Compact SUB and DUB badges keep episode numbers and thumbnails visible.",
+    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.37/reotaku-android.apk",
+    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.37/reotaku-android.apk",
+    "phone_size":  20537327,
+    "universal_size":  20537327,
+    "size":  20537327,
+    "notes":  "Added more sources and metadata in Manhwa.",
     "notes_i18n":  {
-                       "es":  "Las etiquetas SUB y DUB ya no tapan los números de episodio ni las miniaturas.",
-                       "en":  "Compact SUB and DUB badges keep episode numbers and thumbnails visible."
+                       "es":  "Se añadieron más fuentes y metadatos de Manhwa.",
+                       "en":  "Added more sources and metadata in Manhwa."
                    },
-    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.36/reotaku-tv.apk",
-    "tv_size":  3190349,
-    "tv_notes":  "TV version aligned with mobile. Episode badges follow the selected audio.",
+    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.37/reotaku-tv.apk",
+    "tv_size":  3190637,
+    "tv_notes":  "Added more sources and metadata in Manhwa.",
     "tv_notes_i18n":  {
-                          "es":  "Versión de TV alineada con la móvil. Las etiquetas siguen el audio seleccionado.",
-                          "en":  "TV version aligned with mobile. Episode badges follow the selected audio."
+                          "es":  "Se añadieron más fuentes y metadatos de Manhwa.",
+                          "en":  "Added more sources and metadata in Manhwa."
                       },
     "date":  "2026-12-18",
     "channel":  "official"

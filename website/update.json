@@ -1,25 +1,25 @@
 {
-    "version":  "4.2.35",
-    "phone_version":  "4.2.35",
-    "tv_version":  "4.2.35",
+    "version":  "4.2.36",
+    "phone_version":  "4.2.36",
+    "tv_version":  "4.2.36",
     "auto":  false,
     "maintenance":  false,
-    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.35/reotaku-android.apk",
-    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.35/reotaku-android.apk",
-    "phone_size":  20537023,
-    "universal_size":  20537023,
-    "size":  20537023,
-    "notes":  "Episode badges and playback links follow Sub or Dub. Restored Sources controls and title artwork. Brief connection drops keep your current screen.",
+    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.36/reotaku-android.apk",
+    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.36/reotaku-android.apk",
+    "phone_size":  20537035,
+    "universal_size":  20537035,
+    "size":  20537035,
+    "notes":  "Compact SUB and DUB badges keep episode numbers and thumbnails visible.",
     "notes_i18n":  {
-                       "es":  "Las etiquetas y enlaces siguen el audio seleccionado. Se restauran los controles de Fuentes y las imágenes. Tu pantalla se mantiene al perder la conexión.",
-                       "en":  "Episode badges and playback links follow Sub or Dub. Restored Sources controls and title artwork. Brief connection drops keep your current screen."
+                       "es":  "Las etiquetas SUB y DUB ya no tapan los números de episodio ni las miniaturas.",
+                       "en":  "Compact SUB and DUB badges keep episode numbers and thumbnails visible."
                    },
-    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.35/reotaku-tv.apk",
-    "tv_size":  3190353,
-    "tv_notes":  "Episode badges now update immediately when switching between original and dubbed audio.",
+    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.36/reotaku-tv.apk",
+    "tv_size":  3190349,
+    "tv_notes":  "TV version aligned with mobile. Episode badges follow the selected audio.",
     "tv_notes_i18n":  {
-                          "es":  "Las etiquetas de episodios se actualizan al cambiar entre audio original y doblado.",
-                          "en":  "Episode badges now update immediately when switching between original and dubbed audio."
+                          "es":  "Versión de TV alineada con la móvil. Las etiquetas siguen el audio seleccionado.",
+                          "en":  "TV version aligned with mobile. Episode badges follow the selected audio."
                       },
     "date":  "2026-12-18",
     "channel":  "official"

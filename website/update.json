@@ -1,26 +1,26 @@
 {
-  "version": "4.2.31",
-  "phone_version": "4.2.31",
-  "tv_version": "4.2.31",
-  "auto": false,
-  "maintenance": false,
-  "phone": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.31/reotaku-android.apk",
-  "universal": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.31/reotaku-android.apk",
-  "phone_size": 20510019,
-  "universal_size": 20510019,
-  "size": 20510019,
-  "notes": "Corrección de Continuar leyendo en Manga (cero páginas en blanco al reanudar), recorte automático solo de márgenes negros sin zoom forzado en películas y series, y decodificación AV1/H.264 limpia.",
-  "notes_i18n": {
-    "es": "Corrección de Continuar leyendo en Manga (cero páginas en blanco al reanudar), recorte automático solo de márgenes negros sin zoom forzado en películas y series, y decodificación AV1/H.264 limpia.",
-    "en": "Fixed Manga Continue Reading blank pages on resume, removed forced zoom-in so auto-crop strictly trims encoded black margins on movies and series, and improved AV1/H.264 playback decoding."
-  },
-  "tv": "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.31/reotaku-tv.apk",
-  "tv_size": 3171661,
-  "tv_notes": "Latino TV ampliado con fila de Géneros y 16 categorías bajo demanda, corrección de video verde/magenta en streams AV1 Latino, y recorte automático solo de márgenes negros sin zoom forzado.",
-  "tv_notes_i18n": {
-    "es": "Latino TV ampliado con fila de Géneros y 16 categorías bajo demanda, corrección de video verde/magenta en streams AV1 Latino, y recorte automático solo de márgenes negros sin zoom forzado.",
-    "en": "Expanded Latino TV with Genres row and 16 lazy-loaded category shelves, fixed green/magenta AV1 Latino video corruption, and removed forced zoom-in so auto-crop strictly trims black margins."
-  },
-  "date": "2026-12-16",
-  "channel": "official"
+    "version":  "4.2.32",
+    "phone_version":  "4.2.32",
+    "tv_version":  "4.2.32",
+    "auto":  false,
+    "maintenance":  false,
+    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.32/reotaku-android.apk",
+    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.32/reotaku-android.apk",
+    "phone_size":  20527771,
+    "universal_size":  20527771,
+    "size":  20527771,
+    "notes":  "Added more sources and metadata in Manhwa.",
+    "notes_i18n":  {
+                       "es":  "Se añadieron más fuentes y metadatos de Manhwa.",
+                       "en":  "Added more sources and metadata in Manhwa."
+                   },
+    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.32/reotaku-tv.apk",
+    "tv_size":  3188709,
+    "tv_notes":  "Added more sources and metadata in Manhwa.",
+    "tv_notes_i18n":  {
+                          "es":  "Se añadieron más fuentes y metadatos de Manhwa.",
+                          "en":  "Added more sources and metadata in Manhwa."
+                      },
+    "date":  "2026-12-18",
+    "channel":  "official"
 }

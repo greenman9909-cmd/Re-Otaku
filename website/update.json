@@ -1,25 +1,25 @@
 {
-    "version":  "4.2.33",
-    "phone_version":  "4.2.33",
-    "tv_version":  "4.2.33",
+    "version":  "4.2.34",
+    "phone_version":  "4.2.34",
+    "tv_version":  "4.2.34",
     "auto":  false,
     "maintenance":  false,
-    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.33/reotaku-android.apk",
-    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.33/reotaku-android.apk",
-    "phone_size":  20529427,
-    "universal_size":  20529427,
-    "size":  20529427,
-    "notes":  "Added more sources and metadata in Manhwa.",
+    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.34/reotaku-android.apk",
+    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.34/reotaku-android.apk",
+    "phone_size":  20534615,
+    "universal_size":  20534615,
+    "size":  20534615,
+    "notes":  "Automatic Spanish audio sync for compatible streams, improved episode availability and subtitles, full-season downloads and customizable Browse tabs.",
     "notes_i18n":  {
-                       "es":  "Se añadieron más fuentes y metadatos de Manhwa.",
-                       "en":  "Added more sources and metadata in Manhwa."
+                       "es":  "Sincronización automática de audio en español en fuentes compatibles, mejoras de reproducción y subtítulos, descargas de temporadas completas y pestañas personalizables en Explorar.",
+                       "en":  "Automatic Spanish audio sync for compatible streams, improved episode availability and subtitles, full-season downloads and customizable Browse tabs."
                    },
-    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.33/reotaku-tv.apk",
-    "tv_size":  3189557,
-    "tv_notes":  "Added more sources and metadata in Manhwa.",
+    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.34/reotaku-tv.apk",
+    "tv_size":  3190329,
+    "tv_notes":  "Automatic Spanish audio sync for compatible streams, improved subtitle loading and TV playback recovery. Hold OK on Home to refresh.",
     "tv_notes_i18n":  {
-                          "es":  "Se añadieron más fuentes y metadatos de Manhwa.",
-                          "en":  "Added more sources and metadata in Manhwa."
+                          "es":  "Sincronización automática de audio en español en fuentes compatibles, mejoras de subtítulos y recuperación de vídeo. Mantén pulsado OK en Inicio para actualizar.",
+                          "en":  "Automatic Spanish audio sync for compatible streams, improved subtitle loading and TV playback recovery. Hold OK on Home to refresh."
                       },
     "date":  "2026-12-18",
     "channel":  "official"

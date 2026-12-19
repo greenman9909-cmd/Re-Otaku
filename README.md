@@ -25,39 +25,22 @@ A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows,
 
 > **Open-Core Architecture:** RE:OTAKU is an open-core, multi-platform media engineering project combining **Java 17 + Media3 ExoPlayer**, **on-device DSP audio cross-correlation**, **Rust WebAssembly subtitle alignment**, and dual **Android Phone & 10-foot Android TV** shells. **Private media sources, API keys, and internal security modules are intentionally excluded from this repository to prevent DMCA takedowns.** Explore [`android/`](android/), [`rust/`](rust/), [`shells/`](shells/), and [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) to audit, build, fork, or connect your own legal media providers and `manifest.json` add-ons.
 
-<p align="center">
-  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-Film-1080p.mp4"><img src="media/reotaku-4.2.6-build.webp" width="860" alt="RE:OTAKU 4.2.6 launch film: agent cursors build the real Android TV and phone home screens from scratch" /></a>
-  <br>
-  <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-Film-1080p.mp4"><b>Watch the 36-second 4.2.6 film</b></a> · narrated in Latin American Spanish · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-Film-4K-HDR10.mp4">4K HDR10</a></sub>
-</p>
+## RE:OTAKU 4.2.37
 
-<p align="center">
-  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-OLED-Film-1080p.mp4"><img src="media/reotaku-4.2.6-oled.webp" width="860" alt="RE:OTAKU 4.2.6 OLED film: a scan line marks the pure-black pixels of the real Browse screen, 41.1 percent of which switch off" /></a>
-  <br>
-  <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-OLED-Film-1080p.mp4"><b>Watch the OLED edition</b></a> · 39 seconds · narrated in English · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-OLED-Film-4K-HDR10.mp4">4K HDR10</a></sub>
-</p>
+[Download for Android and Android TV](https://github.com/greenman9909-cmd/Re-Otaku/releases/tag/v4.2.37) · Android 7 or later · Free · No account required
 
-**Current version: 4.2.20 (Phone & Android TV)** · Android 7 or later · Free · No account required.
+Watch anime, films and series, read manga and manhwa, or save episodes for offline viewing.
 
-RE:OTAKU brings **Anime, Movies, TV Shows, Turkish Dramas, real 4K UHD (2160p) cinema, and a full Manhwa &amp; Manga hub** into one pure OLED-black app built for both **Android Phone** and **Android TV**. Version `4.2.6` introduces **AI-Based Audio Latino Synchronization (Beta)** — allowing you to watch full **4K and 1080p HD streams in Spanish** with automatic on-device timing alignment (continuously training and expanding to more languages soon) — alongside major Android TV movie reliability upgrades, sub-second auto-Spanish subtitles with character-name protection, unified hardsub typography, and VPN compatibility improvements.
-
-## 4.2.6 at a glance
-
-| | |
-| --- | --- |
-| **Android TV app** | 2.75 MB signed APK |
-| **Phone app** | 19.1 MB signed APK |
-| **Spanish subtitles** | ready in under a second (measured 0.38–0.72 s) |
-| **Latino audio sync** | aligns itself on your device (*Interstellar*: +1.900 s, found automatically) |
-| **Movie playback on TV** | switches to a backup server on its own, 6/6 test movies verified |
-| **Tested on** | a real mid-range phone (4 GB RAM, Android 15), zero errors |
+- **Android TV** · Choose **Audio → Español Latino**. When providers offer different cuts of a movie, the player checks their runtimes against the video before syncing. **Sync** appears on the active merged track. Availability varies by film and provider.
+- **Phone** · Switch between **Subtitles** and **Dub** to see matching episodes. Compact labels leave the episode number visible.
+- **Manhwa** · This release adds more sources and metadata for browsing titles.
 
 ## Get the app
 
 | Your screen | Download | Size |
 | --- | --- | --- |
-| Android phone &amp; tablet | [Android APK (v4.2.20)](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest/download/reotaku-android.apk) | 19.4 MB |
-| Android TV | [Android TV APK (v4.2.20)](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest/download/reotaku-tv.apk) | 2.7 MB |
+| Android phone &amp; tablet | [Android APK (v4.2.37)](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest/download/reotaku-android.apk) | 19.6 MiB |
+| Android TV | [Android TV APK (v4.2.37)](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest/download/reotaku-tv.apk) | 3.0 MiB |
 | iPhone / iPad (Sideload Beta) | [iOS Unsigned IPA (v4.2.20)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/reotaku-ios.ipa) | 4.9 MB |
 | Other compatible Android devices | [Universal APK (v3.0.12)](https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v3.0.12/reotaku-universal.apk) | 68.9 MiB |
 
@@ -79,35 +62,23 @@ On a phone, download the APK and open it. Android may ask you to allow installs 
 
 Licensed under the [RE:OTAKU Open-Core &amp; Source-Available License](LICENSE) — open to audit, fork, build, contribute, and draw design inspiration from; private media sources omitted to prevent DMCA takedowns.
 
-## A closer look (RE:OTAKU 4.2.6)
+## A closer look
 
-Real captures taken directly from **RE:OTAKU `4.2.6`** on 8 December 2026 across Android Phone and Android TV. No mockups or concept renders.
+Android emulator captures from December 18, 2026. Select a screenshot for full size.
 
-### Android Phone (`4.2.6`)
+| Phone · Title preview | Phone · Episode list |
+|:---:|:---:|
+| <img src="screenshots/2026-12-18/phone-title.png" width="260" alt="Nia Liston preview with Resume episode 1"> | <img src="screenshots/2026-12-18/phone-episodes.png" width="260" alt="Episode numbers and SUB or DUB labels in separate corners"> |
 
-<p align="center">
-<img src="screenshots/2026-12-08/phone-home-426.webp" width="195" alt="Pure OLED Home with Bleach TYBW hero and category pills" />
-<img src="screenshots/2026-12-08/phone-browse-426.webp" width="195" alt="Browse with 22 Curated Franchise Sagas and Themes" />
-<img src="screenshots/2026-12-08/phone-4k-426.webp" width="195" alt="Dedicated 4K Quality 2160p UHD Movies and Series hub" />
-<img src="screenshots/2026-12-08/phone-movie-detail-426.webp" width="195" alt="Interstellar movie detail view with Watch Now, Trailer and Download" />
-</p>
+| Android TV · Home | Android TV · Audio |
+|:---:|:---:|
+| <img src="screenshots/2026-12-18/tv-home.png" width="420" alt="Home and Continue Watching on TV"> | <img src="screenshots/2026-12-18/tv-audio.png" width="420" alt="Español Latino 1 selected with Sync and manual timing controls"> |
 
-### Android TV (`4.2.6`)
-
-Cinema-first remote interface built for Google TV, Android TV boxes, and low-memory sticks, with dedicated **Home**, **Anime**, **Movies &amp; TV**, **New**, and **Library** hubs.
-
-<p align="center">
-<img src="screenshots/2026-12-08/tv-home-426.webp" width="820" alt="RE:OTAKU 4.2.6 Android TV Cinema Home" />
-</p>
-
-<p align="center">
-<img src="screenshots/2026-12-08/tv-anime-426.webp" width="405" alt="RE:OTAKU 4.2.6 Android TV dedicated Anime tab with Spanish Latino and Sagas filters" />
-<img src="screenshots/2026-12-08/tv-movies-426.webp" width="405" alt="RE:OTAKU 4.2.6 Android TV Movies and TV hub with 4K UHD, Sagas and Turkish Series" />
-</p>
+[Earlier screenshots](screenshots/2026-12-08) · [Release history](CHANGELOG.md)
 
 ## What you can do
 
-- **Watch 4K in Spanish — AI-Based Audio Latino Synchronization (Beta):** Pair full 4K / 1080p HD video with Spanish Latino audio in real time with automatic on-device timing alignment and live fine-tune offset controls inside the Audio menu. Actively under training — expanding to more dub languages soon.
+- **Spanish audio** · Keep the original video when a compatible Spanish track can be synchronized. Use the timing controls in Audio to fine-tune the offset.
 - **Native Hardware Playback &amp; 4K HDR10 / HLG / Dolby Vision:** Unified hardware-accelerated player on both Android Phone and Android TV with instant quality switching, 60 FPS navigation, multi-audio &amp; 5.1 surround track visibility, and automatic 1080p decoder step-down on older TVs.
 - **Faster Auto-Spanish Subtitles &amp; Unified Hardsubs:** Sub-second progressive subtitle translation, dedicated Latin American Spanish vs. Spain Spanish picks, character-name preservation, custom `.srt`/`.vtt`/`.ass` file loading, and unified crisp hardsub typography across Phone and TV.
 - **22 Curated Franchise Sagas &amp; Unified Search:** Chronological watch-order sagas (Avengers, Batman, Spider-Man, Star Wars, Lord of the Rings, Dragon Ball, Bleach, and more) alongside unified Search across Anime, Movies, TV Shows, Turkish Dramas, and Manga.
@@ -115,15 +86,19 @@ Cinema-first remote interface built for Google TV, Android TV boxes, and low-mem
 - **Batch Offline Downloads &amp; TV Casting:** Download single episodes, +5 batches, or full seasons with quality, audio, and subtitle pickers (with fullscreen landscape rotation offline), or cast over local Wi-Fi, DLNA, and Chromecast.
 - **AniList &amp; MyAnimeList Sync + 12 Languages:** Two-way AniList tracking, MyAnimeList list import &amp; sync, VPN-friendly streaming, optional Anti-Block DNS-over-HTTPS, and 12 interface languages (`ES, EN, JA, PT, FR, IT, DE, KO, TR, HI, VI, ZH`).
 
-## Latest changes (4.2.6)
+## Archive · 4.2.6 films
 
-- **AI-Based Audio Latino Synchronization (Beta):** Watch full 4K / 1080p HD movies and anime in Spanish Latino with automatic on-device timing alignment and live fine-tune offset controls — under active training, with more languages coming soon.
-- **Android TV Movie Playback Reliability:** Upgraded automatic mirror failover and added one-shot 4K → 1080p hardware decoder fallback for Android TV boxes that reject 4K streams.
-- **Sub-Second Auto-Spanish Subtitles &amp; Unified Hardsubs:** Faster progressive subtitle translation, separate Latin American Spanish and Spain Spanish options, smart character-name protection, and unified hardsub typography on both Phone and TV.
-- **Restored Multi-Audio &amp; 5.1 Tracks:** Fixed hidden surround and high-bitrate audio tracks and preserved clear regional labels (`Latino` / `Castellano`).
-- **Accurate Series, Turkish &amp; Mobile Fixes:** Fixed anime titles occasionally matching the wrong sequel or series, restored Turkish drama episode playback, enabled fullscreen landscape rotation on downloaded videos, improved active VPN compatibility, and polished all 12 languages.
+<p align="center">
+  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-Film-1080p.mp4"><img src="media/reotaku-4.2.6-build.webp" width="860" alt="RE:OTAKU 4.2.6 launch film: agent cursors build the real Android TV and phone home screens from scratch" /></a>
+  <br>
+  <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-Film-1080p.mp4"><b>Watch the 36-second 4.2.6 film</b></a> · narrated in Latin American Spanish · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-Film-4K-HDR10.mp4">4K HDR10</a></sub>
+</p>
 
-See the [v4.2.20 release notes](https://github.com/greenman9909-cmd/Re-Otaku/releases/latest) and full [CHANGELOG.md](CHANGELOG.md).
+<p align="center">
+  <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-OLED-Film-1080p.mp4"><img src="media/reotaku-4.2.6-oled.webp" width="860" alt="RE:OTAKU 4.2.6 OLED film: a scan line marks the pure-black pixels of the real Browse screen, 41.1 percent of which switch off" /></a>
+  <br>
+  <sub>▶ <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-OLED-Film-1080p.mp4"><b>Watch the OLED edition</b></a> · 39 seconds · narrated in English · <a href="https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.20/REOTAKU-4.2.6-OLED-Film-4K-HDR10.mp4">4K HDR10</a></sub>
+</p>
 
 ## Community
 

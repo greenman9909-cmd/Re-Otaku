@@ -1,5 +1,17 @@
 # Cambios
 
+## 4.2.37 — 18 de diciembre de 2026
+
+- Android TV compara la duración de las versiones disponibles al elegir audio latino. El menú indica cuándo la pista activa está sincronizada.
+- Manhwa incorpora más fuentes y metadatos.
+
+## 4.2.34–4.2.36
+
+- Las etiquetas SUB y DUB reflejan la selección de audio. En móvil ya no tapan el número del episodio.
+- En móvil se recuperaron los controles de Fuentes y se evitó el salto a Descargas al perder la conexión.
+- Personalización de Inicio y del orden de las pestañas de Explorar.
+
+
 ## 4.2.8 — Actualizador integrado directo vía GitHub (Android móvil y tablet)
 
 - **Actualizador en la app reparado:** Obtiene el manifiesto y descarga los APK directamente desde GitHub Releases sin depender de enlaces web externos ni sufrir límites de la API (`403`), con respaldo directo para descargar desde el navegador en GitHub.

@@ -23,6 +23,10 @@ A free app for Android phones, tablets, and Android TV: Anime, Movies, TV Shows,
   <a href="https://github.com/greenman9909-cmd/Re-Otaku/issues">Report a bug</a>
 </p>
 
+[![RE:OTAKU Home on Android TV with the featured film and Continue Watching](screenshots/home-4.2.37/tv-featured.png)](screenshots/home-4.2.37/tv-featured.png)
+
+<p align="center"><a href="#home-on-android">Phone Home</a> · <a href="#home-on-android-tv">TV Home</a> · <a href="#a-closer-look">Explore the app</a></p>
+
 > **Open-Core Architecture:** RE:OTAKU is an open-core, multi-platform media engineering project combining **Java 17 + Media3 ExoPlayer**, **on-device DSP audio cross-correlation**, **Rust WebAssembly subtitle alignment**, and dual **Android Phone & 10-foot Android TV** shells. **Private media sources, API keys, and internal security modules are intentionally excluded from this repository to prevent DMCA takedowns.** Explore [`android/`](android/), [`rust/`](rust/), [`shells/`](shells/), and [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) to audit, build, fork, or connect your own legal media providers and `manifest.json` add-ons.
 
 ## RE:OTAKU 4.2.37
@@ -64,9 +68,26 @@ Licensed under the [RE:OTAKU Open-Core &amp; Source-Available License](LICENSE) 
 
 ## A closer look
 
-[Phone](#phone) · [TV search](#tv-search) · [TV episodes](#tv-episodes) · [TV audio](#tv-audio) · [Full gallery](screenshots/2026-12-18)
+[Home](#home-on-android) · [Phone](#phone) · [TV search](#tv-search) · [TV episodes](#tv-episodes) · [TV audio](#tv-audio) · [Full gallery](screenshots/2026-12-18)
 
 These are Android emulator screenshots from December 18, 2026. Select any image to open the original at full resolution.
+
+### Home on Android
+
+Swipe across the featured films, resume a title, or scroll down to see the latest episodes and this week’s most watched anime.
+
+<p align="center">
+<a href="screenshots/home-4.2.37/phone-featured.png"><img src="screenshots/home-4.2.37/phone-featured.png" width="46%" alt="The Batman featured on the phone Home screen above Continue watching"></a>
+<a href="screenshots/home-4.2.37/phone-weekly.png"><img src="screenshots/home-4.2.37/phone-weekly.png" width="46%" alt="Latest episodes and weekly rankings with One Piece, Naruto and Black Clover"></a>
+</p>
+
+### Home on Android TV
+
+Move down from the featured film to browse trending anime and new seasonal releases with the remote.
+
+[![Android TV Home showing trending and seasonal anime with The Apothecary Diaries in focus](screenshots/home-4.2.37/tv-anime.png)](screenshots/home-4.2.37/tv-anime.png)
+
+[Full-resolution Home screenshots](screenshots/home-4.2.37)
 
 ### Phone
 

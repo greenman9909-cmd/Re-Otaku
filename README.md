@@ -64,17 +64,45 @@ Licensed under the [RE:OTAKU Open-Core &amp; Source-Available License](LICENSE) 
 
 ## A closer look
 
-Android emulator captures from December 18, 2026. Select a screenshot for full size.
+[Phone](#phone) · [TV search](#tv-search) · [TV episodes](#tv-episodes) · [TV audio](#tv-audio) · [Full gallery](screenshots/2026-12-18)
 
-| Phone · Title preview | Phone · Episode list |
-|:---:|:---:|
-| <img src="screenshots/2026-12-18/phone-title.png" width="260" alt="Nia Liston preview with Resume episode 1"> | <img src="screenshots/2026-12-18/phone-episodes.png" width="260" alt="Episode numbers and SUB or DUB labels in separate corners"> |
+These are Android emulator screenshots from December 18, 2026. Select any image to open the original at full resolution.
 
-| Android TV · Home | Android TV · Audio |
-|:---:|:---:|
-| <img src="screenshots/2026-12-18/tv-home.png" width="420" alt="Home and Continue Watching on TV"> | <img src="screenshots/2026-12-18/tv-audio.png" width="420" alt="Español Latino 1 selected with Sync and manual timing controls"> |
+### Phone
 
-[Earlier screenshots](screenshots/2026-12-08) · [Release history](CHANGELOG.md)
+**Find a series.** In Browse, select **Completed** to find finished shows or **DUB** to narrow the results. **Personalize** changes the order of the tabs. Open a title to see the episode count and next airing.
+
+<p align="center">
+<a href="screenshots/2026-12-18/phone-browse.png"><img src="screenshots/2026-12-18/phone-browse.png" width="46%" alt="Browse with quick filters, Personalize, and a 13-film Avengers collection"></a>
+<a href="screenshots/2026-12-18/phone-detail.png"><img src="screenshots/2026-12-18/phone-detail.png" width="46%" alt="Nia Liston, 11 episodes available and episode 12 due in three days"></a>
+</p>
+
+**Resume or pick an episode.** Long-press a title in Continue Watching for its preview. On the episode list, look at the bottom left of each thumbnail. Episode 5 shows **DUB** and episode 6 shows **SUB**. The number stays in the upper corner.
+
+<p align="center">
+<a href="screenshots/2026-12-18/phone-title.png"><img src="screenshots/2026-12-18/phone-title.png" width="46%" alt="Title preview with episode 12 airing time and a Resume episode 1 button"></a>
+<a href="screenshots/2026-12-18/phone-episodes.png"><img src="screenshots/2026-12-18/phone-episodes.png" width="46%" alt="Nia Liston episode list with DUB on episode 5 and SUB on episode 6"></a>
+</p>
+
+### TV search
+
+Search for **fellowship** with the remote. The first result groups all six Middle-earth films. The filters above the results switch between anime, movies and TV series.
+
+[![TV search with on-screen keyboard, category filters and Lord of the Rings Saga](screenshots/2026-12-18/tv-search.png)](screenshots/2026-12-18/tv-search.png)
+
+### TV episodes
+
+On a series page, use the audio control below **Continue** to change languages. In this Spanish interface, **DOB** means dubbed. Each card also shows the episode number, runtime, title and air date.
+
+[![Fullmetal Alchemist episode cards with Spanish DOB labels and progress bar](screenshots/2026-12-18/tv-episodes.png)](screenshots/2026-12-18/tv-episodes.png)
+
+### TV audio
+
+Open **Audio** during playback. The checkmark identifies the selected track. Here **Español Latino 1** is active, **Sync** indicates that the audio is paired with the original video, and the timing adjustment is **−1.0 s**. Use the half-second controls to adjust it or **Restablecer sincronización** to return to zero.
+
+[![The Fellowship of the Ring audio panel with two Latino options, original audio and timing controls](screenshots/2026-12-18/tv-audio.png)](screenshots/2026-12-18/tv-audio.png)
+
+[TV Home](screenshots/2026-12-18/tv-home.png) · [Earlier screenshots](screenshots/2026-12-08) · [Release history](CHANGELOG.md)
 
 ## What you can do
 

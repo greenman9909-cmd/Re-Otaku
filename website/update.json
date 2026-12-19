@@ -1,25 +1,25 @@
 {
-    "version":  "4.2.38",
-    "phone_version":  "4.2.38",
-    "tv_version":  "4.2.38",
+    "version":  "4.2.39",
+    "phone_version":  "4.2.39",
+    "tv_version":  "4.2.39",
     "auto":  false,
     "maintenance":  false,
-    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.38/reotaku-android.apk",
-    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.38/reotaku-android.apk",
-    "phone_size":  20538027,
-    "universal_size":  20538027,
-    "size":  20538027,
-    "notes":  "The Batman leads mobile Home. Subtitle searches refresh when switching languages and prioritize your Spanish region.",
+    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.39/reotaku-android.apk",
+    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.39/reotaku-android.apk",
+    "phone_size":  20538487,
+    "universal_size":  20538487,
+    "size":  20538487,
+    "notes":  "Cleaned up some minor bugs.",
     "notes_i18n":  {
-                       "es":  "The Batman encabeza Inicio. Los subtÃ­tulos se actualizan al cambiar de idioma y priorizan la variante de espaÃ±ol elegida.",
-                       "en":  "The Batman leads mobile Home. Subtitle searches refresh when switching languages and prioritize your Spanish region."
+                       "es":  "Se corrigieron algunos errores menores.",
+                       "en":  "Cleaned up some minor bugs."
                    },
-    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.38/reotaku-tv.apk",
-    "tv_size":  3190925,
-    "tv_notes":  "TV navigation now supports joystick and D-pad axis input plus the gamepad Select button.",
+    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.39/reotaku-tv.apk",
+    "tv_size":  3190929,
+    "tv_notes":  "Cleaned up some minor bugs.",
     "tv_notes_i18n":  {
-                          "es":  "La navegaciÃ³n admite los ejes del joystick y de la cruceta, ademÃ¡s del botÃ³n Select del mando.",
-                          "en":  "TV navigation now supports joystick and D-pad axis input plus the gamepad Select button."
+                          "es":  "Se corrigieron algunos errores menores.",
+                          "en":  "Cleaned up some minor bugs."
                       },
     "date":  "2026-12-19",
     "channel":  "official"

@@ -1,3 +1,3 @@
-# RE:OTAKU v4.2.38 - SHA-256
-7fca28756f2f2db5d63848efa6423d1ebebd21d54c1de0489ffc5fc6b134fd54  reotaku-android.apk
-edb3da44121acc62691f9f9f463201e4eb0eeafc6f1bf48e423fca7f6f01fd61  reotaku-tv.apk
+# RE:OTAKU v4.2.39 - SHA-256
+c47688a7d91400167fa80dd7174d6c8a6569c90e17e233e1eaf1ad581a9dfb26  reotaku-android.apk
+2d69ca707ceda9a36791a78625052f0e72107999df477f98f4ded7c933e0cb67  reotaku-tv.apk

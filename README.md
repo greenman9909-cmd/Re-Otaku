@@ -91,19 +91,14 @@ Move down from the featured film to browse trending anime and new seasonal relea
 
 ### Phone
 
-**Find a series.** In Browse, select **Completed** to find finished shows or **DUB** to narrow the results. **Personalize** changes the order of the tabs. Open a title to see the episode count and next airing.
+**Naruto: Shippuden** · Open the series to see its 500 episodes, then choose **Subtitles** or **Dub**. The first episode, *Homecoming*, shows the audio in the lower left and runtime in the lower right.
 
 <p align="center">
-<a href="screenshots/2026-12-18/phone-browse.png"><img src="screenshots/2026-12-18/phone-browse.png" width="46%" alt="Browse with quick filters, Personalize, and a 13-film Avengers collection"></a>
-<a href="screenshots/2026-12-18/phone-detail.png"><img src="screenshots/2026-12-18/phone-detail.png" width="46%" alt="Nia Liston, 11 episodes available and episode 12 due in three days"></a>
+<a href="screenshots/2026-12-18/phone-detail.png"><img src="screenshots/2026-12-18/phone-detail.png" width="46%" alt="Naruto Shippuden title screen with the Valley of the End at sunset"></a>
+<a href="screenshots/2026-12-18/phone-episodes.png"><img src="screenshots/2026-12-18/phone-episodes.png" width="46%" alt="Naruto Shippuden episodes in chronological order with subtitles and dub filters"></a>
 </p>
 
-**Resume or pick an episode.** Long-press a title in Continue Watching for its preview. On the episode list, look at the bottom left of each thumbnail. Episode 5 shows **DUB** and episode 6 shows **SUB**. The number stays in the upper corner.
-
-<p align="center">
-<a href="screenshots/2026-12-18/phone-title.png"><img src="screenshots/2026-12-18/phone-title.png" width="46%" alt="Title preview with episode 12 airing time and a Resume episode 1 button"></a>
-<a href="screenshots/2026-12-18/phone-episodes.png"><img src="screenshots/2026-12-18/phone-episodes.png" width="46%" alt="Nia Liston episode list with DUB on episode 5 and SUB on episode 6"></a>
-</p>
+[Browse filters and personalization](screenshots/2026-12-18/phone-browse.png)
 
 ### TV search
 

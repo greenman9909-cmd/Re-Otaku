@@ -1,5 +1,9 @@
 # Cambios
 
+## 4.2.40 — 19 de diciembre de 2026
+
+Se corrigieron algunos errores menores.
+
 ## 4.2.39 — 19 de diciembre de 2026
 
 Se corrigieron algunos errores menores.

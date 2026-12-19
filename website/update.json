@@ -1,7 +1,7 @@
 {
-    "version":  "4.2.40",
+    "version":  "4.2.41",
     "phone_version":  "4.2.40",
-    "tv_version":  "4.2.40",
+    "tv_version":  "4.2.41",
     "auto":  false,
     "maintenance":  false,
     "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.40/reotaku-android.apk",
@@ -11,16 +11,16 @@
     "size":  20540355,
     "notes":  "Cleaned up some minor bugs.",
     "notes_i18n":  {
-                       "es":  "Se corrigieron algunos errores menores.",
-                       "en":  "Cleaned up some minor bugs."
-                   },
-    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.40/reotaku-tv.apk",
-    "tv_size":  3190949,
-    "tv_notes":  "Cleaned up some minor bugs.",
+        "es":  "Se corrigieron algunos errores menores.",
+        "en":  "Cleaned up some minor bugs."
+    },
+    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.41/reotaku-tv.apk",
+    "tv_size":  3191437,
+    "tv_notes":  "Use Up during a marked intro to select Skip or Auto. Pause artwork waits two minutes. Seeking shows the time change. Improved signs subtitles.",
     "tv_notes_i18n":  {
-                          "es":  "Se corrigieron algunos errores menores.",
-                          "en":  "Cleaned up some minor bugs."
-                      },
+        "es":  "Usa Arriba durante una intro marcada para elegir Saltar o Auto. La pantalla de pausa espera dos minutos. El avance y retroceso muestran los segundos. Mejoras en los subtítulos de carteles.",
+        "en":  "Use Up during a marked intro to select Skip or Auto. Pause artwork waits two minutes. Seeking shows the time change. Improved signs subtitles."
+    },
     "date":  "2026-12-19",
     "channel":  "official"
 }

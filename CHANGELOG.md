@@ -1,5 +1,9 @@
 # Cambios
 
+## Android TV 4.2.41 — 19 de diciembre de 2026
+
+Usa Arriba durante una intro marcada para elegir Saltar o Auto. La pantalla de pausa espera dos minutos. El avance y retroceso muestran los segundos. Mejoras en los subtítulos de carteles.
+
 ## 4.2.40 — 19 de diciembre de 2026
 
 Se corrigieron algunos errores menores.

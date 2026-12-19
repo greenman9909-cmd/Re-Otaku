@@ -1,5 +1,11 @@
 # Cambios
 
+## 4.2.38 — 19 de diciembre de 2026
+
+- The Batman abre el carrusel predeterminado en móvil.
+- La búsqueda de subtítulos se renueva al cambiar de idioma y prioriza español latino o de España según la selección.
+- Android TV admite navegación por ejes de mando y el botón Select.
+
 ## 4.2.37 — 18 de diciembre de 2026
 
 - Android TV compara la duración de las versiones disponibles al elegir audio latino. El menú indica cuándo la pista activa está sincronizada.

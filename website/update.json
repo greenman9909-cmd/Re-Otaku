@@ -1,26 +1,26 @@
 {
-    "version":  "4.2.37",
-    "phone_version":  "4.2.37",
-    "tv_version":  "4.2.37",
+    "version":  "4.2.38",
+    "phone_version":  "4.2.38",
+    "tv_version":  "4.2.38",
     "auto":  false,
     "maintenance":  false,
-    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.37/reotaku-android.apk",
-    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.37/reotaku-android.apk",
-    "phone_size":  20537327,
-    "universal_size":  20537327,
-    "size":  20537327,
-    "notes":  "Added more sources and metadata in Manhwa.",
+    "phone":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.38/reotaku-android.apk",
+    "universal":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.38/reotaku-android.apk",
+    "phone_size":  20538027,
+    "universal_size":  20538027,
+    "size":  20538027,
+    "notes":  "The Batman leads mobile Home. Subtitle searches refresh when switching languages and prioritize your Spanish region.",
     "notes_i18n":  {
-                       "es":  "Se añadieron más fuentes y metadatos de Manhwa.",
-                       "en":  "Added more sources and metadata in Manhwa."
+                       "es":  "The Batman encabeza Inicio. Los subtÃ­tulos se actualizan al cambiar de idioma y priorizan la variante de espaÃ±ol elegida.",
+                       "en":  "The Batman leads mobile Home. Subtitle searches refresh when switching languages and prioritize your Spanish region."
                    },
-    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.37/reotaku-tv.apk",
-    "tv_size":  3190637,
-    "tv_notes":  "Added more sources and metadata in Manhwa.",
+    "tv":  "https://github.com/greenman9909-cmd/Re-Otaku/releases/download/v4.2.38/reotaku-tv.apk",
+    "tv_size":  3190925,
+    "tv_notes":  "TV navigation now supports joystick and D-pad axis input plus the gamepad Select button.",
     "tv_notes_i18n":  {
-                          "es":  "Se añadieron más fuentes y metadatos de Manhwa.",
-                          "en":  "Added more sources and metadata in Manhwa."
+                          "es":  "La navegaciÃ³n admite los ejes del joystick y de la cruceta, ademÃ¡s del botÃ³n Select del mando.",
+                          "en":  "TV navigation now supports joystick and D-pad axis input plus the gamepad Select button."
                       },
-    "date":  "2026-12-18",
+    "date":  "2026-12-19",
     "channel":  "official"
 }
